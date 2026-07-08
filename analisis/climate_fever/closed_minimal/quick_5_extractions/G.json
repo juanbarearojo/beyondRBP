@@ -1,0 +1,149 @@
+{
+  "id": "211",
+  "claim": "For decades, most scientists saw climate change as a distant prospect.",
+  "label": "REFUTE",
+  "evidence": [],
+  "doc_associated": [
+    "TITLE: Climate change (general concept)\nTEXT: Scientists have identified many episodes of climate change during Earth's geological history; more recently since the industrial revolution the climate has increasingly been affected by human activities driving global warming, and the terms are commonly used interchangeably in that context.",
+    "TITLE: Global warming\nTEXT: In the scientific literature, there is an overwhelming consensus that global surface temperatures have increased in recent decades and that the trend is caused mainly by human-induced emissions of greenhouse gases.",
+    "TITLE: Scientific consensus on climate change\nTEXT: Decades of scientific research have shown that climate can change from both natural and anthropogenic causes. Catastrophic effects in 50–100 years would likely be observed according to 41%, while 44% thought the effects would be moderate and about 13 percent saw relatively little danger. US National Academy of Sciences: \"In the judgment of most climate scientists, Earth's warming in recent decades has been caused primarily by human activities that have increased the amount of greenhouse gases in the atmosphere."
+  ],
+  "pred_label": "NOT_ENOUGH_INFO",
+  "pred_rationale": "The claim's CORE proposition is that 'most scientists saw climate change as a distant prospect for decades.' No document provides a verbatim statement about the temporal perception ('distant prospect') held by 'most scientists' over 'decades.' DOC 3's quote about effects in '50–100 years' is a prediction about future effects, not a statement that scientists saw the phenomenon itself as distant. The other citations discuss scientific consensus and research but do not address the specific claim about scientists' perception of distance. Therefore, neither entailment nor contradiction of the CORE is supported by the provided citations.",
+  "final_label": "NOT_ENOUGH_INFO",
+  "confidence": 0.0,
+  "need_search": false,
+  "normalized": {},
+  "retrieved_evidence": [],
+  "grounded_facts": [
+    {
+      "fact": "Catastrophic effects in 50–100 years would likely be observed according to 41%, while 44% thought the effects would be moderate and about 13 percent saw relatively little danger.",
+      "source_title": "DOC 3",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    },
+    {
+      "fact": "Decades of scientific research have shown that climate can change from both natural and anthropogenic causes.",
+      "source_title": "DOC 3",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": true
+    },
+    {
+      "fact": "Catastrophic effects in 50–100 years would likely be observed according to 41%",
+      "source_title": "DOC 3",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": true
+    }
+  ],
+  "decision": {
+    "label": "NOT_ENOUGH_INFO",
+    "confidence": 0.0,
+    "rationale": "The claim's CORE proposition is that 'most scientists saw climate change as a distant prospect for decades.' No document provides a verbatim statement about the temporal perception ('distant prospect') held by 'most scientists' over 'decades.' DOC 3's quote about effects in '50–100 years' is a prediction about future effects, not a statement that scientists saw the phenomenon itself as distant. The other citations discuss scientific consensus and research but do not address the specific claim about scientists' perception of distance. Therefore, neither entailment nor contradiction of the CORE is supported by the provided citations.",
+    "bridges_used": [],
+    "missing_slots": [],
+    "need_search": false,
+    "winning_agent": "proposer",
+    "guard_reasons": []
+  },
+  "critic_report": {},
+  "verifier_report": {
+    "final_label_raw": "NOT_ENOUGH_INFO",
+    "final_label_after_guard": "NOT_ENOUGH_INFO",
+    "winning_agent": "proposer",
+    "rationale": "The claim's CORE proposition is that 'most scientists saw climate change as a distant prospect for decades.' No document provides a verbatim statement about the temporal perception ('distant prospect') held by 'most scientists' over 'decades.' DOC 3's quote about effects in '50–100 years' is a prediction about future effects, not a statement that scientists saw the phenomenon itself as distant. The other citations discuss scientific consensus and research but do not address the specific claim about scientists' perception of distance. Therefore, neither entailment nor contradiction of the CORE is supported by the provided citations.",
+    "selected_citations": [],
+    "invalid_selected_citations": [],
+    "ignored_reasons": [
+      "The advocate citations interpret '50–100 years' as evidence for or against 'distant prospect,' but this is an uncited inference about temporal perception, not a verbatim match to the claim."
+    ],
+    "guard_reasons": [],
+    "confidence": 0.0,
+    "raw": "{\n  \"final_label\": \"NOT_ENOUGH_INFO\",\n  \"winning_agent\": \"proposer\",\n  \"rationale\": \"The claim's CORE proposition is that 'most scientists saw climate change as a distant prospect for decades.' No document provides a verbatim statement about the temporal perception ('distant prospect') held by 'most scientists' over 'decades.' DOC 3's quote about effects in '50–100 years' is a prediction about future effects, not a statement that scientists saw the phenomenon itself as distant. The other citations discuss scientific consensus and research but do not address the specific claim about scientists' perception of distance. Therefore, neither entailment nor contradiction of the CORE is supported by the provided citations.\",\n  \"selected_citations\": [],\n  \"ignored_reasons\": [\"The advocate citations interpret '50–100 years' as evidence for or against 'distant prospect,' but this is an uncited inference about temporal perception, not a verbatim match to the claim.\"],\n  \"confidence\": 0.0\n}"
+  },
+  "web_evidence": [],
+  "web_failed": false,
+  "web_sources_used": [],
+  "initial_evidence": [],
+  "evidence_pool": [],
+  "pipeline": {
+    "type": "langgraph_closed_strict_debate",
+    "max_iter": 0,
+    "search_iterations": 0
+  },
+  "decoding": {
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "closed_reports": {
+    "proposer_report": {
+      "role": "proposer",
+      "label": "NOT_ENOUGH_INFO",
+      "rationale": "No document explicitly states that 'most scientists saw climate change as a distant prospect for decades.' The documents discuss scientific consensus on human-caused climate change and its effects, but do not address the temporal perception or timeline of concern among scientists.",
+      "citations": [],
+      "invalid_citations": [],
+      "no_evidence": true,
+      "confidence": 0.0,
+      "raw": "```json\n{\n  \"label\": \"NOT_ENOUGH_INFO\",\n  \"rationale\": \"No document explicitly states that 'most scientists saw climate change as a distant prospect for decades.' The documents discuss scientific consensus on human-caused climate change and its effects, but do not address the temporal perception or timeline of concern among scientists.\",\n  \"citations\": [],\n  \"no_evidence\": true,\n  \"confidence\": 0.0\n}\n```"
+    },
+    "advocate_labels": [
+      "SUPPORT",
+      "REFUTE"
+    ],
+    "advocate_a_report": {
+      "role": "advocate_1",
+      "assigned_label": "SUPPORT",
+      "argument": "The documents show that for decades, scientists have viewed climate change as a phenomenon with significant future impacts, not an immediate crisis, supporting the claim that it was seen as a distant prospect.",
+      "citations": [
+        {
+          "doc_id": "DOC 3",
+          "quote": "Catastrophic effects in 50–100 years would likely be observed according to 41%, while 44% thought the effects would be moderate and about 13 percent saw relatively little danger.",
+          "reason": "This quote explicitly shows scientists assessing climate change effects as occurring in the distant future (50-100 years), directly supporting the claim that it was seen as a distant prospect."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "",
+      "confidence": 0.9,
+      "raw": "```json\n{\n    \"assigned_label\": \"SUPPORT\",\n    \"argument\": \"The documents show that for decades, scientists have viewed climate change as a phenomenon with significant future impacts, not an immediate crisis, supporting the claim that it was seen as a distant prospect.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 3\",\n            \"quote\": \"Catastrophic effects in 50–100 years would likely be observed according to 41%, while 44% thought the effects would be moderate and about 13 percent saw relatively little danger.\",\n            \"reason\": \"This quote explicitly shows scientists assessing climate change effects as occurring in the distant future (50-100 years), directly supporting the claim that it was seen as a distant prospect.\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"\",\n    \"confidence\": 0.9\n}\n```"
+    },
+    "advocate_b_report": {
+      "role": "advocate_2",
+      "assigned_label": "REFUTE",
+      "argument": "The documents show that scientists have been actively studying and recognizing climate change as a current phenomenon for decades, not as a distant prospect. DOC 3 explicitly states that 'Decades of scientific research have shown that climate can change from both natural and anthropogenic causes,' indicating long-term scientific engagement with the issue. Furthermore, DOC 3 reveals that a significant portion of scientists (41%) predicted 'Catastrophic effects in 50–100 years,' which contradicts the claim that most scientists saw it as distant, as 50-100 years is not a distant prospect but a foreseeable future timeframe within current scientific projections.",
+      "citations": [
+        {
+          "doc_id": "DOC 3",
+          "quote": "Decades of scientific research have shown that climate can change from both natural and anthropogenic causes.",
+          "reason": "This directly contradicts the claim by showing scientists have been actively researching climate change for decades, not viewing it as a distant prospect."
+        },
+        {
+          "doc_id": "DOC 3",
+          "quote": "Catastrophic effects in 50–100 years would likely be observed according to 41%",
+          "reason": "This shows a significant portion of scientists were predicting effects within a foreseeable timeframe (50-100 years), not a distant prospect."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "",
+      "confidence": 0.8,
+      "raw": "```json\n{\n    \"assigned_label\": \"REFUTE\",\n    \"argument\": \"The documents show that scientists have been actively studying and recognizing climate change as a current phenomenon for decades, not as a distant prospect. DOC 3 explicitly states that 'Decades of scientific research have shown that climate can change from both natural and anthropogenic causes,' indicating long-term scientific engagement with the issue. Furthermore, DOC 3 reveals that a significant portion of scientists (41%) predicted 'Catastrophic effects in 50–100 years,' which contradicts the claim that most scientists saw it as distant, as 50-100 years is not a distant prospect but a foreseeable future timeframe within current scientific projections.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 3\",\n            \"quote\": \"Decades of scientific research have shown that climate can change from both natural and anthropogenic causes.\",\n            \"reason\": \"This directly contradicts the claim by showing scientists have been actively researching climate change for decades, not viewing it as a distant prospect.\"\n        },\n        {\n            \"doc_id\": \"DOC 3\",\n            \"quote\": \"Catastrophic effects in 50–100 years would likely be observed according to 41%\",\n            \"reason\": \"This shows a significant portion of scientists were predicting effects within a foreseeable timeframe (50-100 years), not a distant prospect.\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"\",\n    \"confidence\": 0.8\n}\n```"
+    },
+    "judge_report": {
+      "final_label_raw": "NOT_ENOUGH_INFO",
+      "final_label_after_guard": "NOT_ENOUGH_INFO",
+      "winning_agent": "proposer",
+      "rationale": "The claim's CORE proposition is that 'most scientists saw climate change as a distant prospect for decades.' No document provides a verbatim statement about the temporal perception ('distant prospect') held by 'most scientists' over 'decades.' DOC 3's quote about effects in '50–100 years' is a prediction about future effects, not a statement that scientists saw the phenomenon itself as distant. The other citations discuss scientific consensus and research but do not address the specific claim about scientists' perception of distance. Therefore, neither entailment nor contradiction of the CORE is supported by the provided citations.",
+      "selected_citations": [],
+      "invalid_selected_citations": [],
+      "ignored_reasons": [
+        "The advocate citations interpret '50–100 years' as evidence for or against 'distant prospect,' but this is an uncited inference about temporal perception, not a verbatim match to the claim."
+      ],
+      "guard_reasons": [],
+      "confidence": 0.0,
+      "raw": "{\n  \"final_label\": \"NOT_ENOUGH_INFO\",\n  \"winning_agent\": \"proposer\",\n  \"rationale\": \"The claim's CORE proposition is that 'most scientists saw climate change as a distant prospect for decades.' No document provides a verbatim statement about the temporal perception ('distant prospect') held by 'most scientists' over 'decades.' DOC 3's quote about effects in '50–100 years' is a prediction about future effects, not a statement that scientists saw the phenomenon itself as distant. The other citations discuss scientific consensus and research but do not address the specific claim about scientists' perception of distance. Therefore, neither entailment nor contradiction of the CORE is supported by the provided citations.\",\n  \"selected_citations\": [],\n  \"ignored_reasons\": [\"The advocate citations interpret '50–100 years' as evidence for or against 'distant prospect,' but this is an uncited inference about temporal perception, not a verbatim match to the claim.\"],\n  \"confidence\": 0.0\n}"
+    }
+  }
+}

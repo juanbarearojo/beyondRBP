@@ -1,0 +1,125 @@
+{
+  "id": "1069",
+  "claim": "“There is now less sea ice on Earth than at any time on record.",
+  "label": "SUPPORT",
+  "evidence": [],
+  "doc_associated": [
+    "TITLE: Atlantic Ocean\nTEXT: From October to June the surface is usually covered with sea ice in the Labrador Sea, Denmark Strait, and Baltic Sea.",
+    "TITLE: Earth\nTEXT: This is predicted to produce changes such as the melting of glaciers and ice sheets, more extreme temperature ranges, significant changes in weather and a global rise in average sea levels.",
+    "TITLE: Global warming\nTEXT: Global warming has led to decades of shrinking and thinning of the Arctic sea ice, making it vulnerable to atmospheric anomalies. rising sea levels, shrinking Arctic sea ice).",
+    "TITLE: Holocene\nTEXT: However, ice melt caused world sea levels to rise about 35 m (115 ft) in the early part of the Holocene."
+  ],
+  "pred_label": "NOT_ENOUGH_INFO",
+  "pred_rationale": "The claim's CORE proposition is that current global sea ice extent is at a record low for the entire observational record. No document provides a verbatim statement that current sea ice is less than at any time on record. DOC 3 states 'Global warming has led to decades of shrinking and thinning of the Arctic sea ice,' which describes a long-term trend but does not explicitly confirm a current record low. DOC 1 describes seasonal ice coverage, DOC 2 predicts future changes, and DOC 4 discusses Holocene ice melt. None of these citations entail or contradict the CORE proposition about a present-day global record low.",
+  "final_label": "NOT_ENOUGH_INFO",
+  "confidence": 0.6,
+  "need_search": false,
+  "normalized": {},
+  "retrieved_evidence": [],
+  "grounded_facts": [
+    {
+      "fact": "Global warming has led to decades of shrinking and thinning of the Arctic sea ice",
+      "source_title": "DOC 3",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    }
+  ],
+  "decision": {
+    "label": "NOT_ENOUGH_INFO",
+    "confidence": 0.6,
+    "rationale": "The claim's CORE proposition is that current global sea ice extent is at a record low for the entire observational record. No document provides a verbatim statement that current sea ice is less than at any time on record. DOC 3 states 'Global warming has led to decades of shrinking and thinning of the Arctic sea ice,' which describes a long-term trend but does not explicitly confirm a current record low. DOC 1 describes seasonal ice coverage, DOC 2 predicts future changes, and DOC 4 discusses Holocene ice melt. None of these citations entail or contradict the CORE proposition about a present-day global record low.",
+    "bridges_used": [],
+    "missing_slots": [],
+    "need_search": false,
+    "winning_agent": "proposer",
+    "guard_reasons": []
+  },
+  "critic_report": {},
+  "verifier_report": {
+    "final_label_raw": "NOT_ENOUGH_INFO",
+    "final_label_after_guard": "NOT_ENOUGH_INFO",
+    "winning_agent": "proposer",
+    "rationale": "The claim's CORE proposition is that current global sea ice extent is at a record low for the entire observational record. No document provides a verbatim statement that current sea ice is less than at any time on record. DOC 3 states 'Global warming has led to decades of shrinking and thinning of the Arctic sea ice,' which describes a long-term trend but does not explicitly confirm a current record low. DOC 1 describes seasonal ice coverage, DOC 2 predicts future changes, and DOC 4 discusses Holocene ice melt. None of these citations entail or contradict the CORE proposition about a present-day global record low.",
+    "selected_citations": [],
+    "invalid_selected_citations": [],
+    "ignored_reasons": [
+      "The advocate_1 citation from DOC 3 was ignored because it does not verbatim state the sea ice is currently at a record low; it only describes a shrinking trend."
+    ],
+    "guard_reasons": [],
+    "confidence": 0.6,
+    "raw": "{\n  \"final_label\": \"NOT_ENOUGH_INFO\",\n  \"winning_agent\": \"proposer\",\n  \"rationale\": \"The claim's CORE proposition is that current global sea ice extent is at a record low for the entire observational record. No document provides a verbatim statement that current sea ice is less than at any time on record. DOC 3 states 'Global warming has led to decades of shrinking and thinning of the Arctic sea ice,' which describes a long-term trend but does not explicitly confirm a current record low. DOC 1 describes seasonal ice coverage, DOC 2 predicts future changes, and DOC 4 discusses Holocene ice melt. None of these citations entail or contradict the CORE proposition about a present-day global record low.\",\n  \"selected_citations\": [],\n  \"ignored_reasons\": [\"The advocate_1 citation from DOC 3 was ignored because it does not verbatim state the sea ice is currently at a record low; it only describes a shrinking trend.\"],\n  \"confidence\": 0.9\n}"
+  },
+  "web_evidence": [],
+  "web_failed": false,
+  "web_sources_used": [],
+  "initial_evidence": [],
+  "evidence_pool": [],
+  "pipeline": {
+    "type": "langgraph_closed_strict_debate",
+    "max_iter": 0,
+    "search_iterations": 0
+  },
+  "decoding": {
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "closed_reports": {
+    "proposer_report": {
+      "role": "proposer",
+      "label": "NOT_ENOUGH_INFO",
+      "rationale": "The documents mention Arctic sea ice shrinking (DOC 3) and historical ice melt (DOC 4), but none explicitly state that current sea ice extent is at a record low compared to all recorded history. No document provides comparative data on global sea ice extent over time.",
+      "citations": [],
+      "invalid_citations": [],
+      "no_evidence": true,
+      "confidence": 0.0,
+      "raw": "```json\n{\n  \"label\": \"NOT_ENOUGH_INFO\",\n  \"rationale\": \"The documents mention Arctic sea ice shrinking (DOC 3) and historical ice melt (DOC 4), but none explicitly state that current sea ice extent is at a record low compared to all recorded history. No document provides comparative data on global sea ice extent over time.\",\n  \"citations\": [],\n  \"no_evidence\": true,\n  \"confidence\": 0.0\n}\n```"
+    },
+    "advocate_labels": [
+      "SUPPORT",
+      "REFUTE"
+    ],
+    "advocate_a_report": {
+      "role": "advocate_1",
+      "assigned_label": "SUPPORT",
+      "argument": "The documents provide evidence that Arctic sea ice is shrinking and thinning due to global warming, which directly supports the claim that there is now less sea ice on Earth than at any time on record.",
+      "citations": [
+        {
+          "doc_id": "DOC 3",
+          "quote": "Global warming has led to decades of shrinking and thinning of the Arctic sea ice",
+          "reason": "This directly states that Arctic sea ice has been shrinking and thinning for decades due to global warming, indicating a long-term reduction in sea ice extent and volume."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "",
+      "confidence": 0.8,
+      "raw": "```json\n{\n    \"assigned_label\": \"SUPPORT\",\n    \"argument\": \"The documents provide evidence that Arctic sea ice is shrinking and thinning due to global warming, which directly supports the claim that there is now less sea ice on Earth than at any time on record.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 3\",\n            \"quote\": \"Global warming has led to decades of shrinking and thinning of the Arctic sea ice\",\n            \"reason\": \"This directly states that Arctic sea ice has been shrinking and thinning for decades due to global warming, indicating a long-term reduction in sea ice extent and volume.\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"\",\n    \"confidence\": 0.8\n}\n```"
+    },
+    "advocate_b_report": {
+      "role": "advocate_2",
+      "assigned_label": "REFUTE",
+      "argument": "The claim states there is now less sea ice on Earth than at any time on record, implying a current absolute minimum. The documents do not provide any explicit statement that current sea ice extent is the lowest on record. DOC 3 mentions 'decades of shrinking and thinning of the Arctic sea ice,' but this describes a trend over decades, not a definitive record low at the present moment. DOC 1 describes seasonal sea ice coverage in specific regions, but does not compare current levels to historical records. DOC 2 and DOC 4 discuss ice melt and sea level rise in general or during the Holocene, but do not state that current sea ice is at a record low. Since no document explicitly states that current sea ice is at a record low, and the claim requires such a statement for support, the documents fail to support the claim's core proposition.",
+      "citations": [],
+      "invalid_citations": [],
+      "no_evidence": true,
+      "no_evidence_reason": "No verbatim quote in the documents explicitly states that there is currently less sea ice on Earth than at any time on record. The documents discuss sea ice presence, shrinking trends, and past ice melt, but none provide a direct statement about current sea ice being at a record low compared to all historical records.",
+      "confidence": 0.9,
+      "raw": "```json\n{\n    \"assigned_label\": \"REFUTE\",\n    \"argument\": \"The claim states there is now less sea ice on Earth than at any time on record, implying a current absolute minimum. The documents do not provide any explicit statement that current sea ice extent is the lowest on record. DOC 3 mentions 'decades of shrinking and thinning of the Arctic sea ice,' but this describes a trend over decades, not a definitive record low at the present moment. DOC 1 describes seasonal sea ice coverage in specific regions, but does not compare current levels to historical records. DOC 2 and DOC 4 discuss ice melt and sea level rise in general or during the Holocene, but do not state that current sea ice is at a record low. Since no document explicitly states that current sea ice is at a record low, and the claim requires such a statement for support, the documents fail to support the claim's core proposition.\",\n    \"citations\": [],\n    \"no_evidence\": true,\n    \"no_evidence_reason\": \"No verbatim quote in the documents explicitly states that there is currently less sea ice on Earth than at any time on record. The documents discuss sea ice presence, shrinking trends, and past ice melt, but none provide a direct statement about current sea ice being at a record low compared to all historical records.\",\n    \"confidence\": 0.9\n}\n```"
+    },
+    "judge_report": {
+      "final_label_raw": "NOT_ENOUGH_INFO",
+      "final_label_after_guard": "NOT_ENOUGH_INFO",
+      "winning_agent": "proposer",
+      "rationale": "The claim's CORE proposition is that current global sea ice extent is at a record low for the entire observational record. No document provides a verbatim statement that current sea ice is less than at any time on record. DOC 3 states 'Global warming has led to decades of shrinking and thinning of the Arctic sea ice,' which describes a long-term trend but does not explicitly confirm a current record low. DOC 1 describes seasonal ice coverage, DOC 2 predicts future changes, and DOC 4 discusses Holocene ice melt. None of these citations entail or contradict the CORE proposition about a present-day global record low.",
+      "selected_citations": [],
+      "invalid_selected_citations": [],
+      "ignored_reasons": [
+        "The advocate_1 citation from DOC 3 was ignored because it does not verbatim state the sea ice is currently at a record low; it only describes a shrinking trend."
+      ],
+      "guard_reasons": [],
+      "confidence": 0.6,
+      "raw": "{\n  \"final_label\": \"NOT_ENOUGH_INFO\",\n  \"winning_agent\": \"proposer\",\n  \"rationale\": \"The claim's CORE proposition is that current global sea ice extent is at a record low for the entire observational record. No document provides a verbatim statement that current sea ice is less than at any time on record. DOC 3 states 'Global warming has led to decades of shrinking and thinning of the Arctic sea ice,' which describes a long-term trend but does not explicitly confirm a current record low. DOC 1 describes seasonal ice coverage, DOC 2 predicts future changes, and DOC 4 discusses Holocene ice melt. None of these citations entail or contradict the CORE proposition about a present-day global record low.\",\n  \"selected_citations\": [],\n  \"ignored_reasons\": [\"The advocate_1 citation from DOC 3 was ignored because it does not verbatim state the sea ice is currently at a record low; it only describes a shrinking trend.\"],\n  \"confidence\": 0.9\n}"
+    }
+  }
+}

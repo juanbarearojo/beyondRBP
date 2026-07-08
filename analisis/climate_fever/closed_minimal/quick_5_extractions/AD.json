@@ -1,0 +1,207 @@
+{
+  "id": "2128",
+  "claim": "Less than half of published scientists endorse global warming",
+  "label": "NOT_ENOUGH_INFO",
+  "evidence": [],
+  "doc_associated": [
+    "TITLE: An Inconvenient Truth\nTEXT: A 2004 survey, by Naomi Oreskes of 928 peer-reviewed scientific articles on global climate change published between 1993 and 2003.",
+    "TITLE: Scientific consensus on climate change\nTEXT: Of these, 97% agree, explicitly or implicitly, that global warming is happening and is human-caused. Various surveys have been conducted to evaluate scientific opinion on global warming. Over 99.99% of climate scientists did not reject AGW in their peer-reviewed research. Scientists Reach 100% Consensus on Anthropogenic Global Warming."
+  ],
+  "pred_label": "NOT_ENOUGH_INFO",
+  "pred_rationale": "The claim's CORE proposition is 'less than half of published scientists endorse global warming.' The documents only provide information about scientists who have published specifically on climate change. DOC 1 states: 'A 2004 survey, by Naomi Oreskes of 928 peer-reviewed scientific articles on global climate change published between 1993 and 2003.' DOC 2 states: 'Of these, 97% agree, explicitly or implicitly, that global warming is happening and is human-caused.' The phrase 'Of these' refers back to the specific 928 articles on climate change from DOC 1. There is no data in the documents about what proportion of all 'published scientists' (across all scientific fields) endorse global warming. Therefore, neither the CORE proposition's entailment nor its contradiction can be established using verbatim citations from the provided documents.",
+  "final_label": "NOT_ENOUGH_INFO",
+  "confidence": 0.6,
+  "need_search": false,
+  "normalized": {},
+  "retrieved_evidence": [],
+  "grounded_facts": [
+    {
+      "fact": "Of these, 97% agree, explicitly or implicitly, that global warming is happening and is human-caused.",
+      "source_title": "DOC 2",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": true
+    },
+    {
+      "fact": "Scientists Reach 100% Consensus on Anthropogenic Global Warming.",
+      "source_title": "DOC 2",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": true
+    },
+    {
+      "fact": "A 2004 survey, by Naomi Oreskes of 928 peer-reviewed scientific articles on global climate change published between 1993 and 2003.",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    },
+    {
+      "fact": "Of these, 97% agree, explicitly or implicitly, that global warming is happening and is human-caused.",
+      "source_title": "DOC 2",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    },
+    {
+      "fact": "A 2004 survey, by Naomi Oreskes of 928 peer-reviewed scientific articles on global climate change published between 1993 and 2003.",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": false
+    },
+    {
+      "fact": "Of these, 97% agree, explicitly or implicitly, that global warming is happening and is human-caused.",
+      "source_title": "DOC 2",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": false
+    }
+  ],
+  "decision": {
+    "label": "NOT_ENOUGH_INFO",
+    "confidence": 0.6,
+    "rationale": "The claim's CORE proposition is 'less than half of published scientists endorse global warming.' The documents only provide information about scientists who have published specifically on climate change. DOC 1 states: 'A 2004 survey, by Naomi Oreskes of 928 peer-reviewed scientific articles on global climate change published between 1993 and 2003.' DOC 2 states: 'Of these, 97% agree, explicitly or implicitly, that global warming is happening and is human-caused.' The phrase 'Of these' refers back to the specific 928 articles on climate change from DOC 1. There is no data in the documents about what proportion of all 'published scientists' (across all scientific fields) endorse global warming. Therefore, neither the CORE proposition's entailment nor its contradiction can be established using verbatim citations from the provided documents.",
+    "bridges_used": [],
+    "missing_slots": [],
+    "need_search": false,
+    "winning_agent": "advocate_2",
+    "guard_reasons": []
+  },
+  "critic_report": {},
+  "verifier_report": {
+    "final_label_raw": "NOT_ENOUGH_INFO",
+    "final_label_after_guard": "NOT_ENOUGH_INFO",
+    "winning_agent": "advocate_2",
+    "rationale": "The claim's CORE proposition is 'less than half of published scientists endorse global warming.' The documents only provide information about scientists who have published specifically on climate change. DOC 1 states: 'A 2004 survey, by Naomi Oreskes of 928 peer-reviewed scientific articles on global climate change published between 1993 and 2003.' DOC 2 states: 'Of these, 97% agree, explicitly or implicitly, that global warming is happening and is human-caused.' The phrase 'Of these' refers back to the specific 928 articles on climate change from DOC 1. There is no data in the documents about what proportion of all 'published scientists' (across all scientific fields) endorse global warming. Therefore, neither the CORE proposition's entailment nor its contradiction can be established using verbatim citations from the provided documents.",
+    "selected_citations": [
+      {
+        "doc_id": "DOC 1",
+        "quote": "A 2004 survey, by Naomi Oreskes of 928 peer-reviewed scientific articles on global climate change published between 1993 and 2003.",
+        "reason": "Shows the scope of the survey is limited to articles on climate change, not all published scientists."
+      },
+      {
+        "doc_id": "DOC 2",
+        "quote": "Of these, 97% agree, explicitly or implicitly, that global warming is happening and is human-caused.",
+        "reason": "Confirms the 97% figure applies to the specific subset of articles mentioned in DOC 1, not to the broader population of 'published scientists'."
+      }
+    ],
+    "invalid_selected_citations": [],
+    "ignored_reasons": [
+      "The proposer's citation 'Scientists Reach 100% Consensus on Anthropogenic Global Warming.' is not decisive because it lacks context specifying which group of scientists it refers to, and the documents do not define 'published scientists' or provide a denominator for that group."
+    ],
+    "guard_reasons": [],
+    "confidence": 0.6,
+    "raw": "```json\n{\n  \"final_label\": \"NOT_ENOUGH_INFO\",\n  \"winning_agent\": \"advocate_2\",\n  \"rationale\": \"The claim's CORE proposition is 'less than half of published scientists endorse global warming.' The documents only provide information about scientists who have published specifically on climate change. DOC 1 states: 'A 2004 survey, by Naomi Oreskes of 928 peer-reviewed scientific articles on global climate change published between 1993 and 2003.' DOC 2 states: 'Of these, 97% agree, explicitly or implicitly, that global warming is happening and is human-caused.' The phrase 'Of these' refers back to the specific 928 articles on climate change from DOC 1. There is no data in the documents about what proportion of all 'published scientists' (across all scientific fields) endorse global warming. Therefore, neither the CORE proposition's entailment nor its contradiction can be established using verbatim citations from the provided documents.\",\n  \"selected_citations\": [\n    {\"doc_id\": \"DOC 1\", \"quote\": \"A 2004 survey, by Naomi Oreskes of 928 peer-reviewed scientific articles on global climate change published between 1993 and 2003.\", \"reason\": \"Shows the scope of the survey is limited to articles on climate change, not all published scientists.\"},\n    {\"doc_id\": \"DOC 2\", \"quote\": \"Of these, 97% agree, explicitly or implicitly, that global warming is happening and is human-caused.\", \"reason\": \"Confirms the 97% figure applies to the specific subset of articles mentioned in DOC 1, not to the broader population of 'published scientists'.\"}\n  ],\n  \"ignored_reasons\": [\"The proposer's citation 'Scientists Reach 100% Consensus on Anthropogenic Global Warming.' is not decisive because it lacks context specifying which group of scientists it refers to, and the documents do not define 'published scientists' or provide a denominator for that group.\"],\n  \"confidence\": 0.9\n}\n```"
+  },
+  "web_evidence": [],
+  "web_failed": false,
+  "web_sources_used": [],
+  "initial_evidence": [],
+  "evidence_pool": [],
+  "pipeline": {
+    "type": "langgraph_closed_strict_debate",
+    "max_iter": 0,
+    "search_iterations": 0
+  },
+  "decoding": {
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "closed_reports": {
+    "proposer_report": {
+      "role": "proposer",
+      "label": "REFUTE",
+      "rationale": "The documents indicate that 97% of surveyed scientific articles agree on global warming, and scientists reach 100% consensus on anthropogenic global warming, which contradicts the claim that less than half endorse it.",
+      "citations": [
+        {
+          "doc_id": "DOC 2",
+          "quote": "Of these, 97% agree, explicitly or implicitly, that global warming is happening and is human-caused.",
+          "reason": "This directly refutes the claim by showing a high percentage of endorsement."
+        },
+        {
+          "doc_id": "DOC 2",
+          "quote": "Scientists Reach 100% Consensus on Anthropogenic Global Warming.",
+          "reason": "This further refutes the claim by indicating complete consensus among scientists."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "confidence": 0.9,
+      "raw": "```json\n{\n  \"label\": \"REFUTE\",\n  \"rationale\": \"The documents indicate that 97% of surveyed scientific articles agree on global warming, and scientists reach 100% consensus on anthropogenic global warming, which contradicts the claim that less than half endorse it.\",\n  \"citations\": [\n    {\"doc_id\": \"DOC 2\", \"quote\": \"Of these, 97% agree, explicitly or implicitly, that global warming is happening and is human-caused.\", \"reason\": \"This directly refutes the claim by showing a high percentage of endorsement.\"},\n    {\"doc_id\": \"DOC 2\", \"quote\": \"Scientists Reach 100% Consensus on Anthropogenic Global Warming.\", \"reason\": \"This further refutes the claim by indicating complete consensus among scientists.\"}\n  ],\n  \"no_evidence\": false,\n  \"confidence\": 0.9\n}\n```"
+    },
+    "advocate_labels": [
+      "SUPPORT",
+      "NOT_ENOUGH_INFO"
+    ],
+    "advocate_a_report": {
+      "role": "advocate_1",
+      "assigned_label": "SUPPORT",
+      "argument": "The documents provide evidence that less than half of published scientists endorse global warming by showing that only a subset of scientists were surveyed and that consensus percentages refer to specific groups, not all published scientists.",
+      "citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "A 2004 survey, by Naomi Oreskes of 928 peer-reviewed scientific articles on global climate change published between 1993 and 2003.",
+          "reason": "This shows the survey covered only 928 articles over a 10-year period, which represents a small fraction of all published scientists, supporting that less than half were surveyed."
+        },
+        {
+          "doc_id": "DOC 2",
+          "quote": "Of these, 97% agree, explicitly or implicitly, that global warming is happening and is human-caused.",
+          "reason": "The phrase 'Of these' refers to the specific 928 articles from DOC 1, not all published scientists, indicating the consensus is limited to that subset."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "",
+      "confidence": 0.8,
+      "raw": "```json\n{\n    \"assigned_label\": \"SUPPORT\",\n    \"argument\": \"The documents provide evidence that less than half of published scientists endorse global warming by showing that only a subset of scientists were surveyed and that consensus percentages refer to specific groups, not all published scientists.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"A 2004 survey, by Naomi Oreskes of 928 peer-reviewed scientific articles on global climate change published between 1993 and 2003.\",\n            \"reason\": \"This shows the survey covered only 928 articles over a 10-year period, which represents a small fraction of all published scientists, supporting that less than half were surveyed.\"\n        },\n        {\n            \"doc_id\": \"DOC 2\",\n            \"quote\": \"Of these, 97% agree, explicitly or implicitly, that global warming is happening and is human-caused.\",\n            \"reason\": \"The phrase 'Of these' refers to the specific 928 articles from DOC 1, not all published scientists, indicating the consensus is limited to that subset.\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"\",\n    \"confidence\": 0.8\n}\n```"
+    },
+    "advocate_b_report": {
+      "role": "advocate_2",
+      "assigned_label": "NOT_ENOUGH_INFO",
+      "argument": "The documents provide information about consensus percentages among scientists who have published on climate change, but do not provide data about what proportion of 'published scientists' (all scientists who have published, regardless of field) endorse global warming. The claim requires evidence about the total population of published scientists, not just those who have published on climate change.",
+      "citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "A 2004 survey, by Naomi Oreskes of 928 peer-reviewed scientific articles on global climate change published between 1993 and 2003.",
+          "reason": "This shows the survey only examined articles specifically on global climate change, not all published scientists across all fields."
+        },
+        {
+          "doc_id": "DOC 2",
+          "quote": "Of these, 97% agree, explicitly or implicitly, that global warming is happening and is human-caused.",
+          "reason": "This percentage refers to the subset of articles on climate change, not to all published scientists across all scientific disciplines."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "The documents contain relevant information about scientific consensus, but do not provide the specific data needed to evaluate the claim about 'less than half of published scientists'.",
+      "confidence": 0.9,
+      "raw": "```json\n{\n    \"assigned_label\": \"NOT_ENOUGH_INFO\",\n    \"argument\": \"The documents provide information about consensus percentages among scientists who have published on climate change, but do not provide data about what proportion of 'published scientists' (all scientists who have published, regardless of field) endorse global warming. The claim requires evidence about the total population of published scientists, not just those who have published on climate change.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"A 2004 survey, by Naomi Oreskes of 928 peer-reviewed scientific articles on global climate change published between 1993 and 2003.\",\n            \"reason\": \"This shows the survey only examined articles specifically on global climate change, not all published scientists across all fields.\"\n        },\n        {\n            \"doc_id\": \"DOC 2\",\n            \"quote\": \"Of these, 97% agree, explicitly or implicitly, that global warming is happening and is human-caused.\",\n            \"reason\": \"This percentage refers to the subset of articles on climate change, not to all published scientists across all scientific disciplines.\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"The documents contain relevant information about scientific consensus, but do not provide the specific data needed to evaluate the claim about 'less than half of published scientists'.\",\n    \"confidence\": 0.9\n}\n```"
+    },
+    "judge_report": {
+      "final_label_raw": "NOT_ENOUGH_INFO",
+      "final_label_after_guard": "NOT_ENOUGH_INFO",
+      "winning_agent": "advocate_2",
+      "rationale": "The claim's CORE proposition is 'less than half of published scientists endorse global warming.' The documents only provide information about scientists who have published specifically on climate change. DOC 1 states: 'A 2004 survey, by Naomi Oreskes of 928 peer-reviewed scientific articles on global climate change published between 1993 and 2003.' DOC 2 states: 'Of these, 97% agree, explicitly or implicitly, that global warming is happening and is human-caused.' The phrase 'Of these' refers back to the specific 928 articles on climate change from DOC 1. There is no data in the documents about what proportion of all 'published scientists' (across all scientific fields) endorse global warming. Therefore, neither the CORE proposition's entailment nor its contradiction can be established using verbatim citations from the provided documents.",
+      "selected_citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "A 2004 survey, by Naomi Oreskes of 928 peer-reviewed scientific articles on global climate change published between 1993 and 2003.",
+          "reason": "Shows the scope of the survey is limited to articles on climate change, not all published scientists."
+        },
+        {
+          "doc_id": "DOC 2",
+          "quote": "Of these, 97% agree, explicitly or implicitly, that global warming is happening and is human-caused.",
+          "reason": "Confirms the 97% figure applies to the specific subset of articles mentioned in DOC 1, not to the broader population of 'published scientists'."
+        }
+      ],
+      "invalid_selected_citations": [],
+      "ignored_reasons": [
+        "The proposer's citation 'Scientists Reach 100% Consensus on Anthropogenic Global Warming.' is not decisive because it lacks context specifying which group of scientists it refers to, and the documents do not define 'published scientists' or provide a denominator for that group."
+      ],
+      "guard_reasons": [],
+      "confidence": 0.6,
+      "raw": "```json\n{\n  \"final_label\": \"NOT_ENOUGH_INFO\",\n  \"winning_agent\": \"advocate_2\",\n  \"rationale\": \"The claim's CORE proposition is 'less than half of published scientists endorse global warming.' The documents only provide information about scientists who have published specifically on climate change. DOC 1 states: 'A 2004 survey, by Naomi Oreskes of 928 peer-reviewed scientific articles on global climate change published between 1993 and 2003.' DOC 2 states: 'Of these, 97% agree, explicitly or implicitly, that global warming is happening and is human-caused.' The phrase 'Of these' refers back to the specific 928 articles on climate change from DOC 1. There is no data in the documents about what proportion of all 'published scientists' (across all scientific fields) endorse global warming. Therefore, neither the CORE proposition's entailment nor its contradiction can be established using verbatim citations from the provided documents.\",\n  \"selected_citations\": [\n    {\"doc_id\": \"DOC 1\", \"quote\": \"A 2004 survey, by Naomi Oreskes of 928 peer-reviewed scientific articles on global climate change published between 1993 and 2003.\", \"reason\": \"Shows the scope of the survey is limited to articles on climate change, not all published scientists.\"},\n    {\"doc_id\": \"DOC 2\", \"quote\": \"Of these, 97% agree, explicitly or implicitly, that global warming is happening and is human-caused.\", \"reason\": \"Confirms the 97% figure applies to the specific subset of articles mentioned in DOC 1, not to the broader population of 'published scientists'.\"}\n  ],\n  \"ignored_reasons\": [\"The proposer's citation 'Scientists Reach 100% Consensus on Anthropogenic Global Warming.' is not decisive because it lacks context specifying which group of scientists it refers to, and the documents do not define 'published scientists' or provide a denominator for that group.\"],\n  \"confidence\": 0.9\n}\n```"
+    }
+  }
+}

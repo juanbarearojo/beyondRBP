@@ -1,0 +1,186 @@
+{
+  "id": "2763",
+  "claim": "The long term trend from albedo is of cooling.",
+  "label": "SUPPORT",
+  "evidence": [],
+  "doc_associated": [
+    "TITLE: Albedo\nTEXT: The scattering of radiation causes atmospheric cooling, whereas absorption can cause atmospheric warming. [citation needed] Arctic regions notably release more heat back into space than what they absorb, effectively cooling the Earth. A layer of snowfall increases local albedo, reflecting away sunlight, leading to local cooling.",
+    "TITLE: Ice age\nTEXT: An ice age is a long period of reduction in the temperature of the Earth's surface and atmosphere, resulting in the presence or expansion of continental and polar ice sheets and alpine glaciers.",
+    "TITLE: Little Ice Age\nTEXT: Orbital forcing from cycles in the earth's orbit around the sun has, for the past 2,000 years, caused a long-term northern hemisphere cooling trend that continued through the Middle Ages and the Little Ice Age."
+  ],
+  "pred_label": "REFUTE",
+  "pred_rationale": "The claim's CORE proposition is that the long-term trend is *from albedo* and is of cooling. DOC 1 provides examples of albedo causing cooling effects (Arctic regions, snowfall), but these are described as present or local effects, not a 'long-term trend.' DOC 3 explicitly states the cause of a long-term cooling trend: 'Orbital forcing... has... caused a long-term northern hemisphere cooling trend.' This directly contradicts the claim's attribution of the long-term trend to albedo. Since the documents provide a citation explicitly attributing the long-term cooling trend to orbital forcing, not albedo, the CORE is contradicted.",
+  "final_label": "REFUTE",
+  "confidence": 0.9,
+  "need_search": false,
+  "normalized": {},
+  "retrieved_evidence": [],
+  "grounded_facts": [
+    {
+      "fact": "Arctic regions notably release more heat back into space than what they absorb, effectively cooling the Earth.",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    },
+    {
+      "fact": "A layer of snowfall increases local albedo, reflecting away sunlight, leading to local cooling.",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    },
+    {
+      "fact": "Orbital forcing from cycles in the earth's orbit around the sun has, for the past 2,000 years, caused a long-term northern hemisphere cooling trend that continued through the Middle Ages and the Little Ice Age.",
+      "source_title": "DOC 3",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": true
+    },
+    {
+      "fact": "Arctic regions notably release more heat back into space than what they absorb, effectively cooling the Earth.",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": false
+    },
+    {
+      "fact": "Orbital forcing from cycles in the earth's orbit around the sun has, for the past 2,000 years, caused a long-term northern hemisphere cooling trend that continued through the Middle Ages and the Little Ice Age.",
+      "source_title": "DOC 3",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": false
+    }
+  ],
+  "decision": {
+    "label": "REFUTE",
+    "confidence": 0.9,
+    "rationale": "The claim's CORE proposition is that the long-term trend is *from albedo* and is of cooling. DOC 1 provides examples of albedo causing cooling effects (Arctic regions, snowfall), but these are described as present or local effects, not a 'long-term trend.' DOC 3 explicitly states the cause of a long-term cooling trend: 'Orbital forcing... has... caused a long-term northern hemisphere cooling trend.' This directly contradicts the claim's attribution of the long-term trend to albedo. Since the documents provide a citation explicitly attributing the long-term cooling trend to orbital forcing, not albedo, the CORE is contradicted.",
+    "bridges_used": [],
+    "missing_slots": [],
+    "need_search": false,
+    "winning_agent": "advocate_1",
+    "guard_reasons": []
+  },
+  "critic_report": {},
+  "verifier_report": {
+    "final_label_raw": "REFUTE",
+    "final_label_after_guard": "REFUTE",
+    "winning_agent": "advocate_1",
+    "rationale": "The claim's CORE proposition is that the long-term trend is *from albedo* and is of cooling. DOC 1 provides examples of albedo causing cooling effects (Arctic regions, snowfall), but these are described as present or local effects, not a 'long-term trend.' DOC 3 explicitly states the cause of a long-term cooling trend: 'Orbital forcing... has... caused a long-term northern hemisphere cooling trend.' This directly contradicts the claim's attribution of the long-term trend to albedo. Since the documents provide a citation explicitly attributing the long-term cooling trend to orbital forcing, not albedo, the CORE is contradicted.",
+    "selected_citations": [
+      {
+        "doc_id": "DOC 3",
+        "quote": "Orbital forcing from cycles in the earth's orbit around the sun has, for the past 2,000 years, caused a long-term northern hemisphere cooling trend that continued through the Middle Ages and the Little Ice Age.",
+        "reason": "Explicitly identifies orbital forcing, not albedo, as the cause of the long-term cooling trend, directly contradicting the claim's core proposition."
+      }
+    ],
+    "invalid_selected_citations": [],
+    "ignored_reasons": [
+      "The proposer's citations from DOC 1 show albedo can cause cooling, but they do not support that the *long-term trend* is from albedo."
+    ],
+    "guard_reasons": [],
+    "confidence": 0.9,
+    "raw": "{\n  \"final_label\": \"REFUTE\",\n  \"winning_agent\": \"advocate_1\",\n  \"rationale\": \"The claim's CORE proposition is that the long-term trend is *from albedo* and is of cooling. DOC 1 provides examples of albedo causing cooling effects (Arctic regions, snowfall), but these are described as present or local effects, not a 'long-term trend.' DOC 3 explicitly states the cause of a long-term cooling trend: 'Orbital forcing... has... caused a long-term northern hemisphere cooling trend.' This directly contradicts the claim's attribution of the long-term trend to albedo. Since the documents provide a citation explicitly attributing the long-term cooling trend to orbital forcing, not albedo, the CORE is contradicted.\",\n  \"selected_citations\": [\n    {\n      \"doc_id\": \"DOC 3\",\n      \"quote\": \"Orbital forcing from cycles in the earth's orbit around the sun has, for the past 2,000 years, caused a long-term northern hemisphere cooling trend that continued through the Middle Ages and the Little Ice Age.\",\n      \"reason\": \"Explicitly identifies orbital forcing, not albedo, as the cause of the long-term cooling trend, directly contradicting the claim's core proposition.\"\n    }\n  ],\n  \"ignored_reasons\": [\"The proposer's citations from DOC 1 show albedo can cause cooling, but they do not support that the *long-term trend* is from albedo.\"],\n  \"confidence\": 0.9\n}"
+  },
+  "web_evidence": [],
+  "web_failed": false,
+  "web_sources_used": [],
+  "initial_evidence": [],
+  "evidence_pool": [],
+  "pipeline": {
+    "type": "langgraph_closed_strict_debate",
+    "max_iter": 0,
+    "search_iterations": 0
+  },
+  "decoding": {
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "closed_reports": {
+    "proposer_report": {
+      "role": "proposer",
+      "label": "SUPPORT",
+      "rationale": "DOC 1 states that Arctic regions 'effectively cool the Earth' due to albedo effects, and that increased albedo from snowfall leads to 'local cooling'. This directly supports the claim that albedo has a cooling trend.",
+      "citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "Arctic regions notably release more heat back into space than what they absorb, effectively cooling the Earth.",
+          "reason": "Explicitly states albedo effect causes cooling"
+        },
+        {
+          "doc_id": "DOC 1",
+          "quote": "A layer of snowfall increases local albedo, reflecting away sunlight, leading to local cooling.",
+          "reason": "Shows albedo increase causes cooling"
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "confidence": 0.9,
+      "raw": "```json\n{\n  \"label\": \"SUPPORT\",\n  \"rationale\": \"DOC 1 states that Arctic regions 'effectively cool the Earth' due to albedo effects, and that increased albedo from snowfall leads to 'local cooling'. This directly supports the claim that albedo has a cooling trend.\",\n  \"citations\": [\n    {\"doc_id\": \"DOC 1\", \"quote\": \"Arctic regions notably release more heat back into space than what they absorb, effectively cooling the Earth.\", \"reason\": \"Explicitly states albedo effect causes cooling\"},\n    {\"doc_id\": \"DOC 1\", \"quote\": \"A layer of snowfall increases local albedo, reflecting away sunlight, leading to local cooling.\", \"reason\": \"Shows albedo increase causes cooling\"}\n  ],\n  \"no_evidence\": false,\n  \"confidence\": 0.9\n}\n```"
+    },
+    "advocate_labels": [
+      "REFUTE",
+      "NOT_ENOUGH_INFO"
+    ],
+    "advocate_a_report": {
+      "role": "advocate_1",
+      "assigned_label": "REFUTE",
+      "argument": "The documents do not support the claim that the long-term trend from albedo is of cooling. Instead, DOC 1 states that Arctic regions 'effectively cool[ing] the Earth' is a present effect, not a long-term trend. DOC 3 explicitly identifies a 'long-term northern hemisphere cooling trend' as being caused by 'orbital forcing,' not albedo. No document attributes a long-term cooling trend to albedo.",
+      "citations": [
+        {
+          "doc_id": "DOC 3",
+          "quote": "Orbital forcing from cycles in the earth's orbit around the sun has, for the past 2,000 years, caused a long-term northern hemisphere cooling trend that continued through the Middle Ages and the Little Ice Age.",
+          "reason": "This explicitly attributes the long-term cooling trend to orbital forcing, not albedo, contradicting the claim's core proposition that the trend is from albedo."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "",
+      "confidence": 0.9,
+      "raw": "```json\n{\n    \"assigned_label\": \"REFUTE\",\n    \"argument\": \"The documents do not support the claim that the long-term trend from albedo is of cooling. Instead, DOC 1 states that Arctic regions 'effectively cool[ing] the Earth' is a present effect, not a long-term trend. DOC 3 explicitly identifies a 'long-term northern hemisphere cooling trend' as being caused by 'orbital forcing,' not albedo. No document attributes a long-term cooling trend to albedo.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 3\",\n            \"quote\": \"Orbital forcing from cycles in the earth's orbit around the sun has, for the past 2,000 years, caused a long-term northern hemisphere cooling trend that continued through the Middle Ages and the Little Ice Age.\",\n            \"reason\": \"This explicitly attributes the long-term cooling trend to orbital forcing, not albedo, contradicting the claim's core proposition that the trend is from albedo.\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"\",\n    \"confidence\": 0.9\n}\n```"
+    },
+    "advocate_b_report": {
+      "role": "advocate_2",
+      "assigned_label": "NOT_ENOUGH_INFO",
+      "argument": "The documents mention cooling effects related to albedo in specific contexts (Arctic regions, local snowfall) and discuss long-term cooling trends from orbital forcing, but no document explicitly states that 'the long term trend from albedo is of cooling' as a general, direct proposition. The claim requires evidence that albedo specifically causes a long-term cooling trend, but the documents only provide isolated examples or discuss other cooling mechanisms.",
+      "citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "Arctic regions notably release more heat back into space than what they absorb, effectively cooling the Earth.",
+          "reason": "Shows a cooling effect from albedo in a specific region, but not a general long-term trend."
+        },
+        {
+          "doc_id": "DOC 3",
+          "quote": "Orbital forcing from cycles in the earth's orbit around the sun has, for the past 2,000 years, caused a long-term northern hemisphere cooling trend that continued through the Middle Ages and the Little Ice Age.",
+          "reason": "Discusses a long-term cooling trend, but attributes it to orbital forcing, not albedo."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "None",
+      "confidence": 0.8,
+      "raw": "```json\n{\n    \"assigned_label\": \"NOT_ENOUGH_INFO\",\n    \"argument\": \"The documents mention cooling effects related to albedo in specific contexts (Arctic regions, local snowfall) and discuss long-term cooling trends from orbital forcing, but no document explicitly states that 'the long term trend from albedo is of cooling' as a general, direct proposition. The claim requires evidence that albedo specifically causes a long-term cooling trend, but the documents only provide isolated examples or discuss other cooling mechanisms.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"Arctic regions notably release more heat back into space than what they absorb, effectively cooling the Earth.\",\n            \"reason\": \"Shows a cooling effect from albedo in a specific region, but not a general long-term trend.\"\n        },\n        {\n            \"doc_id\": \"DOC 3\",\n            \"quote\": \"Orbital forcing from cycles in the earth's orbit around the sun has, for the past 2,000 years, caused a long-term northern hemisphere cooling trend that continued through the Middle Ages and the Little Ice Age.\",\n            \"reason\": \"Discusses a long-term cooling trend, but attributes it to orbital forcing, not albedo.\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": null,\n    \"confidence\": 0.8\n}\n```"
+    },
+    "judge_report": {
+      "final_label_raw": "REFUTE",
+      "final_label_after_guard": "REFUTE",
+      "winning_agent": "advocate_1",
+      "rationale": "The claim's CORE proposition is that the long-term trend is *from albedo* and is of cooling. DOC 1 provides examples of albedo causing cooling effects (Arctic regions, snowfall), but these are described as present or local effects, not a 'long-term trend.' DOC 3 explicitly states the cause of a long-term cooling trend: 'Orbital forcing... has... caused a long-term northern hemisphere cooling trend.' This directly contradicts the claim's attribution of the long-term trend to albedo. Since the documents provide a citation explicitly attributing the long-term cooling trend to orbital forcing, not albedo, the CORE is contradicted.",
+      "selected_citations": [
+        {
+          "doc_id": "DOC 3",
+          "quote": "Orbital forcing from cycles in the earth's orbit around the sun has, for the past 2,000 years, caused a long-term northern hemisphere cooling trend that continued through the Middle Ages and the Little Ice Age.",
+          "reason": "Explicitly identifies orbital forcing, not albedo, as the cause of the long-term cooling trend, directly contradicting the claim's core proposition."
+        }
+      ],
+      "invalid_selected_citations": [],
+      "ignored_reasons": [
+        "The proposer's citations from DOC 1 show albedo can cause cooling, but they do not support that the *long-term trend* is from albedo."
+      ],
+      "guard_reasons": [],
+      "confidence": 0.9,
+      "raw": "{\n  \"final_label\": \"REFUTE\",\n  \"winning_agent\": \"advocate_1\",\n  \"rationale\": \"The claim's CORE proposition is that the long-term trend is *from albedo* and is of cooling. DOC 1 provides examples of albedo causing cooling effects (Arctic regions, snowfall), but these are described as present or local effects, not a 'long-term trend.' DOC 3 explicitly states the cause of a long-term cooling trend: 'Orbital forcing... has... caused a long-term northern hemisphere cooling trend.' This directly contradicts the claim's attribution of the long-term trend to albedo. Since the documents provide a citation explicitly attributing the long-term cooling trend to orbital forcing, not albedo, the CORE is contradicted.\",\n  \"selected_citations\": [\n    {\n      \"doc_id\": \"DOC 3\",\n      \"quote\": \"Orbital forcing from cycles in the earth's orbit around the sun has, for the past 2,000 years, caused a long-term northern hemisphere cooling trend that continued through the Middle Ages and the Little Ice Age.\",\n      \"reason\": \"Explicitly identifies orbital forcing, not albedo, as the cause of the long-term cooling trend, directly contradicting the claim's core proposition.\"\n    }\n  ],\n  \"ignored_reasons\": [\"The proposer's citations from DOC 1 show albedo can cause cooling, but they do not support that the *long-term trend* is from albedo.\"],\n  \"confidence\": 0.9\n}"
+    }
+  }
+}

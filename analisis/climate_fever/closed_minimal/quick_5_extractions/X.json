@@ -1,0 +1,137 @@
+{
+  "id": "2150",
+  "claim": "Adapting to global warming is cheaper than preventing it",
+  "label": "SUPPORT",
+  "evidence": [],
+  "doc_associated": [
+    "TITLE: Climate change adaptation\nTEXT: \"Geoengineering: How to Cool Earth--At a Price\". Adaptation is especially important in developing countries since those countries are bearing the brunt of the effects of global warming.",
+    "TITLE: Global warming\nTEXT: Successful adaptation is easier if there are substantial emission reductions. Adaptation is especially important in developing countries since they are predicted to bear the brunt of the effects of global warming. The capacity and potential for humans to adapt, called adaptive capacity, is unevenly distributed across different regions and populations, and developing countries generally have less capacity to adapt."
+  ],
+  "pred_label": "NOT_ENOUGH_INFO",
+  "pred_rationale": "The claim's CORE proposition is a comparative cost statement: 'Adapting to global warming is cheaper than preventing it.' Neither document provides any verbatim text comparing the costs of adaptation versus prevention. DOC 1 mentions 'Geoengineering: How to Cool Earth--At a Price' and that adaptation is important for developing countries, but does not compare its cost to prevention. DOC 2 discusses adaptation's importance and relationship to emission reductions, but contains no cost comparison. Since no cited text entails or contradicts the CORE cost comparison, NOT_ENOUGH_INFO is required.",
+  "final_label": "NOT_ENOUGH_INFO",
+  "confidence": 0.6,
+  "need_search": false,
+  "normalized": {},
+  "retrieved_evidence": [],
+  "grounded_facts": [
+    {
+      "fact": "Adaptation is especially important in developing countries since those countries are bearing the brunt of the effects of global warming.",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    },
+    {
+      "fact": "Adaptation is especially important in developing countries since they are predicted to bear the brunt of the effects of global warming.",
+      "source_title": "DOC 2",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    }
+  ],
+  "decision": {
+    "label": "NOT_ENOUGH_INFO",
+    "confidence": 0.6,
+    "rationale": "The claim's CORE proposition is a comparative cost statement: 'Adapting to global warming is cheaper than preventing it.' Neither document provides any verbatim text comparing the costs of adaptation versus prevention. DOC 1 mentions 'Geoengineering: How to Cool Earth--At a Price' and that adaptation is important for developing countries, but does not compare its cost to prevention. DOC 2 discusses adaptation's importance and relationship to emission reductions, but contains no cost comparison. Since no cited text entails or contradicts the CORE cost comparison, NOT_ENOUGH_INFO is required.",
+    "bridges_used": [],
+    "missing_slots": [],
+    "need_search": false,
+    "winning_agent": "proposer",
+    "guard_reasons": []
+  },
+  "critic_report": {},
+  "verifier_report": {
+    "final_label_raw": "NOT_ENOUGH_INFO",
+    "final_label_after_guard": "NOT_ENOUGH_INFO",
+    "winning_agent": "proposer",
+    "rationale": "The claim's CORE proposition is a comparative cost statement: 'Adapting to global warming is cheaper than preventing it.' Neither document provides any verbatim text comparing the costs of adaptation versus prevention. DOC 1 mentions 'Geoengineering: How to Cool Earth--At a Price' and that adaptation is important for developing countries, but does not compare its cost to prevention. DOC 2 discusses adaptation's importance and relationship to emission reductions, but contains no cost comparison. Since no cited text entails or contradicts the CORE cost comparison, NOT_ENOUGH_INFO is required.",
+    "selected_citations": [],
+    "invalid_selected_citations": [],
+    "ignored_reasons": [
+      "advocate_1's citations about adaptation importance do not address cost comparison",
+      "advocate_2's argument about lack of contradiction is correct but insufficient for REFUTE without explicit contradiction"
+    ],
+    "guard_reasons": [],
+    "confidence": 0.6,
+    "raw": "```json\n{\n  \"final_label\": \"NOT_ENOUGH_INFO\",\n  \"winning_agent\": \"proposer\",\n  \"rationale\": \"The claim's CORE proposition is a comparative cost statement: 'Adapting to global warming is cheaper than preventing it.' Neither document provides any verbatim text comparing the costs of adaptation versus prevention. DOC 1 mentions 'Geoengineering: How to Cool Earth--At a Price' and that adaptation is important for developing countries, but does not compare its cost to prevention. DOC 2 discusses adaptation's importance and relationship to emission reductions, but contains no cost comparison. Since no cited text entails or contradicts the CORE cost comparison, NOT_ENOUGH_INFO is required.\",\n  \"selected_citations\": [],\n  \"ignored_reasons\": [\"advocate_1's citations about adaptation importance do not address cost comparison\", \"advocate_2's argument about lack of contradiction is correct but insufficient for REFUTE without explicit contradiction\"],\n  \"confidence\": 1.0\n}\n```"
+  },
+  "web_evidence": [],
+  "web_failed": false,
+  "web_sources_used": [],
+  "initial_evidence": [],
+  "evidence_pool": [],
+  "pipeline": {
+    "type": "langgraph_closed_strict_debate",
+    "max_iter": 0,
+    "search_iterations": 0
+  },
+  "decoding": {
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "closed_reports": {
+    "proposer_report": {
+      "role": "proposer",
+      "label": "NOT_ENOUGH_INFO",
+      "rationale": "Neither document provides any explicit comparison of costs between adaptation and prevention of global warming. DOC 1 mentions adaptation is important and geoengineering has a price, but doesn't compare adaptation costs to prevention costs. DOC 2 discusses adaptation capacity and its relationship to emission reductions, but contains no cost comparison.",
+      "citations": [],
+      "invalid_citations": [],
+      "no_evidence": true,
+      "confidence": 0.0,
+      "raw": "```json\n{\n  \"label\": \"NOT_ENOUGH_INFO\",\n  \"rationale\": \"Neither document provides any explicit comparison of costs between adaptation and prevention of global warming. DOC 1 mentions adaptation is important and geoengineering has a price, but doesn't compare adaptation costs to prevention costs. DOC 2 discusses adaptation capacity and its relationship to emission reductions, but contains no cost comparison.\",\n  \"citations\": [],\n  \"no_evidence\": true,\n  \"confidence\": 0.0\n}\n```"
+    },
+    "advocate_labels": [
+      "SUPPORT",
+      "REFUTE"
+    ],
+    "advocate_a_report": {
+      "role": "advocate_1",
+      "assigned_label": "SUPPORT",
+      "argument": "The documents indicate that adaptation is a necessary and important response to global warming, particularly for developing countries that are most affected, suggesting it is a viable and potentially cost-effective strategy compared to prevention alone.",
+      "citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "Adaptation is especially important in developing countries since those countries are bearing the brunt of the effects of global warming.",
+          "reason": "This quote highlights the importance of adaptation as a response to global warming, implying it is a necessary and potentially cost-effective approach for the most affected regions."
+        },
+        {
+          "doc_id": "DOC 2",
+          "quote": "Adaptation is especially important in developing countries since they are predicted to bear the brunt of the effects of global warming.",
+          "reason": "This reinforces the emphasis on adaptation as a key strategy in addressing the impacts of global warming, supporting the notion that it is a critical and likely cost-effective measure."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "",
+      "confidence": 0.6,
+      "raw": "```json\n{\n    \"assigned_label\": \"SUPPORT\",\n    \"argument\": \"The documents indicate that adaptation is a necessary and important response to global warming, particularly for developing countries that are most affected, suggesting it is a viable and potentially cost-effective strategy compared to prevention alone.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"Adaptation is especially important in developing countries since those countries are bearing the brunt of the effects of global warming.\",\n            \"reason\": \"This quote highlights the importance of adaptation as a response to global warming, implying it is a necessary and potentially cost-effective approach for the most affected regions.\"\n        },\n        {\n            \"doc_id\": \"DOC 2\",\n            \"quote\": \"Adaptation is especially important in developing countries since they are predicted to bear the brunt of the effects of global warming.\",\n            \"reason\": \"This reinforces the emphasis on adaptation as a key strategy in addressing the impacts of global warming, supporting the notion that it is a critical and likely cost-effective measure.\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"\",\n    \"confidence\": 0.6\n}\n```"
+    },
+    "advocate_b_report": {
+      "role": "advocate_2",
+      "assigned_label": "REFUTE",
+      "argument": "The documents do not contain any information comparing the costs of adaptation versus prevention of global warming. There is no statement that adaptation is cheaper than prevention, nor any cost comparison data to support such a claim.",
+      "citations": [],
+      "invalid_citations": [],
+      "no_evidence": true,
+      "no_evidence_reason": "No verbatim quote in the provided documents explicitly contradicts the claim that 'Adapting to global warming is cheaper than preventing it.' The documents discuss adaptation importance and challenges, but do not mention cost comparisons between adaptation and prevention.",
+      "confidence": 0.0,
+      "raw": "```json\n{\n    \"assigned_label\": \"REFUTE\",\n    \"argument\": \"The documents do not contain any information comparing the costs of adaptation versus prevention of global warming. There is no statement that adaptation is cheaper than prevention, nor any cost comparison data to support such a claim.\",\n    \"citations\": [],\n    \"no_evidence\": true,\n    \"no_evidence_reason\": \"No verbatim quote in the provided documents explicitly contradicts the claim that 'Adapting to global warming is cheaper than preventing it.' The documents discuss adaptation importance and challenges, but do not mention cost comparisons between adaptation and prevention.\",\n    \"confidence\": 0.0\n}\n```"
+    },
+    "judge_report": {
+      "final_label_raw": "NOT_ENOUGH_INFO",
+      "final_label_after_guard": "NOT_ENOUGH_INFO",
+      "winning_agent": "proposer",
+      "rationale": "The claim's CORE proposition is a comparative cost statement: 'Adapting to global warming is cheaper than preventing it.' Neither document provides any verbatim text comparing the costs of adaptation versus prevention. DOC 1 mentions 'Geoengineering: How to Cool Earth--At a Price' and that adaptation is important for developing countries, but does not compare its cost to prevention. DOC 2 discusses adaptation's importance and relationship to emission reductions, but contains no cost comparison. Since no cited text entails or contradicts the CORE cost comparison, NOT_ENOUGH_INFO is required.",
+      "selected_citations": [],
+      "invalid_selected_citations": [],
+      "ignored_reasons": [
+        "advocate_1's citations about adaptation importance do not address cost comparison",
+        "advocate_2's argument about lack of contradiction is correct but insufficient for REFUTE without explicit contradiction"
+      ],
+      "guard_reasons": [],
+      "confidence": 0.6,
+      "raw": "```json\n{\n  \"final_label\": \"NOT_ENOUGH_INFO\",\n  \"winning_agent\": \"proposer\",\n  \"rationale\": \"The claim's CORE proposition is a comparative cost statement: 'Adapting to global warming is cheaper than preventing it.' Neither document provides any verbatim text comparing the costs of adaptation versus prevention. DOC 1 mentions 'Geoengineering: How to Cool Earth--At a Price' and that adaptation is important for developing countries, but does not compare its cost to prevention. DOC 2 discusses adaptation's importance and relationship to emission reductions, but contains no cost comparison. Since no cited text entails or contradicts the CORE cost comparison, NOT_ENOUGH_INFO is required.\",\n  \"selected_citations\": [],\n  \"ignored_reasons\": [\"advocate_1's citations about adaptation importance do not address cost comparison\", \"advocate_2's argument about lack of contradiction is correct but insufficient for REFUTE without explicit contradiction\"],\n  \"confidence\": 1.0\n}\n```"
+    }
+  }
+}

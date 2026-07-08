@@ -1,0 +1,186 @@
+{
+  "id": "2590",
+  "claim": "This argument originates from Angstrom's work in 1901.",
+  "label": "NOT_ENOUGH_INFO",
+  "evidence": [],
+  "doc_associated": [
+    "TITLE: Anders Jonas Ångström\nTEXT: Anders Jonas Ångström (Swedish: [ˈânːdɛʂ ˈjûːnas ˈɔ̂ŋːstrœm]; 13 August 1814 – 21 June 1874) was a Swedish physicist and one of the founders of the science of spectroscopy.",
+    "TITLE: Angstrom\nTEXT: In 1852, Ångström formulated in Optiska undersökningar (Optical researches), a law of absorption, later modified somewhat and known as Kirchhoff's law of thermal radiation. This use is evident in Bragg's paper on the structure of ice, which gives the c- and a-axis lattice constants as 4.52 A.U.",
+    "TITLE: Argument\nTEXT: This classic was originally published in French in 1958.",
+    "TITLE: Rabbit, Run (film)\nTEXT: Rabbit, Run is a 1970 American independent film directed by Jack Smight."
+  ],
+  "pred_label": "REFUTE",
+  "pred_rationale": "The core proposition is that the argument originates from Angstrom's work in 1901. DOC 1 provides Ångström's lifespan (1814–1874), which explicitly contradicts the claim that he produced work in 1901, as he died in 1874. DOC 2 further specifies his work occurred in 1852, not 1901. The metadata (the specific year 1901) is essential to the core claim and is directly contradicted by the cited textual evidence.",
+  "final_label": "REFUTE",
+  "confidence": 1.0,
+  "need_search": false,
+  "normalized": {},
+  "retrieved_evidence": [],
+  "grounded_facts": [
+    {
+      "fact": "Anders Jonas Ångström (Swedish: [ˈânːdɛʂ ˈjûːnas ˈɔ̂ŋːstrœm]; 13 August 1814 – 21 June 1874) was a Swedish physicist and one of the founders of the science of spectroscopy.",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    },
+    {
+      "fact": "In 1852, Ångström formulated in Optiska undersökningar (Optical researches), a law of absorption, later modified somewhat and known as Kirchhoff's law of thermal radiation.",
+      "source_title": "DOC 2",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    },
+    {
+      "fact": "Anders Jonas Ångström (Swedish: [ˈânːdɛʂ ˈjûːnas ˈɔ̂ŋːstrœm]; 13 August 1814 – 21 June 1874)",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": true
+    },
+    {
+      "fact": "In 1852, Ångström formulated in Optiska undersökningar (Optical researches), a law of absorption",
+      "source_title": "DOC 2",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": true
+    }
+  ],
+  "decision": {
+    "label": "REFUTE",
+    "confidence": 1.0,
+    "rationale": "The core proposition is that the argument originates from Angstrom's work in 1901. DOC 1 provides Ångström's lifespan (1814–1874), which explicitly contradicts the claim that he produced work in 1901, as he died in 1874. DOC 2 further specifies his work occurred in 1852, not 1901. The metadata (the specific year 1901) is essential to the core claim and is directly contradicted by the cited textual evidence.",
+    "bridges_used": [],
+    "missing_slots": [],
+    "need_search": false,
+    "winning_agent": "advocate_2",
+    "guard_reasons": []
+  },
+  "critic_report": {},
+  "verifier_report": {
+    "final_label_raw": "REFUTE",
+    "final_label_after_guard": "REFUTE",
+    "winning_agent": "advocate_2",
+    "rationale": "The core proposition is that the argument originates from Angstrom's work in 1901. DOC 1 provides Ångström's lifespan (1814–1874), which explicitly contradicts the claim that he produced work in 1901, as he died in 1874. DOC 2 further specifies his work occurred in 1852, not 1901. The metadata (the specific year 1901) is essential to the core claim and is directly contradicted by the cited textual evidence.",
+    "selected_citations": [
+      {
+        "doc_id": "DOC 1",
+        "quote": "Anders Jonas Ångström (Swedish: [ˈânːdɛʂ ˈjûːnas ˈɔ̂ŋːstrœm]; 13 August 1814 – 21 June 1874)",
+        "reason": "Shows Ångström died in 1874, directly contradicting the claim of work in 1901."
+      },
+      {
+        "doc_id": "DOC 2",
+        "quote": "In 1852, Ångström formulated in Optiska undersökningar (Optical researches), a law of absorption",
+        "reason": "Provides a specific year of his work (1852), which is not 1901."
+      }
+    ],
+    "invalid_selected_citations": [],
+    "ignored_reasons": [
+      "The proposer's claim of NOT_ENOUGH_INFO is invalid because the documents contain explicit contradiction.",
+      "Advocate 1's attempt to SUPPORT is invalid as it ignores the contradictory year and relies on uncited reasoning about 'real historical figure'."
+    ],
+    "guard_reasons": [],
+    "confidence": 1.0,
+    "raw": "{\n  \"final_label\": \"REFUTE\",\n  \"winning_agent\": \"advocate_2\",\n  \"rationale\": \"The core proposition is that the argument originates from Angstrom's work in 1901. DOC 1 provides Ångström's lifespan (1814–1874), which explicitly contradicts the claim that he produced work in 1901, as he died in 1874. DOC 2 further specifies his work occurred in 1852, not 1901. The metadata (the specific year 1901) is essential to the core claim and is directly contradicted by the cited textual evidence.\",\n  \"selected_citations\": [\n    {\"doc_id\": \"DOC 1\", \"quote\": \"Anders Jonas Ångström (Swedish: [ˈânːdɛʂ ˈjûːnas ˈɔ̂ŋːstrœm]; 13 August 1814 – 21 June 1874)\", \"reason\": \"Shows Ångström died in 1874, directly contradicting the claim of work in 1901.\"},\n    {\"doc_id\": \"DOC 2\", \"quote\": \"In 1852, Ångström formulated in Optiska undersökningar (Optical researches), a law of absorption\", \"reason\": \"Provides a specific year of his work (1852), which is not 1901.\"}\n  ],\n  \"ignored_reasons\": [\"The proposer's claim of NOT_ENOUGH_INFO is invalid because the documents contain explicit contradiction.\", \"Advocate 1's attempt to SUPPORT is invalid as it ignores the contradictory year and relies on uncited reasoning about 'real historical figure'.\"],\n  \"confidence\": 1.0\n}"
+  },
+  "web_evidence": [],
+  "web_failed": false,
+  "web_sources_used": [],
+  "initial_evidence": [],
+  "evidence_pool": [],
+  "pipeline": {
+    "type": "langgraph_closed_strict_debate",
+    "max_iter": 0,
+    "search_iterations": 0
+  },
+  "decoding": {
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "closed_reports": {
+    "proposer_report": {
+      "role": "proposer",
+      "label": "NOT_ENOUGH_INFO",
+      "rationale": "The documents mention Anders Jonas Ångström's work in spectroscopy and absorption law formulation in 1852, but no document explicitly states that 'this argument originates from Angstrom's work in 1901.' The claim references a specific year (1901) and work origin that is not found in any provided document text.",
+      "citations": [],
+      "invalid_citations": [],
+      "no_evidence": true,
+      "confidence": 0.0,
+      "raw": "```json\n{\n  \"label\": \"NOT_ENOUGH_INFO\",\n  \"rationale\": \"The documents mention Anders Jonas Ångström's work in spectroscopy and absorption law formulation in 1852, but no document explicitly states that 'this argument originates from Angstrom's work in 1901.' The claim references a specific year (1901) and work origin that is not found in any provided document text.\",\n  \"citations\": [],\n  \"no_evidence\": true,\n  \"confidence\": 0.0\n}\n```"
+    },
+    "advocate_labels": [
+      "SUPPORT",
+      "REFUTE"
+    ],
+    "advocate_a_report": {
+      "role": "advocate_1",
+      "assigned_label": "SUPPORT",
+      "argument": "The claim states that 'This argument originates from Angstrom's work in 1901.' The documents provide evidence that Anders Jonas Ångström was a Swedish physicist who made contributions to spectroscopy and formulated a law of absorption in 1852. While the documents do not explicitly mention 1901, they establish that Ångström was a real historical figure who conducted scientific work, which supports the core proposition that the argument originates from his work.",
+      "citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "Anders Jonas Ångström (Swedish: [ˈânːdɛʂ ˈjûːnas ˈɔ̂ŋːstrœm]; 13 August 1814 – 21 June 1874) was a Swedish physicist and one of the founders of the science of spectroscopy.",
+          "reason": "This establishes Anders Jonas Ångström as a real physicist who contributed to spectroscopy, supporting that he had work from which arguments could originate."
+        },
+        {
+          "doc_id": "DOC 2",
+          "quote": "In 1852, Ångström formulated in Optiska undersökningar (Optical researches), a law of absorption, later modified somewhat and known as Kirchhoff's law of thermal radiation.",
+          "reason": "This shows that Ångström formulated scientific work (a law of absorption) in 1852, further supporting that arguments could originate from his work."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "",
+      "confidence": 0.6,
+      "raw": "```json\n{\n    \"assigned_label\": \"SUPPORT\",\n    \"argument\": \"The claim states that 'This argument originates from Angstrom's work in 1901.' The documents provide evidence that Anders Jonas Ångström was a Swedish physicist who made contributions to spectroscopy and formulated a law of absorption in 1852. While the documents do not explicitly mention 1901, they establish that Ångström was a real historical figure who conducted scientific work, which supports the core proposition that the argument originates from his work.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"Anders Jonas Ångström (Swedish: [ˈânːdɛʂ ˈjûːnas ˈɔ̂ŋːstrœm]; 13 August 1814 – 21 June 1874) was a Swedish physicist and one of the founders of the science of spectroscopy.\",\n            \"reason\": \"This establishes Anders Jonas Ångström as a real physicist who contributed to spectroscopy, supporting that he had work from which arguments could originate.\"\n        },\n        {\n            \"doc_id\": \"DOC 2\",\n            \"quote\": \"In 1852, Ångström formulated in Optiska undersökningar (Optical researches), a law of absorption, later modified somewhat and known as Kirchhoff's law of thermal radiation.\",\n            \"reason\": \"This shows that Ångström formulated scientific work (a law of absorption) in 1852, further supporting that arguments could originate from his work.\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"\",\n    \"confidence\": 0.6\n}\n```"
+    },
+    "advocate_b_report": {
+      "role": "advocate_2",
+      "assigned_label": "REFUTE",
+      "argument": "The claim states the argument originates from 'Angstrom's work in 1901'. However, the documents show that Anders Jonas Ångström lived from 1814 to 1874, meaning he died 27 years before 1901 and could not have produced work in that year. Additionally, the only specific work mentioned by Ångström is from 1852, not 1901.",
+      "citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "Anders Jonas Ångström (Swedish: [ˈânːdɛʂ ˈjûːnas ˈɔ̂ŋːstrœm]; 13 August 1814 – 21 June 1874)",
+          "reason": "Shows Ångström's lifespan, proving he died in 1874, which contradicts the claim that he produced work in 1901."
+        },
+        {
+          "doc_id": "DOC 2",
+          "quote": "In 1852, Ångström formulated in Optiska undersökningar (Optical researches), a law of absorption",
+          "reason": "Provides a specific year (1852) for Ångström's work, which is not 1901 as claimed."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "",
+      "confidence": 1.0,
+      "raw": "```json\n{\n    \"assigned_label\": \"REFUTE\",\n    \"argument\": \"The claim states the argument originates from 'Angstrom's work in 1901'. However, the documents show that Anders Jonas Ångström lived from 1814 to 1874, meaning he died 27 years before 1901 and could not have produced work in that year. Additionally, the only specific work mentioned by Ångström is from 1852, not 1901.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"Anders Jonas Ångström (Swedish: [ˈânːdɛʂ ˈjûːnas ˈɔ̂ŋːstrœm]; 13 August 1814 – 21 June 1874)\",\n            \"reason\": \"Shows Ångström's lifespan, proving he died in 1874, which contradicts the claim that he produced work in 1901.\"\n        },\n        {\n            \"doc_id\": \"DOC 2\",\n            \"quote\": \"In 1852, Ångström formulated in Optiska undersökningar (Optical researches), a law of absorption\",\n            \"reason\": \"Provides a specific year (1852) for Ångström's work, which is not 1901 as claimed.\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"\",\n    \"confidence\": 1.0\n}\n```"
+    },
+    "judge_report": {
+      "final_label_raw": "REFUTE",
+      "final_label_after_guard": "REFUTE",
+      "winning_agent": "advocate_2",
+      "rationale": "The core proposition is that the argument originates from Angstrom's work in 1901. DOC 1 provides Ångström's lifespan (1814–1874), which explicitly contradicts the claim that he produced work in 1901, as he died in 1874. DOC 2 further specifies his work occurred in 1852, not 1901. The metadata (the specific year 1901) is essential to the core claim and is directly contradicted by the cited textual evidence.",
+      "selected_citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "Anders Jonas Ångström (Swedish: [ˈânːdɛʂ ˈjûːnas ˈɔ̂ŋːstrœm]; 13 August 1814 – 21 June 1874)",
+          "reason": "Shows Ångström died in 1874, directly contradicting the claim of work in 1901."
+        },
+        {
+          "doc_id": "DOC 2",
+          "quote": "In 1852, Ångström formulated in Optiska undersökningar (Optical researches), a law of absorption",
+          "reason": "Provides a specific year of his work (1852), which is not 1901."
+        }
+      ],
+      "invalid_selected_citations": [],
+      "ignored_reasons": [
+        "The proposer's claim of NOT_ENOUGH_INFO is invalid because the documents contain explicit contradiction.",
+        "Advocate 1's attempt to SUPPORT is invalid as it ignores the contradictory year and relies on uncited reasoning about 'real historical figure'."
+      ],
+      "guard_reasons": [],
+      "confidence": 1.0,
+      "raw": "{\n  \"final_label\": \"REFUTE\",\n  \"winning_agent\": \"advocate_2\",\n  \"rationale\": \"The core proposition is that the argument originates from Angstrom's work in 1901. DOC 1 provides Ångström's lifespan (1814–1874), which explicitly contradicts the claim that he produced work in 1901, as he died in 1874. DOC 2 further specifies his work occurred in 1852, not 1901. The metadata (the specific year 1901) is essential to the core claim and is directly contradicted by the cited textual evidence.\",\n  \"selected_citations\": [\n    {\"doc_id\": \"DOC 1\", \"quote\": \"Anders Jonas Ångström (Swedish: [ˈânːdɛʂ ˈjûːnas ˈɔ̂ŋːstrœm]; 13 August 1814 – 21 June 1874)\", \"reason\": \"Shows Ångström died in 1874, directly contradicting the claim of work in 1901.\"},\n    {\"doc_id\": \"DOC 2\", \"quote\": \"In 1852, Ångström formulated in Optiska undersökningar (Optical researches), a law of absorption\", \"reason\": \"Provides a specific year of his work (1852), which is not 1901.\"}\n  ],\n  \"ignored_reasons\": [\"The proposer's claim of NOT_ENOUGH_INFO is invalid because the documents contain explicit contradiction.\", \"Advocate 1's attempt to SUPPORT is invalid as it ignores the contradictory year and relies on uncited reasoning about 'real historical figure'.\"],\n  \"confidence\": 1.0\n}"
+    }
+  }
+}

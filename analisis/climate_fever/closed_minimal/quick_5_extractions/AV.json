@@ -1,0 +1,216 @@
+{
+  "id": "1402",
+  "claim": "Beginning in 2005, however, polar ice modestly receded for several years.",
+  "label": "REFUTE",
+  "evidence": [],
+  "doc_associated": [
+    "TITLE: Arctic Ocean\nTEXT: Polar Discovery \"Continued Sea Ice Decline in 2005\".",
+    "TITLE: Retreat of glaciers since 1850\nTEXT: Ice cover decreased to 297 km2 (115 sq mi) by 1987–1988 and to 245 km2 (95 sq mi) by 2005, 50% of the 1850 area. The net loss in volume and hence sea level contribution of the Greenland Ice Sheet (GIS) has doubled in recent years from 90 km3 (22 cu mi) per year in 1996 to 220 km3 (53 cu mi) per year in 2005. The Trift Glacier had the greatest recorded retreat, losing 350 m (1,150 ft) of its length between the years 2003 and 2005. This long-term average was markedly surpassed in recent years with the glacier receding 30 m (98 ft) per year during the period between 1999–2005."
+  ],
+  "pred_label": "NOT_ENOUGH_INFO",
+  "pred_rationale": "The claim's CORE proposition is that polar ice 'modestly receded for several years' beginning in 2005. DOC 1 states 'Continued Sea Ice Decline in 2005', which only confirms a decline in 2005, not a multi-year trend beginning that year. DOC 2 provides data about ice loss up to 2005 (e.g., 'to 245 km2 (95 sq mi) by 2005', '220 km3 (53 cu mi) per year in 2005', 'the glacier receding 30 m (98 ft) per year during the period between 1999–2005'), but none of these citations describe what happened after 2005 or a multi-year trend beginning in 2005. The documents lack information about the duration ('for several years') and the trend after 2005, so neither entailment nor contradiction of the CORE proposition is supported.",
+  "final_label": "NOT_ENOUGH_INFO",
+  "confidence": 0.6,
+  "need_search": false,
+  "normalized": {},
+  "retrieved_evidence": [],
+  "grounded_facts": [
+    {
+      "fact": "Continued Sea Ice Decline in 2005",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    },
+    {
+      "fact": "the glacier receding 30 m (98 ft) per year during the period between 1999–2005",
+      "source_title": "DOC 2",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    },
+    {
+      "fact": "Continued Sea Ice Decline in 2005",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": true
+    },
+    {
+      "fact": "The net loss in volume and hence sea level contribution of the Greenland Ice Sheet (GIS) has doubled in recent years from 90 km3 (22 cu mi) per year in 1996 to 220 km3 (53 cu mi) per year in 2005.",
+      "source_title": "DOC 2",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": true
+    },
+    {
+      "fact": "The Trift Glacier had the greatest recorded retreat, losing 350 m (1,150 ft) of its length between the years 2003 and 2005.",
+      "source_title": "DOC 2",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": true
+    },
+    {
+      "fact": "Continued Sea Ice Decline in 2005",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": false
+    }
+  ],
+  "decision": {
+    "label": "NOT_ENOUGH_INFO",
+    "confidence": 0.6,
+    "rationale": "The claim's CORE proposition is that polar ice 'modestly receded for several years' beginning in 2005. DOC 1 states 'Continued Sea Ice Decline in 2005', which only confirms a decline in 2005, not a multi-year trend beginning that year. DOC 2 provides data about ice loss up to 2005 (e.g., 'to 245 km2 (95 sq mi) by 2005', '220 km3 (53 cu mi) per year in 2005', 'the glacier receding 30 m (98 ft) per year during the period between 1999–2005'), but none of these citations describe what happened after 2005 or a multi-year trend beginning in 2005. The documents lack information about the duration ('for several years') and the trend after 2005, so neither entailment nor contradiction of the CORE proposition is supported.",
+    "bridges_used": [],
+    "missing_slots": [],
+    "need_search": false,
+    "winning_agent": "advocate_2",
+    "guard_reasons": []
+  },
+  "critic_report": {},
+  "verifier_report": {
+    "final_label_raw": "NOT_ENOUGH_INFO",
+    "final_label_after_guard": "NOT_ENOUGH_INFO",
+    "winning_agent": "advocate_2",
+    "rationale": "The claim's CORE proposition is that polar ice 'modestly receded for several years' beginning in 2005. DOC 1 states 'Continued Sea Ice Decline in 2005', which only confirms a decline in 2005, not a multi-year trend beginning that year. DOC 2 provides data about ice loss up to 2005 (e.g., 'to 245 km2 (95 sq mi) by 2005', '220 km3 (53 cu mi) per year in 2005', 'the glacier receding 30 m (98 ft) per year during the period between 1999–2005'), but none of these citations describe what happened after 2005 or a multi-year trend beginning in 2005. The documents lack information about the duration ('for several years') and the trend after 2005, so neither entailment nor contradiction of the CORE proposition is supported.",
+    "selected_citations": [
+      {
+        "doc_id": "DOC 1",
+        "quote": "Continued Sea Ice Decline in 2005",
+        "reason": "Only confirms decline in 2005, not the multi-year trend claimed"
+      }
+    ],
+    "invalid_selected_citations": [],
+    "ignored_reasons": [
+      "Invalid citations from proposer and advocate_2 where quotes were not verbatim (e.g., 'to 245 km² (95 sq mi) by 2005')",
+      "Advocate_1's argument about 'modest' vs. 'significant' relies on uncited interpretation; the documents do not explicitly contradict the claim's CORE proposition with verbatim text"
+    ],
+    "guard_reasons": [],
+    "confidence": 0.6,
+    "raw": "{\n  \"final_label\": \"NOT_ENOUGH_INFO\",\n  \"winning_agent\": \"advocate_2\",\n  \"rationale\": \"The claim's CORE proposition is that polar ice 'modestly receded for several years' beginning in 2005. DOC 1 states 'Continued Sea Ice Decline in 2005', which only confirms a decline in 2005, not a multi-year trend beginning that year. DOC 2 provides data about ice loss up to 2005 (e.g., 'to 245 km2 (95 sq mi) by 2005', '220 km3 (53 cu mi) per year in 2005', 'the glacier receding 30 m (98 ft) per year during the period between 1999–2005'), but none of these citations describe what happened after 2005 or a multi-year trend beginning in 2005. The documents lack information about the duration ('for several years') and the trend after 2005, so neither entailment nor contradiction of the CORE proposition is supported.\",\n  \"selected_citations\": [\n    {\"doc_id\": \"DOC 1\", \"quote\": \"Continued Sea Ice Decline in 2005\", \"reason\": \"Only confirms decline in 2005, not the multi-year trend claimed\"}\n  ],\n  \"ignored_reasons\": [\"Invalid citations from proposer and advocate_2 where quotes were not verbatim (e.g., 'to 245 km² (95 sq mi) by 2005')\", \"Advocate_1's argument about 'modest' vs. 'significant' relies on uncited interpretation; the documents do not explicitly contradict the claim's CORE proposition with verbatim text\"],\n  \"confidence\": 0.9\n}"
+  },
+  "web_evidence": [],
+  "web_failed": false,
+  "web_sources_used": [],
+  "initial_evidence": [],
+  "evidence_pool": [],
+  "pipeline": {
+    "type": "langgraph_closed_strict_debate",
+    "max_iter": 0,
+    "search_iterations": 0
+  },
+  "decoding": {
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "closed_reports": {
+    "proposer_report": {
+      "role": "proposer",
+      "label": "SUPPORT",
+      "rationale": "DOC 1 explicitly states 'Continued Sea Ice Decline in 2005', indicating polar ice receded beginning in 2005. DOC 2 provides additional evidence of ice loss in 2005, including Greenland Ice Sheet volume loss doubling to 220 km³/year in 2005 and Trift Glacier retreating 30 m/year during 1999-2005.",
+      "citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "Continued Sea Ice Decline in 2005",
+          "reason": "Directly states sea ice decline began in 2005"
+        },
+        {
+          "doc_id": "DOC 2",
+          "quote": "the glacier receding 30 m (98 ft) per year during the period between 1999–2005",
+          "reason": "Shows glacier recession continuing through 2005"
+        }
+      ],
+      "invalid_citations": [
+        {
+          "doc_id": "DOC 2",
+          "quote": "to 245 km² (95 sq mi) by 2005",
+          "reason": "quote_not_verbatim"
+        },
+        {
+          "doc_id": "DOC 2",
+          "quote": "220 km³ (53 cu mi) per year in 2005",
+          "reason": "quote_not_verbatim"
+        }
+      ],
+      "no_evidence": false,
+      "confidence": 0.9,
+      "raw": "```json\n{\n  \"label\": \"SUPPORT\",\n  \"rationale\": \"DOC 1 explicitly states 'Continued Sea Ice Decline in 2005', indicating polar ice receded beginning in 2005. DOC 2 provides additional evidence of ice loss in 2005, including Greenland Ice Sheet volume loss doubling to 220 km³/year in 2005 and Trift Glacier retreating 30 m/year during 1999-2005.\",\n  \"citations\": [\n    {\"doc_id\": \"DOC 1\", \"quote\": \"Continued Sea Ice Decline in 2005\", \"reason\": \"Directly states sea ice decline began in 2005\"},\n    {\"doc_id\": \"DOC 2\", \"quote\": \"to 245 km² (95 sq mi) by 2005\", \"reason\": \"Shows ice cover decreased by 2005\"},\n    {\"doc_id\": \"DOC 2\", \"quote\": \"220 km³ (53 cu mi) per year in 2005\", \"reason\": \"Shows increased ice loss volume in 2005\"},\n    {\"doc_id\": \"DOC 2\", \"quote\": \"the glacier receding 30 m (98 ft) per year during the period between 1999–2005\", \"reason\": \"Shows glacier recession continuing through 2005\"}\n  ],\n  \"no_evidence\": false,\n  \"confidence\": 0.9\n}\n```"
+    },
+    "advocate_labels": [
+      "REFUTE",
+      "NOT_ENOUGH_INFO"
+    ],
+    "advocate_a_report": {
+      "role": "advocate_1",
+      "assigned_label": "REFUTE",
+      "argument": "The documents do not support the claim that polar ice 'modestly receded for several years' beginning in 2005. Instead, they show significant and accelerating ice loss around 2005, not a modest or temporary decline.",
+      "citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "Continued Sea Ice Decline in 2005",
+          "reason": "This directly contradicts the claim of 'modest' recession beginning in 2005 by indicating a continued decline, not a modest or temporary one."
+        },
+        {
+          "doc_id": "DOC 2",
+          "quote": "The net loss in volume and hence sea level contribution of the Greenland Ice Sheet (GIS) has doubled in recent years from 90 km3 (22 cu mi) per year in 1996 to 220 km3 (53 cu mi) per year in 2005.",
+          "reason": "This shows a dramatic doubling of ice loss by 2005, contradicting the claim of 'modest' recession beginning that year."
+        },
+        {
+          "doc_id": "DOC 2",
+          "quote": "The Trift Glacier had the greatest recorded retreat, losing 350 m (1,150 ft) of its length between the years 2003 and 2005.",
+          "reason": "This demonstrates substantial, not modest, retreat specifically in the 2003-2005 period mentioned in the claim."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "",
+      "confidence": 0.9,
+      "raw": "```json\n{\n    \"assigned_label\": \"REFUTE\",\n    \"argument\": \"The documents do not support the claim that polar ice 'modestly receded for several years' beginning in 2005. Instead, they show significant and accelerating ice loss around 2005, not a modest or temporary decline.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"Continued Sea Ice Decline in 2005\",\n            \"reason\": \"This directly contradicts the claim of 'modest' recession beginning in 2005 by indicating a continued decline, not a modest or temporary one.\"\n        },\n        {\n            \"doc_id\": \"DOC 2\",\n            \"quote\": \"The net loss in volume and hence sea level contribution of the Greenland Ice Sheet (GIS) has doubled in recent years from 90 km3 (22 cu mi) per year in 1996 to 220 km3 (53 cu mi) per year in 2005.\",\n            \"reason\": \"This shows a dramatic doubling of ice loss by 2005, contradicting the claim of 'modest' recession beginning that year.\"\n        },\n        {\n            \"doc_id\": \"DOC 2\",\n            \"quote\": \"The Trift Glacier had the greatest recorded retreat, losing 350 m (1,150 ft) of its length between the years 2003 and 2005.\",\n            \"reason\": \"This demonstrates substantial, not modest, retreat specifically in the 2003-2005 period mentioned in the claim.\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"\",\n    \"confidence\": 0.9\n}\n```"
+    },
+    "advocate_b_report": {
+      "role": "advocate_2",
+      "assigned_label": "NOT_ENOUGH_INFO",
+      "argument": "The documents mention sea ice decline in 2005 and glacier retreat up to 2005, but do not provide information about polar ice modestly receding for several years beginning in 2005. DOC 1 only states there was 'Continued Sea Ice Decline in 2005' but doesn't specify the duration or trend for subsequent years. DOC 2 provides data up to 2005 but doesn't discuss what happened after 2005. There is no information about the multi-year trend beginning in 2005 as claimed.",
+      "citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "Continued Sea Ice Decline in 2005",
+          "reason": "This only confirms decline in 2005, not the multi-year trend beginning in 2005 as claimed"
+        }
+      ],
+      "invalid_citations": [
+        {
+          "doc_id": "DOC 2",
+          "quote": "Ice cover decreased to 245 km2 (95 sq mi) by 2005",
+          "reason": "quote_not_verbatim"
+        }
+      ],
+      "no_evidence": false,
+      "no_evidence_reason": "Documents contain some relevant information about 2005 but insufficient to verify the multi-year trend claim",
+      "confidence": 0.8,
+      "raw": "```json\n{\n    \"assigned_label\": \"NOT_ENOUGH_INFO\",\n    \"argument\": \"The documents mention sea ice decline in 2005 and glacier retreat up to 2005, but do not provide information about polar ice modestly receding for several years beginning in 2005. DOC 1 only states there was 'Continued Sea Ice Decline in 2005' but doesn't specify the duration or trend for subsequent years. DOC 2 provides data up to 2005 but doesn't discuss what happened after 2005. There is no information about the multi-year trend beginning in 2005 as claimed.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"Continued Sea Ice Decline in 2005\",\n            \"reason\": \"This only confirms decline in 2005, not the multi-year trend beginning in 2005 as claimed\"\n        },\n        {\n            \"doc_id\": \"DOC 2\",\n            \"quote\": \"Ice cover decreased to 245 km2 (95 sq mi) by 2005\",\n            \"reason\": \"This provides data up to 2005 but doesn't discuss what happened after 2005\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"Documents contain some relevant information about 2005 but insufficient to verify the multi-year trend claim\",\n    \"confidence\": 0.8\n}\n```"
+    },
+    "judge_report": {
+      "final_label_raw": "NOT_ENOUGH_INFO",
+      "final_label_after_guard": "NOT_ENOUGH_INFO",
+      "winning_agent": "advocate_2",
+      "rationale": "The claim's CORE proposition is that polar ice 'modestly receded for several years' beginning in 2005. DOC 1 states 'Continued Sea Ice Decline in 2005', which only confirms a decline in 2005, not a multi-year trend beginning that year. DOC 2 provides data about ice loss up to 2005 (e.g., 'to 245 km2 (95 sq mi) by 2005', '220 km3 (53 cu mi) per year in 2005', 'the glacier receding 30 m (98 ft) per year during the period between 1999–2005'), but none of these citations describe what happened after 2005 or a multi-year trend beginning in 2005. The documents lack information about the duration ('for several years') and the trend after 2005, so neither entailment nor contradiction of the CORE proposition is supported.",
+      "selected_citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "Continued Sea Ice Decline in 2005",
+          "reason": "Only confirms decline in 2005, not the multi-year trend claimed"
+        }
+      ],
+      "invalid_selected_citations": [],
+      "ignored_reasons": [
+        "Invalid citations from proposer and advocate_2 where quotes were not verbatim (e.g., 'to 245 km² (95 sq mi) by 2005')",
+        "Advocate_1's argument about 'modest' vs. 'significant' relies on uncited interpretation; the documents do not explicitly contradict the claim's CORE proposition with verbatim text"
+      ],
+      "guard_reasons": [],
+      "confidence": 0.6,
+      "raw": "{\n  \"final_label\": \"NOT_ENOUGH_INFO\",\n  \"winning_agent\": \"advocate_2\",\n  \"rationale\": \"The claim's CORE proposition is that polar ice 'modestly receded for several years' beginning in 2005. DOC 1 states 'Continued Sea Ice Decline in 2005', which only confirms a decline in 2005, not a multi-year trend beginning that year. DOC 2 provides data about ice loss up to 2005 (e.g., 'to 245 km2 (95 sq mi) by 2005', '220 km3 (53 cu mi) per year in 2005', 'the glacier receding 30 m (98 ft) per year during the period between 1999–2005'), but none of these citations describe what happened after 2005 or a multi-year trend beginning in 2005. The documents lack information about the duration ('for several years') and the trend after 2005, so neither entailment nor contradiction of the CORE proposition is supported.\",\n  \"selected_citations\": [\n    {\"doc_id\": \"DOC 1\", \"quote\": \"Continued Sea Ice Decline in 2005\", \"reason\": \"Only confirms decline in 2005, not the multi-year trend claimed\"}\n  ],\n  \"ignored_reasons\": [\"Invalid citations from proposer and advocate_2 where quotes were not verbatim (e.g., 'to 245 km² (95 sq mi) by 2005')\", \"Advocate_1's argument about 'modest' vs. 'significant' relies on uncited interpretation; the documents do not explicitly contradict the claim's CORE proposition with verbatim text\"],\n  \"confidence\": 0.9\n}"
+    }
+  }
+}

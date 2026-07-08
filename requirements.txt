@@ -1,0 +1,18 @@
+faiss-cpu
+rank-bm25
+beir      # acceso directo a datasets
+langgraph
+langfuse
+openai    # o cliente LLM que uses
+pyyaml
+numpy
+pandas
+scikit-learn
+tqdm
+matplotlib
+seaborn
+shap
+xgboost
+lime
+sentence-transformers
+hf_xet

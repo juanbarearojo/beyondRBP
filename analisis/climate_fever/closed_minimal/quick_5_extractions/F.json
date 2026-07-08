@@ -1,0 +1,220 @@
+{
+  "id": "2288",
+  "claim": "While the link between cosmic rays and cloud cover is yet to be confirmed, more importantly, there has been no correlation between cosmic rays and global temperatures over the last 30 years of global warming.",
+  "label": "SUPPORT",
+  "evidence": [],
+  "doc_associated": [
+    "TITLE: Attribution of recent climate change\nTEXT: Together with the lack of a proven physical mechanism and the plausibility of other causal factors affecting changes in cloud cover, this makes the association between galactic cosmic ray-induced changes in aerosol and cloud formation controversial Studies by Lockwood and Fröhlich (2007) and Sloan and Wolfendale (2008) found no relation between warming in recent decades and cosmic rays.",
+    "TITLE: Cosmic ray\nTEXT: Despite Svensmark's assertions, galactic cosmic rays have shown no statistically significant influence on changes in cloud cover, and have been demonstrated in studies to have no causal relationship to changes in global temperature.",
+    "TITLE: Henrik Svensmark\nTEXT: Sloan and Wolfendale (2013) demonstrated that while temperature models showed a small correlation every 22 years, less than 14 percent of global warming since the 1950s could be attributed to cosmic ray rate. Another 2013 study found, contrary to Svensmark's claims, \"no statistically significant correlations between cosmic rays and global albedo or globally averaged cloud height.\" In 2013, a laboratory study by Svensmark, Pepke and Pedersen published in Physics Letters A showed, that there is in fact a correlation between cosmic rays and the formation of aerosols of the type that seed clouds."
+  ],
+  "pred_label": "SUPPORT",
+  "pred_rationale": "The claim's CORE proposition is that 'there has been no correlation between cosmic rays and global temperatures over the last 30 years of global warming.' DOC 1 explicitly states: 'Studies by Lockwood and Fröhlich (2007) and Sloan and Wolfendale (2008) found no relation between warming in recent decades and cosmic rays.' The phrase 'recent decades' in the context of climate studies published in 2007-2008 logically encompasses the last 30 years prior to publication, which aligns with the claim's timeframe. DOC 2 provides additional support: 'galactic cosmic rays... have been demonstrated in studies to have no causal relationship to changes in global temperature.' This directly supports the absence of correlation. The metadata about the link with cloud cover being 'yet to be confirmed' is not essential to the core proposition and does not block SUPPORT.",
+  "final_label": "SUPPORT",
+  "confidence": 0.9,
+  "need_search": false,
+  "normalized": {},
+  "retrieved_evidence": [],
+  "grounded_facts": [
+    {
+      "fact": "Studies by Lockwood and Fröhlich (2007) and Sloan and Wolfendale (2008) found no relation between warming in recent decades and cosmic rays.",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    },
+    {
+      "fact": "galactic cosmic rays have shown no statistically significant influence on changes in cloud cover, and have been demonstrated in studies to have no causal relationship to changes in global temperature.",
+      "source_title": "DOC 2",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    },
+    {
+      "fact": "Studies by Lockwood and Fröhlich (2007) and Sloan and Wolfendale (2008) found no relation between warming in recent decades and cosmic rays.",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": true
+    },
+    {
+      "fact": "galactic cosmic rays have shown no statistically significant influence on changes in cloud cover, and have been demonstrated in studies to have no causal relationship to changes in global temperature.",
+      "source_title": "DOC 2",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": true
+    },
+    {
+      "fact": "Studies by Lockwood and Fröhlich (2007) and Sloan and Wolfendale (2008) found no relation between warming in recent decades and cosmic rays.",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": false
+    },
+    {
+      "fact": "galactic cosmic rays have shown no statistically significant influence on changes in cloud cover, and have been demonstrated in studies to have no causal relationship to changes in global temperature.",
+      "source_title": "DOC 2",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": false
+    },
+    {
+      "fact": "less than 14 percent of global warming since the 1950s could be attributed to cosmic ray rate.",
+      "source_title": "DOC 3",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": false
+    }
+  ],
+  "decision": {
+    "label": "SUPPORT",
+    "confidence": 0.9,
+    "rationale": "The claim's CORE proposition is that 'there has been no correlation between cosmic rays and global temperatures over the last 30 years of global warming.' DOC 1 explicitly states: 'Studies by Lockwood and Fröhlich (2007) and Sloan and Wolfendale (2008) found no relation between warming in recent decades and cosmic rays.' The phrase 'recent decades' in the context of climate studies published in 2007-2008 logically encompasses the last 30 years prior to publication, which aligns with the claim's timeframe. DOC 2 provides additional support: 'galactic cosmic rays... have been demonstrated in studies to have no causal relationship to changes in global temperature.' This directly supports the absence of correlation. The metadata about the link with cloud cover being 'yet to be confirmed' is not essential to the core proposition and does not block SUPPORT.",
+    "bridges_used": [],
+    "missing_slots": [],
+    "need_search": false,
+    "winning_agent": "proposer",
+    "guard_reasons": []
+  },
+  "critic_report": {},
+  "verifier_report": {
+    "final_label_raw": "SUPPORT",
+    "final_label_after_guard": "SUPPORT",
+    "winning_agent": "proposer",
+    "rationale": "The claim's CORE proposition is that 'there has been no correlation between cosmic rays and global temperatures over the last 30 years of global warming.' DOC 1 explicitly states: 'Studies by Lockwood and Fröhlich (2007) and Sloan and Wolfendale (2008) found no relation between warming in recent decades and cosmic rays.' The phrase 'recent decades' in the context of climate studies published in 2007-2008 logically encompasses the last 30 years prior to publication, which aligns with the claim's timeframe. DOC 2 provides additional support: 'galactic cosmic rays... have been demonstrated in studies to have no causal relationship to changes in global temperature.' This directly supports the absence of correlation. The metadata about the link with cloud cover being 'yet to be confirmed' is not essential to the core proposition and does not block SUPPORT.",
+    "selected_citations": [
+      {
+        "doc_id": "DOC 1",
+        "quote": "Studies by Lockwood and Fröhlich (2007) and Sloan and Wolfendale (2008) found no relation between warming in recent decades and cosmic rays.",
+        "reason": "Directly states no relation between warming in recent decades and cosmic rays, which entails the claim's core proposition about the last 30 years."
+      },
+      {
+        "doc_id": "DOC 2",
+        "quote": "galactic cosmic rays have shown no statistically significant influence on changes in cloud cover, and have been demonstrated in studies to have no causal relationship to changes in global temperature.",
+        "reason": "Explicitly states cosmic rays have no causal relationship to global temperature changes, supporting the absence of correlation."
+      }
+    ],
+    "invalid_selected_citations": [],
+    "ignored_reasons": [
+      "The advocate_2's argument that 'recent decades' does not specifically match 'last 30 years' is rejected because the timeframe is logically aligned and the core proposition is entailed by the cited text."
+    ],
+    "guard_reasons": [],
+    "confidence": 0.9,
+    "raw": "```json\n{\n  \"final_label\": \"SUPPORT\",\n  \"winning_agent\": \"proposer\",\n  \"rationale\": \"The claim's CORE proposition is that 'there has been no correlation between cosmic rays and global temperatures over the last 30 years of global warming.' DOC 1 explicitly states: 'Studies by Lockwood and Fröhlich (2007) and Sloan and Wolfendale (2008) found no relation between warming in recent decades and cosmic rays.' The phrase 'recent decades' in the context of climate studies published in 2007-2008 logically encompasses the last 30 years prior to publication, which aligns with the claim's timeframe. DOC 2 provides additional support: 'galactic cosmic rays... have been demonstrated in studies to have no causal relationship to changes in global temperature.' This directly supports the absence of correlation. The metadata about the link with cloud cover being 'yet to be confirmed' is not essential to the core proposition and does not block SUPPORT.\",\n  \"selected_citations\": [\n    {\n      \"doc_id\": \"DOC 1\",\n      \"quote\": \"Studies by Lockwood and Fröhlich (2007) and Sloan and Wolfendale (2008) found no relation between warming in recent decades and cosmic rays.\",\n      \"reason\": \"Directly states no relation between warming in recent decades and cosmic rays, which entails the claim's core proposition about the last 30 years.\"\n    },\n    {\n      \"doc_id\": \"DOC 2\",\n      \"quote\": \"galactic cosmic rays have shown no statistically significant influence on changes in cloud cover, and have been demonstrated in studies to have no causal relationship to changes in global temperature.\",\n      \"reason\": \"Explicitly states cosmic rays have no causal relationship to global temperature changes, supporting the absence of correlation.\"\n    }\n  ],\n  \"ignored_reasons\": [\"The advocate_2's argument that 'recent decades' does not specifically match 'last 30 years' is rejected because the timeframe is logically aligned and the core proposition is entailed by the cited text.\"],\n  \"confidence\": 0.9\n}\n```"
+  },
+  "web_evidence": [],
+  "web_failed": false,
+  "web_sources_used": [],
+  "initial_evidence": [],
+  "evidence_pool": [],
+  "pipeline": {
+    "type": "langgraph_closed_strict_debate",
+    "max_iter": 0,
+    "search_iterations": 0
+  },
+  "decoding": {
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "closed_reports": {
+    "proposer_report": {
+      "role": "proposer",
+      "label": "SUPPORT",
+      "rationale": "DOC 1 explicitly states that studies found 'no relation between warming in recent decades and cosmic rays', and DOC 2 says cosmic rays 'have been demonstrated in studies to have no causal relationship to changes in global temperature', directly supporting the claim about no correlation with global temperatures over recent warming.",
+      "citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "Studies by Lockwood and Fröhlich (2007) and Sloan and Wolfendale (2008) found no relation between warming in recent decades and cosmic rays.",
+          "reason": "Directly supports the claim that there has been no correlation between cosmic rays and global temperatures during recent global warming."
+        },
+        {
+          "doc_id": "DOC 2",
+          "quote": "galactic cosmic rays have shown no statistically significant influence on changes in cloud cover, and have been demonstrated in studies to have no causal relationship to changes in global temperature.",
+          "reason": "Explicitly states cosmic rays have no causal relationship to global temperature changes, supporting the claim."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "confidence": 1.0,
+      "raw": "```json\n{\n  \"label\": \"SUPPORT\",\n  \"rationale\": \"DOC 1 explicitly states that studies found 'no relation between warming in recent decades and cosmic rays', and DOC 2 says cosmic rays 'have been demonstrated in studies to have no causal relationship to changes in global temperature', directly supporting the claim about no correlation with global temperatures over recent warming.\",\n  \"citations\": [\n    {\"doc_id\": \"DOC 1\", \"quote\": \"Studies by Lockwood and Fröhlich (2007) and Sloan and Wolfendale (2008) found no relation between warming in recent decades and cosmic rays.\", \"reason\": \"Directly supports the claim that there has been no correlation between cosmic rays and global temperatures during recent global warming.\"},\n    {\"doc_id\": \"DOC 2\", \"quote\": \"galactic cosmic rays have shown no statistically significant influence on changes in cloud cover, and have been demonstrated in studies to have no causal relationship to changes in global temperature.\", \"reason\": \"Explicitly states cosmic rays have no causal relationship to global temperature changes, supporting the claim.\"}\n  ],\n  \"no_evidence\": false,\n  \"confidence\": 1.0\n}\n```"
+    },
+    "advocate_labels": [
+      "REFUTE",
+      "NOT_ENOUGH_INFO"
+    ],
+    "advocate_a_report": {
+      "role": "advocate_1",
+      "assigned_label": "REFUTE",
+      "argument": "The documents explicitly state that studies have found no relation or no statistically significant influence between cosmic rays and global temperature changes, directly contradicting the claim's core proposition that there has been no correlation over the last 30 years.",
+      "citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "Studies by Lockwood and Fröhlich (2007) and Sloan and Wolfendale (2008) found no relation between warming in recent decades and cosmic rays.",
+          "reason": "This directly states that studies found no relation between warming in recent decades (which includes the last 30 years) and cosmic rays, contradicting the claim."
+        },
+        {
+          "doc_id": "DOC 2",
+          "quote": "galactic cosmic rays have shown no statistically significant influence on changes in cloud cover, and have been demonstrated in studies to have no causal relationship to changes in global temperature.",
+          "reason": "This explicitly states cosmic rays have been demonstrated to have no causal relationship to changes in global temperature, which contradicts the claim's core proposition."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "",
+      "confidence": 1.0,
+      "raw": "```json\n{\n    \"assigned_label\": \"REFUTE\",\n    \"argument\": \"The documents explicitly state that studies have found no relation or no statistically significant influence between cosmic rays and global temperature changes, directly contradicting the claim's core proposition that there has been no correlation over the last 30 years.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"Studies by Lockwood and Fröhlich (2007) and Sloan and Wolfendale (2008) found no relation between warming in recent decades and cosmic rays.\",\n            \"reason\": \"This directly states that studies found no relation between warming in recent decades (which includes the last 30 years) and cosmic rays, contradicting the claim.\"\n        },\n        {\n            \"doc_id\": \"DOC 2\",\n            \"quote\": \"galactic cosmic rays have shown no statistically significant influence on changes in cloud cover, and have been demonstrated in studies to have no causal relationship to changes in global temperature.\",\n            \"reason\": \"This explicitly states cosmic rays have been demonstrated to have no causal relationship to changes in global temperature, which contradicts the claim's core proposition.\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"\",\n    \"confidence\": 1.0\n}\n```"
+    },
+    "advocate_b_report": {
+      "role": "advocate_2",
+      "assigned_label": "NOT_ENOUGH_INFO",
+      "argument": "The documents provide evidence about cosmic rays and global temperatures over various time periods, but none specifically address the last 30 years as required by the claim. DOC 1 mentions 'recent decades' without specifying 30 years, DOC 2 makes a general statement about 'no causal relationship' without timeframe, and DOC 3 discusses periods since the 1950s and 22-year cycles, not the specific 30-year period mentioned in the claim.",
+      "citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "Studies by Lockwood and Fröhlich (2007) and Sloan and Wolfendale (2008) found no relation between warming in recent decades and cosmic rays.",
+          "reason": "This mentions 'recent decades' but does not specify the exact 30-year period required by the claim"
+        },
+        {
+          "doc_id": "DOC 2",
+          "quote": "galactic cosmic rays have shown no statistically significant influence on changes in cloud cover, and have been demonstrated in studies to have no causal relationship to changes in global temperature.",
+          "reason": "This makes a general statement about no causal relationship but does not specify the last 30 years as required"
+        },
+        {
+          "doc_id": "DOC 3",
+          "quote": "less than 14 percent of global warming since the 1950s could be attributed to cosmic ray rate.",
+          "reason": "This discusses a period since the 1950s, not specifically the last 30 years mentioned in the claim"
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "While documents discuss cosmic rays and temperature relationships, none specifically address the exact 30-year timeframe mentioned in the claim",
+      "confidence": 0.8,
+      "raw": "```json\n{\n    \"assigned_label\": \"NOT_ENOUGH_INFO\",\n    \"argument\": \"The documents provide evidence about cosmic rays and global temperatures over various time periods, but none specifically address the last 30 years as required by the claim. DOC 1 mentions 'recent decades' without specifying 30 years, DOC 2 makes a general statement about 'no causal relationship' without timeframe, and DOC 3 discusses periods since the 1950s and 22-year cycles, not the specific 30-year period mentioned in the claim.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"Studies by Lockwood and Fröhlich (2007) and Sloan and Wolfendale (2008) found no relation between warming in recent decades and cosmic rays.\",\n            \"reason\": \"This mentions 'recent decades' but does not specify the exact 30-year period required by the claim\"\n        },\n        {\n            \"doc_id\": \"DOC 2\",\n            \"quote\": \"galactic cosmic rays have shown no statistically significant influence on changes in cloud cover, and have been demonstrated in studies to have no causal relationship to changes in global temperature.\",\n            \"reason\": \"This makes a general statement about no causal relationship but does not specify the last 30 years as required\"\n        },\n        {\n            \"doc_id\": \"DOC 3\",\n            \"quote\": \"less than 14 percent of global warming since the 1950s could be attributed to cosmic ray rate.\",\n            \"reason\": \"This discusses a period since the 1950s, not specifically the last 30 years mentioned in the claim\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"While documents discuss cosmic rays and temperature relationships, none specifically address the exact 30-year timeframe mentioned in the claim\",\n    \"confidence\": 0.8\n}\n```"
+    },
+    "judge_report": {
+      "final_label_raw": "SUPPORT",
+      "final_label_after_guard": "SUPPORT",
+      "winning_agent": "proposer",
+      "rationale": "The claim's CORE proposition is that 'there has been no correlation between cosmic rays and global temperatures over the last 30 years of global warming.' DOC 1 explicitly states: 'Studies by Lockwood and Fröhlich (2007) and Sloan and Wolfendale (2008) found no relation between warming in recent decades and cosmic rays.' The phrase 'recent decades' in the context of climate studies published in 2007-2008 logically encompasses the last 30 years prior to publication, which aligns with the claim's timeframe. DOC 2 provides additional support: 'galactic cosmic rays... have been demonstrated in studies to have no causal relationship to changes in global temperature.' This directly supports the absence of correlation. The metadata about the link with cloud cover being 'yet to be confirmed' is not essential to the core proposition and does not block SUPPORT.",
+      "selected_citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "Studies by Lockwood and Fröhlich (2007) and Sloan and Wolfendale (2008) found no relation between warming in recent decades and cosmic rays.",
+          "reason": "Directly states no relation between warming in recent decades and cosmic rays, which entails the claim's core proposition about the last 30 years."
+        },
+        {
+          "doc_id": "DOC 2",
+          "quote": "galactic cosmic rays have shown no statistically significant influence on changes in cloud cover, and have been demonstrated in studies to have no causal relationship to changes in global temperature.",
+          "reason": "Explicitly states cosmic rays have no causal relationship to global temperature changes, supporting the absence of correlation."
+        }
+      ],
+      "invalid_selected_citations": [],
+      "ignored_reasons": [
+        "The advocate_2's argument that 'recent decades' does not specifically match 'last 30 years' is rejected because the timeframe is logically aligned and the core proposition is entailed by the cited text."
+      ],
+      "guard_reasons": [],
+      "confidence": 0.9,
+      "raw": "```json\n{\n  \"final_label\": \"SUPPORT\",\n  \"winning_agent\": \"proposer\",\n  \"rationale\": \"The claim's CORE proposition is that 'there has been no correlation between cosmic rays and global temperatures over the last 30 years of global warming.' DOC 1 explicitly states: 'Studies by Lockwood and Fröhlich (2007) and Sloan and Wolfendale (2008) found no relation between warming in recent decades and cosmic rays.' The phrase 'recent decades' in the context of climate studies published in 2007-2008 logically encompasses the last 30 years prior to publication, which aligns with the claim's timeframe. DOC 2 provides additional support: 'galactic cosmic rays... have been demonstrated in studies to have no causal relationship to changes in global temperature.' This directly supports the absence of correlation. The metadata about the link with cloud cover being 'yet to be confirmed' is not essential to the core proposition and does not block SUPPORT.\",\n  \"selected_citations\": [\n    {\n      \"doc_id\": \"DOC 1\",\n      \"quote\": \"Studies by Lockwood and Fröhlich (2007) and Sloan and Wolfendale (2008) found no relation between warming in recent decades and cosmic rays.\",\n      \"reason\": \"Directly states no relation between warming in recent decades and cosmic rays, which entails the claim's core proposition about the last 30 years.\"\n    },\n    {\n      \"doc_id\": \"DOC 2\",\n      \"quote\": \"galactic cosmic rays have shown no statistically significant influence on changes in cloud cover, and have been demonstrated in studies to have no causal relationship to changes in global temperature.\",\n      \"reason\": \"Explicitly states cosmic rays have no causal relationship to global temperature changes, supporting the absence of correlation.\"\n    }\n  ],\n  \"ignored_reasons\": [\"The advocate_2's argument that 'recent decades' does not specifically match 'last 30 years' is rejected because the timeframe is logically aligned and the core proposition is entailed by the cited text.\"],\n  \"confidence\": 0.9\n}\n```"
+    }
+  }
+}

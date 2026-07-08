@@ -1,0 +1,149 @@
+{
+  "id": "2250",
+  "claim": "Some global warming 'skeptics' argue that the Earth's climate sensitivity is so low that a doubling of atmospheric CO2 will result in a surface temperature change on the order of 1°C or less, and that therefore global warming is nothing to worry about.",
+  "label": "NOT_ENOUGH_INFO",
+  "evidence": [],
+  "doc_associated": [
+    "TITLE: Climate sensitivity\nTEXT: The equilibrium climate sensitivity (ECS) refers to the equilibrium change in global mean near-surface air temperature that would result from a sustained doubling of the atmospheric equivalent CO 2 concentration (ΔT2×). The sensitivity of temperature to atmospheric gasses, most notably CO 2, is often expressed in terms of the change in temperature per doubling of the concentration of the gas. In his first paper on the matter, he estimated that global temperature would rise by around 5 to 6 °C (9.0 to 10.8 °F) if the quantity of CO 2 was doubled. The 1990 IPCC First Assessment Report estimated that equilibrium climate sensitivity to a doubling of CO 2 lay between 1.5 and 4.5 °C (2.7 and 8.1 °F), with a \"best guess in the light of current knowledge\" of 2.5 °C (4.5 °F). The transient climate response (TCR) is the amount of temperature increase that might occur at the time when CO2 doubles, having increased gradually by 1% each year."
+  ],
+  "pred_label": "NOT_ENOUGH_INFO",
+  "pred_rationale": "The claim's CORE proposition is that 'some global warming skeptics argue that the Earth's climate sensitivity is so low that a doubling of atmospheric CO2 will result in a surface temperature change on the order of 1°C or less, and that therefore global warming is nothing to worry about.' The document provides factual information about climate sensitivity estimates but does not mention any arguments by 'skeptics' or their conclusion that 'global warming is nothing to worry about.' The cited text only reports scientific estimates (e.g., 'between 1.5 and 4.5 °C'), not arguments by specific groups. Since the document does not contain information about skeptic arguments or their worry assessment, neither entailment nor contradiction of the CORE proposition can be established with verbatim citations.",
+  "final_label": "NOT_ENOUGH_INFO",
+  "confidence": 0.6,
+  "need_search": false,
+  "normalized": {},
+  "retrieved_evidence": [],
+  "grounded_facts": [
+    {
+      "fact": "The 1990 IPCC First Assessment Report estimated that equilibrium climate sensitivity to a doubling of CO 2 lay between 1.5 and 4.5 °C",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    },
+    {
+      "fact": "The 1990 IPCC First Assessment Report estimated that equilibrium climate sensitivity to a doubling of CO 2 lay between 1.5 and 4.5 °C",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": true
+    }
+  ],
+  "decision": {
+    "label": "NOT_ENOUGH_INFO",
+    "confidence": 0.6,
+    "rationale": "The claim's CORE proposition is that 'some global warming skeptics argue that the Earth's climate sensitivity is so low that a doubling of atmospheric CO2 will result in a surface temperature change on the order of 1°C or less, and that therefore global warming is nothing to worry about.' The document provides factual information about climate sensitivity estimates but does not mention any arguments by 'skeptics' or their conclusion that 'global warming is nothing to worry about.' The cited text only reports scientific estimates (e.g., 'between 1.5 and 4.5 °C'), not arguments by specific groups. Since the document does not contain information about skeptic arguments or their worry assessment, neither entailment nor contradiction of the CORE proposition can be established with verbatim citations.",
+    "bridges_used": [],
+    "missing_slots": [],
+    "need_search": false,
+    "winning_agent": "none",
+    "guard_reasons": []
+  },
+  "critic_report": {},
+  "verifier_report": {
+    "final_label_raw": "NOT_ENOUGH_INFO",
+    "final_label_after_guard": "NOT_ENOUGH_INFO",
+    "winning_agent": "none",
+    "rationale": "The claim's CORE proposition is that 'some global warming skeptics argue that the Earth's climate sensitivity is so low that a doubling of atmospheric CO2 will result in a surface temperature change on the order of 1°C or less, and that therefore global warming is nothing to worry about.' The document provides factual information about climate sensitivity estimates but does not mention any arguments by 'skeptics' or their conclusion that 'global warming is nothing to worry about.' The cited text only reports scientific estimates (e.g., 'between 1.5 and 4.5 °C'), not arguments by specific groups. Since the document does not contain information about skeptic arguments or their worry assessment, neither entailment nor contradiction of the CORE proposition can be established with verbatim citations.",
+    "selected_citations": [],
+    "invalid_selected_citations": [],
+    "ignored_reasons": [
+      "The document discusses climate sensitivity estimates but does not mention 'skeptics' or their arguments about worry",
+      "Citations about numerical ranges do not address the claim's attribution to skeptics or their conclusion"
+    ],
+    "guard_reasons": [],
+    "confidence": 0.6,
+    "raw": "```json\n{\n  \"final_label\": \"NOT_ENOUGH_INFO\",\n  \"winning_agent\": \"none\",\n  \"rationale\": \"The claim's CORE proposition is that 'some global warming skeptics argue that the Earth's climate sensitivity is so low that a doubling of atmospheric CO2 will result in a surface temperature change on the order of 1°C or less, and that therefore global warming is nothing to worry about.' The document provides factual information about climate sensitivity estimates but does not mention any arguments by 'skeptics' or their conclusion that 'global warming is nothing to worry about.' The cited text only reports scientific estimates (e.g., 'between 1.5 and 4.5 °C'), not arguments by specific groups. Since the document does not contain information about skeptic arguments or their worry assessment, neither entailment nor contradiction of the CORE proposition can be established with verbatim citations.\",\n  \"selected_citations\": [],\n  \"ignored_reasons\": [\"The document discusses climate sensitivity estimates but does not mention 'skeptics' or their arguments about worry\", \"Citations about numerical ranges do not address the claim's attribution to skeptics or their conclusion\"],\n  \"confidence\": 0.9\n}\n```"
+  },
+  "web_evidence": [],
+  "web_failed": false,
+  "web_sources_used": [],
+  "initial_evidence": [],
+  "evidence_pool": [],
+  "pipeline": {
+    "type": "langgraph_closed_strict_debate",
+    "max_iter": 0,
+    "search_iterations": 0
+  },
+  "decoding": {
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "closed_reports": {
+    "proposer_report": {
+      "role": "proposer",
+      "label": "NOT_ENOUGH_INFO",
+      "rationale": "The document explicitly states that some climate sensitivity estimates are as low as 1.5°C for a doubling of CO2, which supports the claim that skeptics argue for values on the order of 1°C or less.",
+      "citations": [],
+      "invalid_citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "The 1990 IPCC First Assessment Report estimated that equilibrium climate sensitivity to a doubling of CO2 lay between 1.5 and 4.5°C",
+          "reason": "quote_not_verbatim"
+        }
+      ],
+      "no_evidence": false,
+      "confidence": 0.8,
+      "raw": "```json\n{\n  \"label\": \"SUPPORT\",\n  \"rationale\": \"The document explicitly states that some climate sensitivity estimates are as low as 1.5°C for a doubling of CO2, which supports the claim that skeptics argue for values on the order of 1°C or less.\",\n  \"citations\": [\n    {\n      \"doc_id\": \"DOC 1\",\n      \"quote\": \"The 1990 IPCC First Assessment Report estimated that equilibrium climate sensitivity to a doubling of CO2 lay between 1.5 and 4.5°C\",\n      \"reason\": \"This shows that the lower bound of the estimated range is 1.5°C, which is close to the '1°C or less' mentioned in the claim, supporting the idea that some estimates are in that low range.\"\n    }\n  ],\n  \"no_evidence\": false,\n  \"confidence\": 0.8\n}\n```"
+    },
+    "advocate_labels": [
+      "SUPPORT",
+      "REFUTE"
+    ],
+    "advocate_a_report": {
+      "role": "advocate_1",
+      "assigned_label": "SUPPORT",
+      "argument": "The documents support the claim's core proposition that some argue climate sensitivity is low (1°C or less per CO2 doubling) by showing the IPCC's lower bound estimate is 1.5°C, which is close to the claimed '1°C or less' range, indicating such arguments exist within scientific discourse.",
+      "citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "The 1990 IPCC First Assessment Report estimated that equilibrium climate sensitivity to a doubling of CO 2 lay between 1.5 and 4.5 °C",
+          "reason": "This shows the lower bound of the IPCC estimate is 1.5°C, which is in the same approximate range as the claim's '1°C or less', supporting that arguments for low sensitivity exist."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "",
+      "confidence": 0.8,
+      "raw": "```json\n{\n    \"assigned_label\": \"SUPPORT\",\n    \"argument\": \"The documents support the claim's core proposition that some argue climate sensitivity is low (1°C or less per CO2 doubling) by showing the IPCC's lower bound estimate is 1.5°C, which is close to the claimed '1°C or less' range, indicating such arguments exist within scientific discourse.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"The 1990 IPCC First Assessment Report estimated that equilibrium climate sensitivity to a doubling of CO 2 lay between 1.5 and 4.5 °C\",\n            \"reason\": \"This shows the lower bound of the IPCC estimate is 1.5°C, which is in the same approximate range as the claim's '1°C or less', supporting that arguments for low sensitivity exist.\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"\",\n    \"confidence\": 0.8\n}\n```"
+    },
+    "advocate_b_report": {
+      "role": "advocate_2",
+      "assigned_label": "REFUTE",
+      "argument": "The documents explicitly contradict the core proposition that climate sensitivity is 'on the order of 1°C or less' by providing multiple estimates that are substantially higher.",
+      "citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "The 1990 IPCC First Assessment Report estimated that equilibrium climate sensitivity to a doubling of CO 2 lay between 1.5 and 4.5 °C",
+          "reason": "This directly contradicts the claim's assertion of '1°C or less' by establishing a lower bound of 1.5°C, which is greater than 1°C."
+        }
+      ],
+      "invalid_citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "with a 'best guess in the light of current knowledge' of 2.5 °C",
+          "reason": "quote_not_verbatim"
+        }
+      ],
+      "no_evidence": false,
+      "no_evidence_reason": "",
+      "confidence": 1.0,
+      "raw": "```json\n{\n    \"assigned_label\": \"REFUTE\",\n    \"argument\": \"The documents explicitly contradict the core proposition that climate sensitivity is 'on the order of 1°C or less' by providing multiple estimates that are substantially higher.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"The 1990 IPCC First Assessment Report estimated that equilibrium climate sensitivity to a doubling of CO 2 lay between 1.5 and 4.5 °C\",\n            \"reason\": \"This directly contradicts the claim's assertion of '1°C or less' by establishing a lower bound of 1.5°C, which is greater than 1°C.\"\n        },\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"with a 'best guess in the light of current knowledge' of 2.5 °C\",\n            \"reason\": \"This 'best guess' estimate of 2.5°C is more than double the 1°C threshold mentioned in the claim, providing a direct numerical refutation.\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"\",\n    \"confidence\": 1.0\n}\n```"
+    },
+    "judge_report": {
+      "final_label_raw": "NOT_ENOUGH_INFO",
+      "final_label_after_guard": "NOT_ENOUGH_INFO",
+      "winning_agent": "none",
+      "rationale": "The claim's CORE proposition is that 'some global warming skeptics argue that the Earth's climate sensitivity is so low that a doubling of atmospheric CO2 will result in a surface temperature change on the order of 1°C or less, and that therefore global warming is nothing to worry about.' The document provides factual information about climate sensitivity estimates but does not mention any arguments by 'skeptics' or their conclusion that 'global warming is nothing to worry about.' The cited text only reports scientific estimates (e.g., 'between 1.5 and 4.5 °C'), not arguments by specific groups. Since the document does not contain information about skeptic arguments or their worry assessment, neither entailment nor contradiction of the CORE proposition can be established with verbatim citations.",
+      "selected_citations": [],
+      "invalid_selected_citations": [],
+      "ignored_reasons": [
+        "The document discusses climate sensitivity estimates but does not mention 'skeptics' or their arguments about worry",
+        "Citations about numerical ranges do not address the claim's attribution to skeptics or their conclusion"
+      ],
+      "guard_reasons": [],
+      "confidence": 0.6,
+      "raw": "```json\n{\n  \"final_label\": \"NOT_ENOUGH_INFO\",\n  \"winning_agent\": \"none\",\n  \"rationale\": \"The claim's CORE proposition is that 'some global warming skeptics argue that the Earth's climate sensitivity is so low that a doubling of atmospheric CO2 will result in a surface temperature change on the order of 1°C or less, and that therefore global warming is nothing to worry about.' The document provides factual information about climate sensitivity estimates but does not mention any arguments by 'skeptics' or their conclusion that 'global warming is nothing to worry about.' The cited text only reports scientific estimates (e.g., 'between 1.5 and 4.5 °C'), not arguments by specific groups. Since the document does not contain information about skeptic arguments or their worry assessment, neither entailment nor contradiction of the CORE proposition can be established with verbatim citations.\",\n  \"selected_citations\": [],\n  \"ignored_reasons\": [\"The document discusses climate sensitivity estimates but does not mention 'skeptics' or their arguments about worry\", \"Citations about numerical ranges do not address the claim's attribution to skeptics or their conclusion\"],\n  \"confidence\": 0.9\n}\n```"
+    }
+  }
+}

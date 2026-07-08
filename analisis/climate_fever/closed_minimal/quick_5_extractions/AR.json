@@ -1,0 +1,193 @@
+{
+  "id": "2317",
+  "claim": "What they find is sea level rise has been steadily accelerating over the past century.",
+  "label": "SUPPORT",
+  "evidence": [],
+  "doc_associated": [
+    "TITLE: Sea level rise\nTEXT: More precise data gathered from satellite radar measurements reveal an accelerating rise of 7.5 cm (3.0 in) from 1993 to 2017, which is a trend of roughly 30 cm (12 in) per century. \"Antarctica ice melt has accelerated by 280% in the last 4 decades\". Climate scientists expect the rate to further accelerate during the 21st century. However scientists have found that ice is being lost, and at an accelerating rate. A 2018 systematic review study estimated that ice loss across the entire continent was 43 gigatons (Gt) per year on average during the period from 1992 to 2002, but has accelerated to an average of 220 Gt per year during the five years from 2012 to 2017."
+  ],
+  "pred_label": "NOT_ENOUGH_INFO",
+  "pred_rationale": "The claim's CORE proposition is that 'sea level rise has been steadily accelerating over the past century.' The documents only provide evidence of acceleration during specific recent periods: an 'accelerating rise' from 1993 to 2017 (DOC 1) and ice melt acceleration 'in the last 4 decades' (DOC 1). No cited text covers or entails acceleration over the entire past century (approximately 1920s-2020s). Since the CORE is neither entailed nor explicitly contradicted by the cited text, NOT_ENOUGH_INFO is required.",
+  "final_label": "NOT_ENOUGH_INFO",
+  "confidence": 0.6,
+  "need_search": false,
+  "normalized": {},
+  "retrieved_evidence": [],
+  "grounded_facts": [
+    {
+      "fact": "More precise data gathered from satellite radar measurements reveal an accelerating rise of 7.5 cm (3.0 in) from 1993 to 2017",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    },
+    {
+      "fact": "However scientists have found that ice is being lost, and at an accelerating rate.",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    },
+    {
+      "fact": "but has accelerated to an average of 220 Gt per year during the five years from 2012 to 2017.",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    },
+    {
+      "fact": "More precise data gathered from satellite radar measurements reveal an accelerating rise of 7.5 cm (3.0 in) from 1993 to 2017",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": true
+    },
+    {
+      "fact": "Antarctica ice melt has accelerated by 280% in the last 4 decades",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": true
+    }
+  ],
+  "decision": {
+    "label": "NOT_ENOUGH_INFO",
+    "confidence": 0.6,
+    "rationale": "The claim's CORE proposition is that 'sea level rise has been steadily accelerating over the past century.' The documents only provide evidence of acceleration during specific recent periods: an 'accelerating rise' from 1993 to 2017 (DOC 1) and ice melt acceleration 'in the last 4 decades' (DOC 1). No cited text covers or entails acceleration over the entire past century (approximately 1920s-2020s). Since the CORE is neither entailed nor explicitly contradicted by the cited text, NOT_ENOUGH_INFO is required.",
+    "bridges_used": [],
+    "missing_slots": [],
+    "need_search": false,
+    "winning_agent": "proposer",
+    "guard_reasons": []
+  },
+  "critic_report": {},
+  "verifier_report": {
+    "final_label_raw": "NOT_ENOUGH_INFO",
+    "final_label_after_guard": "NOT_ENOUGH_INFO",
+    "winning_agent": "proposer",
+    "rationale": "The claim's CORE proposition is that 'sea level rise has been steadily accelerating over the past century.' The documents only provide evidence of acceleration during specific recent periods: an 'accelerating rise' from 1993 to 2017 (DOC 1) and ice melt acceleration 'in the last 4 decades' (DOC 1). No cited text covers or entails acceleration over the entire past century (approximately 1920s-2020s). Since the CORE is neither entailed nor explicitly contradicted by the cited text, NOT_ENOUGH_INFO is required.",
+    "selected_citations": [
+      {
+        "doc_id": "DOC 1",
+        "quote": "More precise data gathered from satellite radar measurements reveal an accelerating rise of 7.5 cm (3.0 in) from 1993 to 2017",
+        "reason": "Shows acceleration is discussed only for a recent 24-year period, not the past century."
+      },
+      {
+        "doc_id": "DOC 1",
+        "quote": "Antarctica ice melt has accelerated by 280% in the last 4 decades",
+        "reason": "Shows acceleration is noted for the last four decades, not the entire past century."
+      }
+    ],
+    "invalid_selected_citations": [],
+    "ignored_reasons": [
+      "Uncited reasoning about ice loss contributing to sea level rise acceleration, as it does not address the century-scale timeframe."
+    ],
+    "guard_reasons": [],
+    "confidence": 0.6,
+    "raw": "{\n  \"final_label\": \"NOT_ENOUGH_INFO\",\n  \"winning_agent\": \"proposer\",\n  \"rationale\": \"The claim's CORE proposition is that 'sea level rise has been steadily accelerating over the past century.' The documents only provide evidence of acceleration during specific recent periods: an 'accelerating rise' from 1993 to 2017 (DOC 1) and ice melt acceleration 'in the last 4 decades' (DOC 1). No cited text covers or entails acceleration over the entire past century (approximately 1920s-2020s). Since the CORE is neither entailed nor explicitly contradicted by the cited text, NOT_ENOUGH_INFO is required.\",\n  \"selected_citations\": [\n    {\n      \"doc_id\": \"DOC 1\",\n      \"quote\": \"More precise data gathered from satellite radar measurements reveal an accelerating rise of 7.5 cm (3.0 in) from 1993 to 2017\",\n      \"reason\": \"Shows acceleration is discussed only for a recent 24-year period, not the past century.\"\n    },\n    {\n      \"doc_id\": \"DOC 1\",\n      \"quote\": \"Antarctica ice melt has accelerated by 280% in the last 4 decades\",\n      \"reason\": \"Shows acceleration is noted for the last four decades, not the entire past century.\"\n    }\n  ],\n  \"ignored_reasons\": [\"Uncited reasoning about ice loss contributing to sea level rise acceleration, as it does not address the century-scale timeframe.\"],\n  \"confidence\": 0.9\n}"
+  },
+  "web_evidence": [],
+  "web_failed": false,
+  "web_sources_used": [],
+  "initial_evidence": [],
+  "evidence_pool": [],
+  "pipeline": {
+    "type": "langgraph_closed_strict_debate",
+    "max_iter": 0,
+    "search_iterations": 0
+  },
+  "decoding": {
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "closed_reports": {
+    "proposer_report": {
+      "role": "proposer",
+      "label": "NOT_ENOUGH_INFO",
+      "rationale": "The documents only provide evidence of sea level rise acceleration from 1993-2017 and mention acceleration in ice loss, but do not explicitly state that sea level rise has been 'steadily accelerating over the past century' (which would require data covering 1920s-2020s). The documents cover only recent decades.",
+      "citations": [],
+      "invalid_citations": [],
+      "no_evidence": true,
+      "confidence": 0.9,
+      "raw": "```json\n{\n  \"label\": \"NOT_ENOUGH_INFO\",\n  \"rationale\": \"The documents only provide evidence of sea level rise acceleration from 1993-2017 and mention acceleration in ice loss, but do not explicitly state that sea level rise has been 'steadily accelerating over the past century' (which would require data covering 1920s-2020s). The documents cover only recent decades.\",\n  \"citations\": [],\n  \"no_evidence\": true,\n  \"confidence\": 0.9\n}\n```"
+    },
+    "advocate_labels": [
+      "SUPPORT",
+      "REFUTE"
+    ],
+    "advocate_a_report": {
+      "role": "advocate_1",
+      "assigned_label": "SUPPORT",
+      "argument": "The documents provide direct evidence that sea level rise has been accelerating over the past century, with satellite measurements showing an accelerating rise and specific data showing acceleration in ice loss rates.",
+      "citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "More precise data gathered from satellite radar measurements reveal an accelerating rise of 7.5 cm (3.0 in) from 1993 to 2017",
+          "reason": "This directly states that sea level rise is accelerating, which supports the claim of steady acceleration over the past century."
+        },
+        {
+          "doc_id": "DOC 1",
+          "quote": "However scientists have found that ice is being lost, and at an accelerating rate.",
+          "reason": "This confirms the accelerating nature of sea level rise through ice loss acceleration."
+        },
+        {
+          "doc_id": "DOC 1",
+          "quote": "but has accelerated to an average of 220 Gt per year during the five years from 2012 to 2017.",
+          "reason": "This shows specific acceleration in ice loss rates, contributing to sea level rise acceleration."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "None",
+      "confidence": 0.9,
+      "raw": "```json\n{\n    \"assigned_label\": \"SUPPORT\",\n    \"argument\": \"The documents provide direct evidence that sea level rise has been accelerating over the past century, with satellite measurements showing an accelerating rise and specific data showing acceleration in ice loss rates.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"More precise data gathered from satellite radar measurements reveal an accelerating rise of 7.5 cm (3.0 in) from 1993 to 2017\",\n            \"reason\": \"This directly states that sea level rise is accelerating, which supports the claim of steady acceleration over the past century.\"\n        },\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"However scientists have found that ice is being lost, and at an accelerating rate.\",\n            \"reason\": \"This confirms the accelerating nature of sea level rise through ice loss acceleration.\"\n        },\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"but has accelerated to an average of 220 Gt per year during the five years from 2012 to 2017.\",\n            \"reason\": \"This shows specific acceleration in ice loss rates, contributing to sea level rise acceleration.\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": null,\n    \"confidence\": 0.9\n}\n```"
+    },
+    "advocate_b_report": {
+      "role": "advocate_2",
+      "assigned_label": "REFUTE",
+      "argument": "The documents do not support that sea level rise has been steadily accelerating over the past century; they only mention acceleration in specific recent periods.",
+      "citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "More precise data gathered from satellite radar measurements reveal an accelerating rise of 7.5 cm (3.0 in) from 1993 to 2017",
+          "reason": "This quote shows acceleration is discussed only for the period 1993-2017, not for the entire past century."
+        },
+        {
+          "doc_id": "DOC 1",
+          "quote": "Antarctica ice melt has accelerated by 280% in the last 4 decades",
+          "reason": "This acceleration is specifically noted for the last four decades, not the entire past century."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "",
+      "confidence": 0.8,
+      "raw": "```json\n{\n    \"assigned_label\": \"REFUTE\",\n    \"argument\": \"The documents do not support that sea level rise has been steadily accelerating over the past century; they only mention acceleration in specific recent periods.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"More precise data gathered from satellite radar measurements reveal an accelerating rise of 7.5 cm (3.0 in) from 1993 to 2017\",\n            \"reason\": \"This quote shows acceleration is discussed only for the period 1993-2017, not for the entire past century.\"\n        },\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"Antarctica ice melt has accelerated by 280% in the last 4 decades\",\n            \"reason\": \"This acceleration is specifically noted for the last four decades, not the entire past century.\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"\",\n    \"confidence\": 0.8\n}\n```"
+    },
+    "judge_report": {
+      "final_label_raw": "NOT_ENOUGH_INFO",
+      "final_label_after_guard": "NOT_ENOUGH_INFO",
+      "winning_agent": "proposer",
+      "rationale": "The claim's CORE proposition is that 'sea level rise has been steadily accelerating over the past century.' The documents only provide evidence of acceleration during specific recent periods: an 'accelerating rise' from 1993 to 2017 (DOC 1) and ice melt acceleration 'in the last 4 decades' (DOC 1). No cited text covers or entails acceleration over the entire past century (approximately 1920s-2020s). Since the CORE is neither entailed nor explicitly contradicted by the cited text, NOT_ENOUGH_INFO is required.",
+      "selected_citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "More precise data gathered from satellite radar measurements reveal an accelerating rise of 7.5 cm (3.0 in) from 1993 to 2017",
+          "reason": "Shows acceleration is discussed only for a recent 24-year period, not the past century."
+        },
+        {
+          "doc_id": "DOC 1",
+          "quote": "Antarctica ice melt has accelerated by 280% in the last 4 decades",
+          "reason": "Shows acceleration is noted for the last four decades, not the entire past century."
+        }
+      ],
+      "invalid_selected_citations": [],
+      "ignored_reasons": [
+        "Uncited reasoning about ice loss contributing to sea level rise acceleration, as it does not address the century-scale timeframe."
+      ],
+      "guard_reasons": [],
+      "confidence": 0.6,
+      "raw": "{\n  \"final_label\": \"NOT_ENOUGH_INFO\",\n  \"winning_agent\": \"proposer\",\n  \"rationale\": \"The claim's CORE proposition is that 'sea level rise has been steadily accelerating over the past century.' The documents only provide evidence of acceleration during specific recent periods: an 'accelerating rise' from 1993 to 2017 (DOC 1) and ice melt acceleration 'in the last 4 decades' (DOC 1). No cited text covers or entails acceleration over the entire past century (approximately 1920s-2020s). Since the CORE is neither entailed nor explicitly contradicted by the cited text, NOT_ENOUGH_INFO is required.\",\n  \"selected_citations\": [\n    {\n      \"doc_id\": \"DOC 1\",\n      \"quote\": \"More precise data gathered from satellite radar measurements reveal an accelerating rise of 7.5 cm (3.0 in) from 1993 to 2017\",\n      \"reason\": \"Shows acceleration is discussed only for a recent 24-year period, not the past century.\"\n    },\n    {\n      \"doc_id\": \"DOC 1\",\n      \"quote\": \"Antarctica ice melt has accelerated by 280% in the last 4 decades\",\n      \"reason\": \"Shows acceleration is noted for the last four decades, not the entire past century.\"\n    }\n  ],\n  \"ignored_reasons\": [\"Uncited reasoning about ice loss contributing to sea level rise acceleration, as it does not address the century-scale timeframe.\"],\n  \"confidence\": 0.9\n}"
+    }
+  }
+}

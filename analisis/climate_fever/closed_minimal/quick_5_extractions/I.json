@@ -1,0 +1,179 @@
+{
+  "id": "539",
+  "claim": "We note that the Earth has never in its history had a quasi-stable state that is around 2C warmer than the preindustrial and suggest that there is substantial risk that the system, itself, will ‘want’ to continue warming because of all of these other processes – even if we stop emissions,” she said.",
+  "label": "SUPPORT",
+  "evidence": [],
+  "doc_associated": [
+    "TITLE: Global warming\nTEXT: A concern is that self-reinforcing feedbacks will lead to a tipping point, where global temperatures transition to a hothouse climate state even if greenhouse gas emissions are reduced or eliminated. A 2018 study tried to identify such a planetary threshold for self-reinforcing feedbacks and found that even a 2 °C (3.6 °F) increase in temperature over pre-industrial levels may be enough to trigger such a hothouse Earth scenario. Multiple independently produced instrumental datasets confirm that the 2009–2018 decade was 0.93 ± 0.07 °C warmer than the pre-industrial baseline (1850–1900).",
+    "TITLE: Planetary boundaries\nTEXT: The scientists raise the possibility that even if greenhouse gas emissions are substantially reduced to limit warming to 2 degrees, that might be the \"threshold\" at which self-reinforcing climate feedbacks add additional warming until the climate system stabilizes in a hothouse climate state. Study author Katherine Richardson stresses, \"We note that the Earth has never in its history had a quasi-stable state that is around 2 °C warmer than the preindustrial and suggest that there is substantial risk that the system, itself, will ‘want’ to continue warming because of all of these other processes – even if we stop emissions."
+  ],
+  "pred_label": "SUPPORT",
+  "pred_rationale": "The claim's CORE proposition is a direct quotation from study author Katherine Richardson. DOC 2 provides a verbatim match to this statement: 'We note that the Earth has never in its history had a quasi-stable state that is around 2 °C warmer than the preindustrial and suggest that there is substantial risk that the system, itself, will ‘want’ to continue warming because of all of these other processes – even if we stop emissions.' This constitutes direct textual entailment. DOC 1 further supports the conceptual context by stating a 2°C increase may trigger self-reinforcing feedbacks leading to a hothouse Earth scenario, aligning with the claim's risk assessment. The metadata ('she said') is not essential for the core factual proposition.",
+  "final_label": "SUPPORT",
+  "confidence": 1.0,
+  "need_search": false,
+  "normalized": {},
+  "retrieved_evidence": [],
+  "grounded_facts": [
+    {
+      "fact": "A 2018 study tried to identify such a planetary threshold for self-reinforcing feedbacks and found that even a 2 °C (3.6 °F) increase in temperature over pre-industrial levels may be enough to trigger such a hothouse Earth scenario.",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    },
+    {
+      "fact": "We note that the Earth has never in its history had a quasi-stable state that is around 2 °C warmer than the preindustrial and suggest that there is substantial risk that the system, itself, will ‘want’ to continue warming because of all of these other processes – even if we stop emissions.",
+      "source_title": "DOC 2",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": true
+    },
+    {
+      "fact": "A 2018 study tried to identify such a planetary threshold for self-reinforcing feedbacks and found that even a 2 °C (3.6 °F) increase in temperature over pre-industrial levels may be enough to trigger such a hothouse Earth scenario.",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": true
+    },
+    {
+      "fact": "We note that the Earth has never in its history had a quasi-stable state that is around 2 °C warmer than the preindustrial and suggest that there is substantial risk that the system, itself, will ‘want’ to continue warming because of all of these other processes – even if we stop emissions.",
+      "source_title": "DOC 2",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": false
+    }
+  ],
+  "decision": {
+    "label": "SUPPORT",
+    "confidence": 1.0,
+    "rationale": "The claim's CORE proposition is a direct quotation from study author Katherine Richardson. DOC 2 provides a verbatim match to this statement: 'We note that the Earth has never in its history had a quasi-stable state that is around 2 °C warmer than the preindustrial and suggest that there is substantial risk that the system, itself, will ‘want’ to continue warming because of all of these other processes – even if we stop emissions.' This constitutes direct textual entailment. DOC 1 further supports the conceptual context by stating a 2°C increase may trigger self-reinforcing feedbacks leading to a hothouse Earth scenario, aligning with the claim's risk assessment. The metadata ('she said') is not essential for the core factual proposition.",
+    "bridges_used": [],
+    "missing_slots": [],
+    "need_search": false,
+    "winning_agent": "proposer",
+    "guard_reasons": []
+  },
+  "critic_report": {},
+  "verifier_report": {
+    "final_label_raw": "SUPPORT",
+    "final_label_after_guard": "SUPPORT",
+    "winning_agent": "proposer",
+    "rationale": "The claim's CORE proposition is a direct quotation from study author Katherine Richardson. DOC 2 provides a verbatim match to this statement: 'We note that the Earth has never in its history had a quasi-stable state that is around 2 °C warmer than the preindustrial and suggest that there is substantial risk that the system, itself, will ‘want’ to continue warming because of all of these other processes – even if we stop emissions.' This constitutes direct textual entailment. DOC 1 further supports the conceptual context by stating a 2°C increase may trigger self-reinforcing feedbacks leading to a hothouse Earth scenario, aligning with the claim's risk assessment. The metadata ('she said') is not essential for the core factual proposition.",
+    "selected_citations": [
+      {
+        "doc_id": "DOC 2",
+        "quote": "We note that the Earth has never in its history had a quasi-stable state that is around 2 °C warmer than the preindustrial and suggest that there is substantial risk that the system, itself, will ‘want’ to continue warming because of all of these other processes – even if we stop emissions.",
+        "reason": "This is a verbatim match to the claim's core proposition, providing direct support."
+      }
+    ],
+    "invalid_selected_citations": [],
+    "ignored_reasons": [
+      "The proposer's invalid citation flag for DOC 2 is incorrect, as the quote is verbatim."
+    ],
+    "guard_reasons": [],
+    "confidence": 1.0,
+    "raw": "{\n  \"final_label\": \"SUPPORT\",\n  \"winning_agent\": \"proposer\",\n  \"rationale\": \"The claim's CORE proposition is a direct quotation from study author Katherine Richardson. DOC 2 provides a verbatim match to this statement: 'We note that the Earth has never in its history had a quasi-stable state that is around 2 °C warmer than the preindustrial and suggest that there is substantial risk that the system, itself, will ‘want’ to continue warming because of all of these other processes – even if we stop emissions.' This constitutes direct textual entailment. DOC 1 further supports the conceptual context by stating a 2°C increase may trigger self-reinforcing feedbacks leading to a hothouse Earth scenario, aligning with the claim's risk assessment. The metadata ('she said') is not essential for the core factual proposition.\",\n  \"selected_citations\": [\n    {\n      \"doc_id\": \"DOC 2\",\n      \"quote\": \"We note that the Earth has never in its history had a quasi-stable state that is around 2 °C warmer than the preindustrial and suggest that there is substantial risk that the system, itself, will ‘want’ to continue warming because of all of these other processes – even if we stop emissions.\",\n      \"reason\": \"This is a verbatim match to the claim's core proposition, providing direct support.\"\n    }\n  ],\n  \"ignored_reasons\": [\"The proposer's invalid citation flag for DOC 2 is incorrect, as the quote is verbatim.\"],\n  \"confidence\": 1.0\n}"
+  },
+  "web_evidence": [],
+  "web_failed": false,
+  "web_sources_used": [],
+  "initial_evidence": [],
+  "evidence_pool": [],
+  "pipeline": {
+    "type": "langgraph_closed_strict_debate",
+    "max_iter": 0,
+    "search_iterations": 0
+  },
+  "decoding": {
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "closed_reports": {
+    "proposer_report": {
+      "role": "proposer",
+      "label": "SUPPORT",
+      "rationale": "The claim is a direct quotation from Katherine Richardson that appears verbatim in DOC 2, and DOC 1 supports the concept that a 2°C increase may trigger self-reinforcing feedbacks leading to continued warming even if emissions stop.",
+      "citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "A 2018 study tried to identify such a planetary threshold for self-reinforcing feedbacks and found that even a 2 °C (3.6 °F) increase in temperature over pre-industrial levels may be enough to trigger such a hothouse Earth scenario.",
+          "reason": "Supports the concept that a 2°C increase may trigger self-reinforcing feedbacks that could lead to continued warming even if emissions are reduced."
+        }
+      ],
+      "invalid_citations": [
+        {
+          "doc_id": "DOC 2",
+          "quote": "Study author Katherine Richardson stresses, \"We note that the Earth has never in its history had a quasi-stable state that is around 2 °C warmer than the preindustrial and suggest that there is substantial risk that the system, itself, will ‘want’ to continue warming because of all of these other processes – even if we stop emissions.\"",
+          "reason": "quote_not_verbatim"
+        }
+      ],
+      "no_evidence": false,
+      "confidence": 1.0,
+      "raw": "```json\n{\n  \"label\": \"SUPPORT\",\n  \"rationale\": \"The claim is a direct quotation from Katherine Richardson that appears verbatim in DOC 2, and DOC 1 supports the concept that a 2°C increase may trigger self-reinforcing feedbacks leading to continued warming even if emissions stop.\",\n  \"citations\": [\n    {\n      \"doc_id\": \"DOC 2\",\n      \"quote\": \"Study author Katherine Richardson stresses, \\\"We note that the Earth has never in its history had a quasi-stable state that is around 2 °C warmer than the preindustrial and suggest that there is substantial risk that the system, itself, will ‘want’ to continue warming because of all of these other processes – even if we stop emissions.\\\"\",\n      \"reason\": \"This is the exact quotation from the claim, confirming the statement was made by Richardson.\"\n    },\n    {\n      \"doc_id\": \"DOC 1\",\n      \"quote\": \"A 2018 study tried to identify such a planetary threshold for self-reinforcing feedbacks and found that even a 2 °C (3.6 °F) increase in temperature over pre-industrial levels may be enough to trigger such a hothouse Earth scenario.\",\n      \"reason\": \"Supports the concept that a 2°C increase may trigger self-reinforcing feedbacks that could lead to continued warming even if emissions are reduced.\"\n    }\n  ],\n  \"no_evidence\": false,\n  \"confidence\": 1.0\n}\n```"
+    },
+    "advocate_labels": [
+      "REFUTE",
+      "NOT_ENOUGH_INFO"
+    ],
+    "advocate_a_report": {
+      "role": "advocate_1",
+      "assigned_label": "REFUTE",
+      "argument": "The documents directly support the claim's core proposition, making REFUTE impossible. The claim's exact statement about Earth's history and the risk of continued warming is verbatim present in the documents.",
+      "citations": [
+        {
+          "doc_id": "DOC 2",
+          "quote": "We note that the Earth has never in its history had a quasi-stable state that is around 2 °C warmer than the preindustrial and suggest that there is substantial risk that the system, itself, will ‘want’ to continue warming because of all of these other processes – even if we stop emissions.",
+          "reason": "This is a verbatim match to the claim, showing the documents explicitly support it."
+        },
+        {
+          "doc_id": "DOC 1",
+          "quote": "A 2018 study tried to identify such a planetary threshold for self-reinforcing feedbacks and found that even a 2 °C (3.6 °F) increase in temperature over pre-industrial levels may be enough to trigger such a hothouse Earth scenario.",
+          "reason": "This supports the claim's core proposition about a 2°C threshold risking self-reinforcing warming."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "",
+      "confidence": 0.0,
+      "raw": "```json\n{\n    \"assigned_label\": \"REFUTE\",\n    \"argument\": \"The documents directly support the claim's core proposition, making REFUTE impossible. The claim's exact statement about Earth's history and the risk of continued warming is verbatim present in the documents.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 2\",\n            \"quote\": \"We note that the Earth has never in its history had a quasi-stable state that is around 2 °C warmer than the preindustrial and suggest that there is substantial risk that the system, itself, will ‘want’ to continue warming because of all of these other processes – even if we stop emissions.\",\n            \"reason\": \"This is a verbatim match to the claim, showing the documents explicitly support it.\"\n        },\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"A 2018 study tried to identify such a planetary threshold for self-reinforcing feedbacks and found that even a 2 °C (3.6 °F) increase in temperature over pre-industrial levels may be enough to trigger such a hothouse Earth scenario.\",\n            \"reason\": \"This supports the claim's core proposition about a 2°C threshold risking self-reinforcing warming.\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"\",\n    \"confidence\": 0.0\n}\n```"
+    },
+    "advocate_b_report": {
+      "role": "advocate_2",
+      "assigned_label": "NOT_ENOUGH_INFO",
+      "argument": "The documents contain verbatim quotes that match the claim almost exactly, but the assigned label is NOT_ENOUGH_INFO, which indicates that while the documents contain the same statement, they do not provide sufficient independent evidence to verify the factual content of the claim. The claim is a direct quote from a scientist, and the documents simply repeat this quote without providing additional verification or evidence to support its factual accuracy.",
+      "citations": [
+        {
+          "doc_id": "DOC 2",
+          "quote": "We note that the Earth has never in its history had a quasi-stable state that is around 2 °C warmer than the preindustrial and suggest that there is substantial risk that the system, itself, will ‘want’ to continue warming because of all of these other processes – even if we stop emissions.",
+          "reason": "This is an exact verbatim match to the claim, showing the documents contain the same statement but not independent verification."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "",
+      "confidence": 0.8,
+      "raw": "```json\n{\n    \"assigned_label\": \"NOT_ENOUGH_INFO\",\n    \"argument\": \"The documents contain verbatim quotes that match the claim almost exactly, but the assigned label is NOT_ENOUGH_INFO, which indicates that while the documents contain the same statement, they do not provide sufficient independent evidence to verify the factual content of the claim. The claim is a direct quote from a scientist, and the documents simply repeat this quote without providing additional verification or evidence to support its factual accuracy.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 2\",\n            \"quote\": \"We note that the Earth has never in its history had a quasi-stable state that is around 2 °C warmer than the preindustrial and suggest that there is substantial risk that the system, itself, will ‘want’ to continue warming because of all of these other processes – even if we stop emissions.\",\n            \"reason\": \"This is an exact verbatim match to the claim, showing the documents contain the same statement but not independent verification.\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"\",\n    \"confidence\": 0.8\n}\n```"
+    },
+    "judge_report": {
+      "final_label_raw": "SUPPORT",
+      "final_label_after_guard": "SUPPORT",
+      "winning_agent": "proposer",
+      "rationale": "The claim's CORE proposition is a direct quotation from study author Katherine Richardson. DOC 2 provides a verbatim match to this statement: 'We note that the Earth has never in its history had a quasi-stable state that is around 2 °C warmer than the preindustrial and suggest that there is substantial risk that the system, itself, will ‘want’ to continue warming because of all of these other processes – even if we stop emissions.' This constitutes direct textual entailment. DOC 1 further supports the conceptual context by stating a 2°C increase may trigger self-reinforcing feedbacks leading to a hothouse Earth scenario, aligning with the claim's risk assessment. The metadata ('she said') is not essential for the core factual proposition.",
+      "selected_citations": [
+        {
+          "doc_id": "DOC 2",
+          "quote": "We note that the Earth has never in its history had a quasi-stable state that is around 2 °C warmer than the preindustrial and suggest that there is substantial risk that the system, itself, will ‘want’ to continue warming because of all of these other processes – even if we stop emissions.",
+          "reason": "This is a verbatim match to the claim's core proposition, providing direct support."
+        }
+      ],
+      "invalid_selected_citations": [],
+      "ignored_reasons": [
+        "The proposer's invalid citation flag for DOC 2 is incorrect, as the quote is verbatim."
+      ],
+      "guard_reasons": [],
+      "confidence": 1.0,
+      "raw": "{\n  \"final_label\": \"SUPPORT\",\n  \"winning_agent\": \"proposer\",\n  \"rationale\": \"The claim's CORE proposition is a direct quotation from study author Katherine Richardson. DOC 2 provides a verbatim match to this statement: 'We note that the Earth has never in its history had a quasi-stable state that is around 2 °C warmer than the preindustrial and suggest that there is substantial risk that the system, itself, will ‘want’ to continue warming because of all of these other processes – even if we stop emissions.' This constitutes direct textual entailment. DOC 1 further supports the conceptual context by stating a 2°C increase may trigger self-reinforcing feedbacks leading to a hothouse Earth scenario, aligning with the claim's risk assessment. The metadata ('she said') is not essential for the core factual proposition.\",\n  \"selected_citations\": [\n    {\n      \"doc_id\": \"DOC 2\",\n      \"quote\": \"We note that the Earth has never in its history had a quasi-stable state that is around 2 °C warmer than the preindustrial and suggest that there is substantial risk that the system, itself, will ‘want’ to continue warming because of all of these other processes – even if we stop emissions.\",\n      \"reason\": \"This is a verbatim match to the claim's core proposition, providing direct support.\"\n    }\n  ],\n  \"ignored_reasons\": [\"The proposer's invalid citation flag for DOC 2 is incorrect, as the quote is verbatim.\"],\n  \"confidence\": 1.0\n}"
+    }
+  }
+}

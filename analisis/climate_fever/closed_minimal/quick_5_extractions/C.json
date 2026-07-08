@@ -1,0 +1,160 @@
+{
+  "id": "1533",
+  "claim": "The atmosphere and ocean have warmed, the amounts of snow and ice have diminished, and sea level has risen.",
+  "label": "SUPPORT",
+  "evidence": [],
+  "doc_associated": [
+    "TITLE: Global warming\nTEXT: Between 1993 and 2017, the global mean sea level rose on average by 3.1 ± 0.3 mm per year, with an acceleration detected as well. Further examples include sea level rise, widespread melting of snow and land ice, increased heat content of the oceans, increased humidity, and the earlier timing of spring events, such as the flowering of plants. The atmosphere and ocean have warmed, the amounts of snow and ice have diminished, sea level has risen, and the concentrations of greenhouse gases have increased \"Myths vs. Facts: Denial of Petitions for Reconsideration of the Endangerment and Cause or Contribute Findings for Greenhouse Gases under Section 202(a) of the Clean Air Act\".",
+    "TITLE: Scientific consensus on climate change\nTEXT: \"Warming of the climate system is unequivocal, as is now evident from observations of increases in global average air and ocean temperatures, widespread melting of snow and ice and rising global average sea level.\" The IPCC Fourth Assessment Report stated that: Warming of the climate system is unequivocal, as evidenced by increases in global average air and ocean temperatures, the widespread melting of snow and ice, and rising global average sea level."
+  ],
+  "pred_label": "SUPPORT",
+  "pred_rationale": "The claim's CORE propositions are: (1) atmosphere and ocean have warmed, (2) amounts of snow and ice have diminished, and (3) sea level has risen. DOC 1 contains a verbatim quote that directly states all three propositions: 'The atmosphere and ocean have warmed, the amounts of snow and ice have diminished, sea level has risen'. This provides explicit textual entailment for the entire claim. DOC 2 also provides supporting evidence with 'increases in global average air and ocean temperatures, widespread melting of snow and ice and rising global average sea level', but DOC 1 alone is sufficient for SUPPORT. No metadata is essential to the claim's core propositions.",
+  "final_label": "SUPPORT",
+  "confidence": 1.0,
+  "need_search": false,
+  "normalized": {},
+  "retrieved_evidence": [],
+  "grounded_facts": [
+    {
+      "fact": "The atmosphere and ocean have warmed, the amounts of snow and ice have diminished, sea level has risen",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    },
+    {
+      "fact": "The atmosphere and ocean have warmed, the amounts of snow and ice have diminished, sea level has risen",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": true
+    },
+    {
+      "fact": "Warming of the climate system is unequivocal, as is now evident from observations of increases in global average air and ocean temperatures, widespread melting of snow and ice and rising global average sea level.",
+      "source_title": "DOC 2",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": true
+    }
+  ],
+  "decision": {
+    "label": "SUPPORT",
+    "confidence": 1.0,
+    "rationale": "The claim's CORE propositions are: (1) atmosphere and ocean have warmed, (2) amounts of snow and ice have diminished, and (3) sea level has risen. DOC 1 contains a verbatim quote that directly states all three propositions: 'The atmosphere and ocean have warmed, the amounts of snow and ice have diminished, sea level has risen'. This provides explicit textual entailment for the entire claim. DOC 2 also provides supporting evidence with 'increases in global average air and ocean temperatures, widespread melting of snow and ice and rising global average sea level', but DOC 1 alone is sufficient for SUPPORT. No metadata is essential to the claim's core propositions.",
+    "bridges_used": [],
+    "missing_slots": [],
+    "need_search": false,
+    "winning_agent": "proposer",
+    "guard_reasons": []
+  },
+  "critic_report": {},
+  "verifier_report": {
+    "final_label_raw": "SUPPORT",
+    "final_label_after_guard": "SUPPORT",
+    "winning_agent": "proposer",
+    "rationale": "The claim's CORE propositions are: (1) atmosphere and ocean have warmed, (2) amounts of snow and ice have diminished, and (3) sea level has risen. DOC 1 contains a verbatim quote that directly states all three propositions: 'The atmosphere and ocean have warmed, the amounts of snow and ice have diminished, sea level has risen'. This provides explicit textual entailment for the entire claim. DOC 2 also provides supporting evidence with 'increases in global average air and ocean temperatures, widespread melting of snow and ice and rising global average sea level', but DOC 1 alone is sufficient for SUPPORT. No metadata is essential to the claim's core propositions.",
+    "selected_citations": [
+      {
+        "doc_id": "DOC 1",
+        "quote": "The atmosphere and ocean have warmed, the amounts of snow and ice have diminished, sea level has risen",
+        "reason": "Direct verbatim match to all three core propositions of the claim, providing explicit entailment."
+      }
+    ],
+    "invalid_selected_citations": [],
+    "ignored_reasons": [
+      "advocate_2's argument that documents contain supporting evidence but must argue for NOT_ENOUGH_INFO is invalid - the judge must evaluate based on citations, not assigned labels"
+    ],
+    "guard_reasons": [],
+    "confidence": 1.0,
+    "raw": "```json\n{\n  \"final_label\": \"SUPPORT\",\n  \"winning_agent\": \"proposer\",\n  \"rationale\": \"The claim's CORE propositions are: (1) atmosphere and ocean have warmed, (2) amounts of snow and ice have diminished, and (3) sea level has risen. DOC 1 contains a verbatim quote that directly states all three propositions: 'The atmosphere and ocean have warmed, the amounts of snow and ice have diminished, sea level has risen'. This provides explicit textual entailment for the entire claim. DOC 2 also provides supporting evidence with 'increases in global average air and ocean temperatures, widespread melting of snow and ice and rising global average sea level', but DOC 1 alone is sufficient for SUPPORT. No metadata is essential to the claim's core propositions.\",\n  \"selected_citations\": [\n    {\n      \"doc_id\": \"DOC 1\",\n      \"quote\": \"The atmosphere and ocean have warmed, the amounts of snow and ice have diminished, sea level has risen\",\n      \"reason\": \"Direct verbatim match to all three core propositions of the claim, providing explicit entailment.\"\n    }\n  ],\n  \"ignored_reasons\": [\"advocate_2's argument that documents contain supporting evidence but must argue for NOT_ENOUGH_INFO is invalid - the judge must evaluate based on citations, not assigned labels\"],\n  \"confidence\": 1.0\n}\n```"
+  },
+  "web_evidence": [],
+  "web_failed": false,
+  "web_sources_used": [],
+  "initial_evidence": [],
+  "evidence_pool": [],
+  "pipeline": {
+    "type": "langgraph_closed_strict_debate",
+    "max_iter": 0,
+    "search_iterations": 0
+  },
+  "decoding": {
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "closed_reports": {
+    "proposer_report": {
+      "role": "proposer",
+      "label": "SUPPORT",
+      "rationale": "DOC 1 explicitly states 'The atmosphere and ocean have warmed, the amounts of snow and ice have diminished, sea level has risen', which matches the claim verbatim.",
+      "citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "The atmosphere and ocean have warmed, the amounts of snow and ice have diminished, sea level has risen",
+          "reason": "Directly supports all three components of the claim: atmosphere/ocean warming, diminished snow/ice, and sea level rise."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "confidence": 1.0,
+      "raw": "```json\n{\n  \"label\": \"SUPPORT\",\n  \"rationale\": \"DOC 1 explicitly states 'The atmosphere and ocean have warmed, the amounts of snow and ice have diminished, sea level has risen', which matches the claim verbatim.\",\n  \"citations\": [\n    {\n      \"doc_id\": \"DOC 1\",\n      \"quote\": \"The atmosphere and ocean have warmed, the amounts of snow and ice have diminished, sea level has risen\",\n      \"reason\": \"Directly supports all three components of the claim: atmosphere/ocean warming, diminished snow/ice, and sea level rise.\"\n    }\n  ],\n  \"no_evidence\": false,\n  \"confidence\": 1.0\n}\n```"
+    },
+    "advocate_labels": [
+      "REFUTE",
+      "NOT_ENOUGH_INFO"
+    ],
+    "advocate_a_report": {
+      "role": "advocate_1",
+      "assigned_label": "REFUTE",
+      "argument": "The documents explicitly state the opposite of the claim's core propositions. Both documents provide verbatim evidence that the atmosphere and ocean have warmed, snow and ice have diminished, and sea level has risen, directly contradicting the assigned REFUTE label.",
+      "citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "The atmosphere and ocean have warmed, the amounts of snow and ice have diminished, sea level has risen",
+          "reason": "This directly contradicts the assigned REFUTE label by explicitly stating all three core propositions of the claim are true."
+        },
+        {
+          "doc_id": "DOC 2",
+          "quote": "Warming of the climate system is unequivocal, as is now evident from observations of increases in global average air and ocean temperatures, widespread melting of snow and ice and rising global average sea level.",
+          "reason": "This directly contradicts the assigned REFUTE label by explicitly stating all three core propositions of the claim are true and evident from observations."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "",
+      "confidence": 0.0,
+      "raw": "```json\n{\n    \"assigned_label\": \"REFUTE\",\n    \"argument\": \"The documents explicitly state the opposite of the claim's core propositions. Both documents provide verbatim evidence that the atmosphere and ocean have warmed, snow and ice have diminished, and sea level has risen, directly contradicting the assigned REFUTE label.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"The atmosphere and ocean have warmed, the amounts of snow and ice have diminished, sea level has risen\",\n            \"reason\": \"This directly contradicts the assigned REFUTE label by explicitly stating all three core propositions of the claim are true.\"\n        },\n        {\n            \"doc_id\": \"DOC 2\",\n            \"quote\": \"Warming of the climate system is unequivocal, as is now evident from observations of increases in global average air and ocean temperatures, widespread melting of snow and ice and rising global average sea level.\",\n            \"reason\": \"This directly contradicts the assigned REFUTE label by explicitly stating all three core propositions of the claim are true and evident from observations.\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"\",\n    \"confidence\": 0.0\n}\n```"
+    },
+    "advocate_b_report": {
+      "role": "advocate_2",
+      "assigned_label": "NOT_ENOUGH_INFO",
+      "argument": "The assigned label is NOT_ENOUGH_INFO, but the documents contain verbatim quotes that directly support the claim's core propositions about warming, diminished snow/ice, and sea level rise. Since I must argue for my assigned label, I cannot use these supporting quotes to argue for SUPPORT. However, I also cannot find any quotes that explicitly contradict the claim. Therefore, I must argue that there is not enough information to determine the assigned label, even though the documents appear to contain supporting evidence.",
+      "citations": [],
+      "invalid_citations": [],
+      "no_evidence": true,
+      "no_evidence_reason": "The documents contain quotes that appear to support the claim, but I cannot use them to argue for NOT_ENOUGH_INFO as they would support SUPPORT instead. Since I must argue for my assigned label and cannot find contradictory evidence, I have no valid citations for NOT_ENOUGH_INFO.",
+      "confidence": 0.0,
+      "raw": "```json\n{\n    \"assigned_label\": \"NOT_ENOUGH_INFO\",\n    \"argument\": \"The assigned label is NOT_ENOUGH_INFO, but the documents contain verbatim quotes that directly support the claim's core propositions about warming, diminished snow/ice, and sea level rise. Since I must argue for my assigned label, I cannot use these supporting quotes to argue for SUPPORT. However, I also cannot find any quotes that explicitly contradict the claim. Therefore, I must argue that there is not enough information to determine the assigned label, even though the documents appear to contain supporting evidence.\",\n    \"citations\": [],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"The documents contain quotes that appear to support the claim, but I cannot use them to argue for NOT_ENOUGH_INFO as they would support SUPPORT instead. Since I must argue for my assigned label and cannot find contradictory evidence, I have no valid citations for NOT_ENOUGH_INFO.\",\n    \"confidence\": 0.0\n}\n```"
+    },
+    "judge_report": {
+      "final_label_raw": "SUPPORT",
+      "final_label_after_guard": "SUPPORT",
+      "winning_agent": "proposer",
+      "rationale": "The claim's CORE propositions are: (1) atmosphere and ocean have warmed, (2) amounts of snow and ice have diminished, and (3) sea level has risen. DOC 1 contains a verbatim quote that directly states all three propositions: 'The atmosphere and ocean have warmed, the amounts of snow and ice have diminished, sea level has risen'. This provides explicit textual entailment for the entire claim. DOC 2 also provides supporting evidence with 'increases in global average air and ocean temperatures, widespread melting of snow and ice and rising global average sea level', but DOC 1 alone is sufficient for SUPPORT. No metadata is essential to the claim's core propositions.",
+      "selected_citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "The atmosphere and ocean have warmed, the amounts of snow and ice have diminished, sea level has risen",
+          "reason": "Direct verbatim match to all three core propositions of the claim, providing explicit entailment."
+        }
+      ],
+      "invalid_selected_citations": [],
+      "ignored_reasons": [
+        "advocate_2's argument that documents contain supporting evidence but must argue for NOT_ENOUGH_INFO is invalid - the judge must evaluate based on citations, not assigned labels"
+      ],
+      "guard_reasons": [],
+      "confidence": 1.0,
+      "raw": "```json\n{\n  \"final_label\": \"SUPPORT\",\n  \"winning_agent\": \"proposer\",\n  \"rationale\": \"The claim's CORE propositions are: (1) atmosphere and ocean have warmed, (2) amounts of snow and ice have diminished, and (3) sea level has risen. DOC 1 contains a verbatim quote that directly states all three propositions: 'The atmosphere and ocean have warmed, the amounts of snow and ice have diminished, sea level has risen'. This provides explicit textual entailment for the entire claim. DOC 2 also provides supporting evidence with 'increases in global average air and ocean temperatures, widespread melting of snow and ice and rising global average sea level', but DOC 1 alone is sufficient for SUPPORT. No metadata is essential to the claim's core propositions.\",\n  \"selected_citations\": [\n    {\n      \"doc_id\": \"DOC 1\",\n      \"quote\": \"The atmosphere and ocean have warmed, the amounts of snow and ice have diminished, sea level has risen\",\n      \"reason\": \"Direct verbatim match to all three core propositions of the claim, providing explicit entailment.\"\n    }\n  ],\n  \"ignored_reasons\": [\"advocate_2's argument that documents contain supporting evidence but must argue for NOT_ENOUGH_INFO is invalid - the judge must evaluate based on citations, not assigned labels\"],\n  \"confidence\": 1.0\n}\n```"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "id": "207",
+  "claim": "Each of the six major past ice ages began when the atmospheric carbon dioxide content was far higher than at present.",
+  "label": "NOT_ENOUGH_INFO",
+  "evidence": [],
+  "doc_associated": [
+    "TITLE: 2012 in science\nTEXT: (BBC) 4 April A new, detailed record of past climate change has shown compelling evidence that the last ice age was ended by a rise in temperature driven by an increase in atmospheric carbon dioxide.",
+    "TITLE: Climate of Mars\nTEXT: Much of this early atmosphere would have consisted of carbon dioxide.",
+    "TITLE: Earth\nTEXT: The present pattern of ice ages began about 40 Mya, and then intensified during the Pleistocene about 3 Mya.",
+    "TITLE: Geologic temperature record\nTEXT: The gradual intensification of this ice age over the last 3 million years has been associated with declining concentrations of the greenhouse gas carbon dioxide, though it remains unclear if this change is sufficiently large to have caused the changes in temperatures.",
+    "TITLE: Peat\nTEXT: It decomposes and turns into carbon dioxide (CO 2), which is released into the atmosphere."
+  ],
+  "pred_label": "NOT_ENOUGH_INFO",
+  "pred_rationale": "The claim's CORE proposition is that 'each of the six major past ice ages began when the atmospheric carbon dioxide content was far higher than at present.' No document provides information about the CO₂ levels at the beginning of all six major past ice ages. DOC 1 discusses the end of the last ice age, not its beginning. DOC 4 discusses declining CO₂ concentrations during the intensification of the current ice age pattern over the last 3 million years, but does not state the CO₂ level at the beginning of this ice age period or any other, nor does it compare it to present levels at the onset. DOC 3 mentions the beginning of the present pattern of ice ages but provides no CO₂ data. Therefore, neither entailment nor explicit contradiction of the CORE proposition is supported by verbatim citations.",
+  "final_label": "NOT_ENOUGH_INFO",
+  "confidence": 0.0,
+  "need_search": false,
+  "normalized": {},
+  "retrieved_evidence": [],
+  "grounded_facts": [
+    {
+      "fact": "the last ice age was ended by a rise in temperature driven by an increase in atmospheric carbon dioxide.",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    },
+    {
+      "fact": "The gradual intensification of this ice age over the last 3 million years has been associated with declining concentrations of the greenhouse gas carbon dioxide",
+      "source_title": "DOC 4",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    },
+    {
+      "fact": "The gradual intensification of this ice age over the last 3 million years has been associated with declining concentrations of the greenhouse gas carbon dioxide",
+      "source_title": "DOC 4",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": true
+    }
+  ],
+  "decision": {
+    "label": "NOT_ENOUGH_INFO",
+    "confidence": 0.0,
+    "rationale": "The claim's CORE proposition is that 'each of the six major past ice ages began when the atmospheric carbon dioxide content was far higher than at present.' No document provides information about the CO₂ levels at the beginning of all six major past ice ages. DOC 1 discusses the end of the last ice age, not its beginning. DOC 4 discusses declining CO₂ concentrations during the intensification of the current ice age pattern over the last 3 million years, but does not state the CO₂ level at the beginning of this ice age period or any other, nor does it compare it to present levels at the onset. DOC 3 mentions the beginning of the present pattern of ice ages but provides no CO₂ data. Therefore, neither entailment nor explicit contradiction of the CORE proposition is supported by verbatim citations.",
+    "bridges_used": [],
+    "missing_slots": [],
+    "need_search": false,
+    "winning_agent": "proposer",
+    "guard_reasons": []
+  },
+  "critic_report": {},
+  "verifier_report": {
+    "final_label_raw": "NOT_ENOUGH_INFO",
+    "final_label_after_guard": "NOT_ENOUGH_INFO",
+    "winning_agent": "proposer",
+    "rationale": "The claim's CORE proposition is that 'each of the six major past ice ages began when the atmospheric carbon dioxide content was far higher than at present.' No document provides information about the CO₂ levels at the beginning of all six major past ice ages. DOC 1 discusses the end of the last ice age, not its beginning. DOC 4 discusses declining CO₂ concentrations during the intensification of the current ice age pattern over the last 3 million years, but does not state the CO₂ level at the beginning of this ice age period or any other, nor does it compare it to present levels at the onset. DOC 3 mentions the beginning of the present pattern of ice ages but provides no CO₂ data. Therefore, neither entailment nor explicit contradiction of the CORE proposition is supported by verbatim citations.",
+    "selected_citations": [],
+    "invalid_selected_citations": [],
+    "ignored_reasons": [
+      "The advocates' arguments rely on implications (e.g., 'implying CO₂ was lower during the ice age') or interpretations about 'earlier periods' that are not directly stated in the cited text. The cited text from DOC 4 does not explicitly state that CO₂ was higher at the beginning of the ice age compared to present; it only states a decline during intensification."
+    ],
+    "guard_reasons": [],
+    "confidence": 0.0,
+    "raw": "{\n  \"final_label\": \"NOT_ENOUGH_INFO\",\n  \"winning_agent\": \"proposer\",\n  \"rationale\": \"The claim's CORE proposition is that 'each of the six major past ice ages began when the atmospheric carbon dioxide content was far higher than at present.' No document provides information about the CO₂ levels at the beginning of all six major past ice ages. DOC 1 discusses the end of the last ice age, not its beginning. DOC 4 discusses declining CO₂ concentrations during the intensification of the current ice age pattern over the last 3 million years, but does not state the CO₂ level at the beginning of this ice age period or any other, nor does it compare it to present levels at the onset. DOC 3 mentions the beginning of the present pattern of ice ages but provides no CO₂ data. Therefore, neither entailment nor explicit contradiction of the CORE proposition is supported by verbatim citations.\",\n  \"selected_citations\": [],\n  \"ignored_reasons\": [\"The advocates' arguments rely on implications (e.g., 'implying CO₂ was lower during the ice age') or interpretations about 'earlier periods' that are not directly stated in the cited text. The cited text from DOC 4 does not explicitly state that CO₂ was higher at the beginning of the ice age compared to present; it only states a decline during intensification.\"],\n  \"confidence\": 0.0\n}"
+  },
+  "web_evidence": [],
+  "web_failed": false,
+  "web_sources_used": [],
+  "initial_evidence": [],
+  "evidence_pool": [],
+  "pipeline": {
+    "type": "langgraph_closed_strict_debate",
+    "max_iter": 0,
+    "search_iterations": 0
+  },
+  "decoding": {
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "closed_reports": {
+    "proposer_report": {
+      "role": "proposer",
+      "label": "NOT_ENOUGH_INFO",
+      "rationale": "The documents mention ice ages and atmospheric carbon dioxide, but none explicitly state that each of the six major past ice ages began when CO₂ was far higher than at present. DOC 1 discusses the end of the last ice age, DOC 3 notes the beginning of the present pattern of ice ages, and DOC 4 mentions declining CO₂ during the last 3 million years, but no document provides the specific comparative CO₂ levels at the onset of all six major ice ages as claimed.",
+      "citations": [],
+      "invalid_citations": [],
+      "no_evidence": true,
+      "confidence": 0.0,
+      "raw": "```json\n{\n  \"label\": \"NOT_ENOUGH_INFO\",\n  \"rationale\": \"The documents mention ice ages and atmospheric carbon dioxide, but none explicitly state that each of the six major past ice ages began when CO₂ was far higher than at present. DOC 1 discusses the end of the last ice age, DOC 3 notes the beginning of the present pattern of ice ages, and DOC 4 mentions declining CO₂ during the last 3 million years, but no document provides the specific comparative CO₂ levels at the onset of all six major ice ages as claimed.\",\n  \"citations\": [],\n  \"no_evidence\": true,\n  \"confidence\": 0.0\n}\n```"
+    },
+    "advocate_labels": [
+      "SUPPORT",
+      "REFUTE"
+    ],
+    "advocate_a_report": {
+      "role": "advocate_1",
+      "assigned_label": "SUPPORT",
+      "argument": "The documents provide evidence that past ice ages were associated with higher atmospheric CO2 levels. DOC 1 states the last ice age ended due to a rise in temperature driven by increased atmospheric CO2, implying CO2 was lower during the ice age and higher at its termination. DOC 4 indicates the intensification of the current ice age over the last 3 million years has been associated with declining CO2 concentrations, suggesting earlier periods of the ice age had higher CO2 than present.",
+      "citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "the last ice age was ended by a rise in temperature driven by an increase in atmospheric carbon dioxide.",
+          "reason": "Shows ice age termination linked to increased CO2, implying CO2 was lower during ice age and higher at its end."
+        },
+        {
+          "doc_id": "DOC 4",
+          "quote": "The gradual intensification of this ice age over the last 3 million years has been associated with declining concentrations of the greenhouse gas carbon dioxide",
+          "reason": "Indicates CO2 concentrations have declined during ice age intensification, meaning earlier in the ice age CO2 was higher than present."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "",
+      "confidence": 0.8,
+      "raw": "```json\n{\n    \"assigned_label\": \"SUPPORT\",\n    \"argument\": \"The documents provide evidence that past ice ages were associated with higher atmospheric CO2 levels. DOC 1 states the last ice age ended due to a rise in temperature driven by increased atmospheric CO2, implying CO2 was lower during the ice age and higher at its termination. DOC 4 indicates the intensification of the current ice age over the last 3 million years has been associated with declining CO2 concentrations, suggesting earlier periods of the ice age had higher CO2 than present.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"the last ice age was ended by a rise in temperature driven by an increase in atmospheric carbon dioxide.\",\n            \"reason\": \"Shows ice age termination linked to increased CO2, implying CO2 was lower during ice age and higher at its end.\"\n        },\n        {\n            \"doc_id\": \"DOC 4\",\n            \"quote\": \"The gradual intensification of this ice age over the last 3 million years has been associated with declining concentrations of the greenhouse gas carbon dioxide\",\n            \"reason\": \"Indicates CO2 concentrations have declined during ice age intensification, meaning earlier in the ice age CO2 was higher than present.\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"\",\n    \"confidence\": 0.8\n}\n```"
+    },
+    "advocate_b_report": {
+      "role": "advocate_2",
+      "assigned_label": "REFUTE",
+      "argument": "The claim states that each of the six major past ice ages began when atmospheric CO₂ was far higher than at present. However, DOC 4 indicates that the gradual intensification of the current ice age pattern over the last 3 million years has been associated with declining CO₂ concentrations, which contradicts the claim that ice ages begin with high CO₂ levels relative to today.",
+      "citations": [
+        {
+          "doc_id": "DOC 4",
+          "quote": "The gradual intensification of this ice age over the last 3 million years has been associated with declining concentrations of the greenhouse gas carbon dioxide",
+          "reason": "This directly contradicts the claim by showing that the intensification of the current ice age period is linked to decreasing, not higher, CO₂ levels compared to present."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "",
+      "confidence": 0.8,
+      "raw": "```json\n{\n    \"assigned_label\": \"REFUTE\",\n    \"argument\": \"The claim states that each of the six major past ice ages began when atmospheric CO₂ was far higher than at present. However, DOC 4 indicates that the gradual intensification of the current ice age pattern over the last 3 million years has been associated with declining CO₂ concentrations, which contradicts the claim that ice ages begin with high CO₂ levels relative to today.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 4\",\n            \"quote\": \"The gradual intensification of this ice age over the last 3 million years has been associated with declining concentrations of the greenhouse gas carbon dioxide\",\n            \"reason\": \"This directly contradicts the claim by showing that the intensification of the current ice age period is linked to decreasing, not higher, CO₂ levels compared to present.\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"\",\n    \"confidence\": 0.8\n}\n```"
+    },
+    "judge_report": {
+      "final_label_raw": "NOT_ENOUGH_INFO",
+      "final_label_after_guard": "NOT_ENOUGH_INFO",
+      "winning_agent": "proposer",
+      "rationale": "The claim's CORE proposition is that 'each of the six major past ice ages began when the atmospheric carbon dioxide content was far higher than at present.' No document provides information about the CO₂ levels at the beginning of all six major past ice ages. DOC 1 discusses the end of the last ice age, not its beginning. DOC 4 discusses declining CO₂ concentrations during the intensification of the current ice age pattern over the last 3 million years, but does not state the CO₂ level at the beginning of this ice age period or any other, nor does it compare it to present levels at the onset. DOC 3 mentions the beginning of the present pattern of ice ages but provides no CO₂ data. Therefore, neither entailment nor explicit contradiction of the CORE proposition is supported by verbatim citations.",
+      "selected_citations": [],
+      "invalid_selected_citations": [],
+      "ignored_reasons": [
+        "The advocates' arguments rely on implications (e.g., 'implying CO₂ was lower during the ice age') or interpretations about 'earlier periods' that are not directly stated in the cited text. The cited text from DOC 4 does not explicitly state that CO₂ was higher at the beginning of the ice age compared to present; it only states a decline during intensification."
+      ],
+      "guard_reasons": [],
+      "confidence": 0.0,
+      "raw": "{\n  \"final_label\": \"NOT_ENOUGH_INFO\",\n  \"winning_agent\": \"proposer\",\n  \"rationale\": \"The claim's CORE proposition is that 'each of the six major past ice ages began when the atmospheric carbon dioxide content was far higher than at present.' No document provides information about the CO₂ levels at the beginning of all six major past ice ages. DOC 1 discusses the end of the last ice age, not its beginning. DOC 4 discusses declining CO₂ concentrations during the intensification of the current ice age pattern over the last 3 million years, but does not state the CO₂ level at the beginning of this ice age period or any other, nor does it compare it to present levels at the onset. DOC 3 mentions the beginning of the present pattern of ice ages but provides no CO₂ data. Therefore, neither entailment nor explicit contradiction of the CORE proposition is supported by verbatim citations.\",\n  \"selected_citations\": [],\n  \"ignored_reasons\": [\"The advocates' arguments rely on implications (e.g., 'implying CO₂ was lower during the ice age') or interpretations about 'earlier periods' that are not directly stated in the cited text. The cited text from DOC 4 does not explicitly state that CO₂ was higher at the beginning of the ice age compared to present; it only states a decline during intensification.\"],\n  \"confidence\": 0.0\n}"
+    }
+  }
+}

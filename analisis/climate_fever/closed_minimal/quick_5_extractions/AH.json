@@ -1,0 +1,125 @@
+{
+  "id": "1507",
+  "claim": "Global warming' is a myth — so say 80 graphs from 58 peer-reviewed scientific papers published in 2017.",
+  "label": "NOT_ENOUGH_INFO",
+  "evidence": [],
+  "doc_associated": [
+    "TITLE: Climatic Research Unit email controversy\nTEXT: The Independent Climate Change Email Review report was published on 7 July 2010.",
+    "TITLE: Global cooling\nTEXT: Academic analysis of the peer-reviewed studies published at that time shows that most papers examining aspects of climate during the 1970s were either neutral or showed a warming trend.",
+    "TITLE: Global warming controversy\nTEXT: The highly publicised figures came from work still undergoing peer review, and CICERO would wait until they had been published in a journal before disseminating the results.",
+    "TITLE: Global warming\nTEXT: His 1861 paper proposed changing concentrations of these gases could have caused \"all the mutations of climate which the researches of geologists reveal\" and would explain ice age changes. Müller 2010; The New York Times, 25 May 2015; UNFCCC: Copenhagen 2009. openDemocracy, 12 January 2010; EUobserver, 20 December 2009."
+  ],
+  "pred_label": "NOT_ENOUGH_INFO",
+  "pred_rationale": "The claim's CORE proposition is that 'Global warming is a myth' as stated by '80 graphs from 58 peer-reviewed scientific papers published in 2017.' No document contains any information about graphs, papers, or claims from 2017. DOC 2 discusses papers from the 1970s showing warming trends, but this does not address the specific 2017 claim. Since there is no verbatim textual citation that either entails or explicitly contradicts the CORE proposition about the 2017 evidence, the condition for SUPPORT or REFUTE is not met.",
+  "final_label": "NOT_ENOUGH_INFO",
+  "confidence": 0.0,
+  "need_search": false,
+  "normalized": {},
+  "retrieved_evidence": [],
+  "grounded_facts": [
+    {
+      "fact": "Academic analysis of the peer-reviewed studies published at that time shows that most papers examining aspects of climate during the 1970s were either neutral or showed a warming trend.",
+      "source_title": "DOC 2",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": true
+    }
+  ],
+  "decision": {
+    "label": "NOT_ENOUGH_INFO",
+    "confidence": 0.0,
+    "rationale": "The claim's CORE proposition is that 'Global warming is a myth' as stated by '80 graphs from 58 peer-reviewed scientific papers published in 2017.' No document contains any information about graphs, papers, or claims from 2017. DOC 2 discusses papers from the 1970s showing warming trends, but this does not address the specific 2017 claim. Since there is no verbatim textual citation that either entails or explicitly contradicts the CORE proposition about the 2017 evidence, the condition for SUPPORT or REFUTE is not met.",
+    "bridges_used": [],
+    "missing_slots": [],
+    "need_search": false,
+    "winning_agent": "proposer",
+    "guard_reasons": []
+  },
+  "critic_report": {},
+  "verifier_report": {
+    "final_label_raw": "NOT_ENOUGH_INFO",
+    "final_label_after_guard": "NOT_ENOUGH_INFO",
+    "winning_agent": "proposer",
+    "rationale": "The claim's CORE proposition is that 'Global warming is a myth' as stated by '80 graphs from 58 peer-reviewed scientific papers published in 2017.' No document contains any information about graphs, papers, or claims from 2017. DOC 2 discusses papers from the 1970s showing warming trends, but this does not address the specific 2017 claim. Since there is no verbatim textual citation that either entails or explicitly contradicts the CORE proposition about the 2017 evidence, the condition for SUPPORT or REFUTE is not met.",
+    "selected_citations": [],
+    "invalid_selected_citations": [],
+    "ignored_reasons": [
+      "The citation from DOC 2 is about papers from the 1970s and does not address the 2017 claim, so it is not a valid contradiction for the CORE proposition."
+    ],
+    "guard_reasons": [],
+    "confidence": 0.0,
+    "raw": "{\n  \"final_label\": \"NOT_ENOUGH_INFO\",\n  \"winning_agent\": \"proposer\",\n  \"rationale\": \"The claim's CORE proposition is that 'Global warming is a myth' as stated by '80 graphs from 58 peer-reviewed scientific papers published in 2017.' No document contains any information about graphs, papers, or claims from 2017. DOC 2 discusses papers from the 1970s showing warming trends, but this does not address the specific 2017 claim. Since there is no verbatim textual citation that either entails or explicitly contradicts the CORE proposition about the 2017 evidence, the condition for SUPPORT or REFUTE is not met.\",\n  \"selected_citations\": [],\n  \"ignored_reasons\": [\"The citation from DOC 2 is about papers from the 1970s and does not address the 2017 claim, so it is not a valid contradiction for the CORE proposition.\"],\n  \"confidence\": 0.0\n}"
+  },
+  "web_evidence": [],
+  "web_failed": false,
+  "web_sources_used": [],
+  "initial_evidence": [],
+  "evidence_pool": [],
+  "pipeline": {
+    "type": "langgraph_closed_strict_debate",
+    "max_iter": 0,
+    "search_iterations": 0
+  },
+  "decoding": {
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "closed_reports": {
+    "proposer_report": {
+      "role": "proposer",
+      "label": "NOT_ENOUGH_INFO",
+      "rationale": "No document contains information about 80 graphs from 58 peer-reviewed scientific papers published in 2017 that claim global warming is a myth.",
+      "citations": [],
+      "invalid_citations": [],
+      "no_evidence": true,
+      "confidence": 0.0,
+      "raw": "```json\n{\n  \"label\": \"NOT_ENOUGH_INFO\",\n  \"rationale\": \"No document contains information about 80 graphs from 58 peer-reviewed scientific papers published in 2017 that claim global warming is a myth.\",\n  \"citations\": [],\n  \"no_evidence\": true,\n  \"confidence\": 0.0\n}\n```"
+    },
+    "advocate_labels": [
+      "SUPPORT",
+      "REFUTE"
+    ],
+    "advocate_a_report": {
+      "role": "advocate_1",
+      "assigned_label": "SUPPORT",
+      "argument": "",
+      "citations": [],
+      "invalid_citations": [],
+      "no_evidence": true,
+      "no_evidence_reason": "No verbatim quote in the provided documents supports the claim that 'Global warming is a myth' or that '80 graphs from 58 peer-reviewed scientific papers published in 2017 say so'. The documents mention historical climate research, peer review processes, and past controversies, but none contain the specific information required to support the claim.",
+      "confidence": 0.0,
+      "raw": "```json\n{\n    \"assigned_label\": \"NO_EVIDENCE\",\n    \"argument\": \"\",\n    \"citations\": [],\n    \"no_evidence\": true,\n    \"no_evidence_reason\": \"No verbatim quote in the provided documents supports the claim that 'Global warming is a myth' or that '80 graphs from 58 peer-reviewed scientific papers published in 2017 say so'. The documents mention historical climate research, peer review processes, and past controversies, but none contain the specific information required to support the claim.\",\n    \"confidence\": 0.0\n}\n```"
+    },
+    "advocate_b_report": {
+      "role": "advocate_2",
+      "assigned_label": "REFUTE",
+      "argument": "The documents directly contradict the claim's core proposition that 'Global warming is a myth' by showing scientific papers from earlier periods demonstrated warming trends, not that it is a myth. Additionally, the documents do not contain any evidence supporting the specific claim about '80 graphs from 58 peer-reviewed scientific papers published in 2017' showing global warming is a myth.",
+      "citations": [
+        {
+          "doc_id": "DOC 2",
+          "quote": "Academic analysis of the peer-reviewed studies published at that time shows that most papers examining aspects of climate during the 1970s were either neutral or showed a warming trend.",
+          "reason": "This directly contradicts the claim that global warming is a myth by showing peer-reviewed studies from the 1970s demonstrated warming trends."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "",
+      "confidence": 0.9,
+      "raw": "```json\n{\n    \"assigned_label\": \"REFUTE\",\n    \"argument\": \"The documents directly contradict the claim's core proposition that 'Global warming is a myth' by showing scientific papers from earlier periods demonstrated warming trends, not that it is a myth. Additionally, the documents do not contain any evidence supporting the specific claim about '80 graphs from 58 peer-reviewed scientific papers published in 2017' showing global warming is a myth.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 2\",\n            \"quote\": \"Academic analysis of the peer-reviewed studies published at that time shows that most papers examining aspects of climate during the 1970s were either neutral or showed a warming trend.\",\n            \"reason\": \"This directly contradicts the claim that global warming is a myth by showing peer-reviewed studies from the 1970s demonstrated warming trends.\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"\",\n    \"confidence\": 0.9\n}\n```"
+    },
+    "judge_report": {
+      "final_label_raw": "NOT_ENOUGH_INFO",
+      "final_label_after_guard": "NOT_ENOUGH_INFO",
+      "winning_agent": "proposer",
+      "rationale": "The claim's CORE proposition is that 'Global warming is a myth' as stated by '80 graphs from 58 peer-reviewed scientific papers published in 2017.' No document contains any information about graphs, papers, or claims from 2017. DOC 2 discusses papers from the 1970s showing warming trends, but this does not address the specific 2017 claim. Since there is no verbatim textual citation that either entails or explicitly contradicts the CORE proposition about the 2017 evidence, the condition for SUPPORT or REFUTE is not met.",
+      "selected_citations": [],
+      "invalid_selected_citations": [],
+      "ignored_reasons": [
+        "The citation from DOC 2 is about papers from the 1970s and does not address the 2017 claim, so it is not a valid contradiction for the CORE proposition."
+      ],
+      "guard_reasons": [],
+      "confidence": 0.0,
+      "raw": "{\n  \"final_label\": \"NOT_ENOUGH_INFO\",\n  \"winning_agent\": \"proposer\",\n  \"rationale\": \"The claim's CORE proposition is that 'Global warming is a myth' as stated by '80 graphs from 58 peer-reviewed scientific papers published in 2017.' No document contains any information about graphs, papers, or claims from 2017. DOC 2 discusses papers from the 1970s showing warming trends, but this does not address the specific 2017 claim. Since there is no verbatim textual citation that either entails or explicitly contradicts the CORE proposition about the 2017 evidence, the condition for SUPPORT or REFUTE is not met.\",\n  \"selected_citations\": [],\n  \"ignored_reasons\": [\"The citation from DOC 2 is about papers from the 1970s and does not address the 2017 claim, so it is not a valid contradiction for the CORE proposition.\"],\n  \"confidence\": 0.0\n}"
+    }
+  }
+}

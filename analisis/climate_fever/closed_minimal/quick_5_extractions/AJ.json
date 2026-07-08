@@ -1,0 +1,222 @@
+{
+  "id": "2011",
+  "claim": "U.S. Pays $1 Billion into Green Climate Fund, Top Polluters Pay Nothing",
+  "label": "NOT_ENOUGH_INFO",
+  "evidence": [],
+  "doc_associated": [
+    "TITLE: Emissions trading\nTEXT: President Barack Obama in his proposed 2010 United States federal budget wanted to support clean energy development with a 10-year investment of US$15 billion per year, generated from the sale of greenhouse gas (GHG) emissions credits. In terms of dollars, the World Bank has estimated that the size of the carbon market was US$11 billion in 2005, $30 billion in 2006, and $64 billion in 2007.",
+    "TITLE: Green Climate Fund\nTEXT: U.S. President Obama committed the US to contributing US$3 billion to the fund.",
+    "TITLE: Paris Agreement\nTEXT: \"United States delivers first payment to global climate fund\". So far, the Green Climate Fund has now received over $10 billion in pledges."
+  ],
+  "pred_label": "NOT_ENOUGH_INFO",
+  "pred_rationale": "The claim's CORE proposition contains two specific elements: (1) 'U.S. Pays $1 Billion into Green Climate Fund' and (2) 'Top Polluters Pay Nothing'. For SUPPORT, both elements must be entailed by the documents with citations. For REFUTE, either element must be explicitly contradicted with citations. DOC 2 shows the U.S. committed $3 billion to the fund, but does not specify a $1 billion payment. DOC 3 mentions a 'first payment' but does not state the amount. No document mentions 'top polluters' or their payment status. While DOC 2 shows the U.S. (a top polluter) committed to pay, this does not explicitly contradict 'Top Polluters Pay Nothing' as a universal statement about all top polluters. DOC 1 discusses emissions credits but does not address the Green Climate Fund or top polluters' payments to it. Therefore, neither CORE entailment nor CORE contradiction is supported by verbatim citations.",
+  "final_label": "NOT_ENOUGH_INFO",
+  "confidence": 0.6,
+  "need_search": false,
+  "normalized": {},
+  "retrieved_evidence": [],
+  "grounded_facts": [
+    {
+      "fact": "U.S. President Obama committed the US to contributing US$3 billion to the fund.",
+      "source_title": "DOC 2",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": false
+    },
+    {
+      "fact": "\"United States delivers first payment to global climate fund\". So far, the Green Climate Fund has now received over $10 billion in pledges.",
+      "source_title": "DOC 3",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": false
+    },
+    {
+      "fact": "U.S. President Obama committed the US to contributing US$3 billion to the fund.",
+      "source_title": "DOC 2",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    },
+    {
+      "fact": "\"United States delivers first payment to global climate fund\"",
+      "source_title": "DOC 3",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    },
+    {
+      "fact": "So far, the Green Climate Fund has now received over $10 billion in pledges.",
+      "source_title": "DOC 3",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    },
+    {
+      "fact": "U.S. President Obama committed the US to contributing US$3 billion to the fund.",
+      "source_title": "DOC 2",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": true
+    },
+    {
+      "fact": "President Barack Obama in his proposed 2010 United States federal budget wanted to support clean energy development with a 10-year investment of US$15 billion per year, generated from the sale of greenhouse gas (GHG) emissions credits.",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": true
+    }
+  ],
+  "decision": {
+    "label": "NOT_ENOUGH_INFO",
+    "confidence": 0.6,
+    "rationale": "The claim's CORE proposition contains two specific elements: (1) 'U.S. Pays $1 Billion into Green Climate Fund' and (2) 'Top Polluters Pay Nothing'. For SUPPORT, both elements must be entailed by the documents with citations. For REFUTE, either element must be explicitly contradicted with citations. DOC 2 shows the U.S. committed $3 billion to the fund, but does not specify a $1 billion payment. DOC 3 mentions a 'first payment' but does not state the amount. No document mentions 'top polluters' or their payment status. While DOC 2 shows the U.S. (a top polluter) committed to pay, this does not explicitly contradict 'Top Polluters Pay Nothing' as a universal statement about all top polluters. DOC 1 discusses emissions credits but does not address the Green Climate Fund or top polluters' payments to it. Therefore, neither CORE entailment nor CORE contradiction is supported by verbatim citations.",
+    "bridges_used": [],
+    "missing_slots": [],
+    "need_search": false,
+    "winning_agent": "proposer",
+    "guard_reasons": []
+  },
+  "critic_report": {},
+  "verifier_report": {
+    "final_label_raw": "NOT_ENOUGH_INFO",
+    "final_label_after_guard": "NOT_ENOUGH_INFO",
+    "winning_agent": "proposer",
+    "rationale": "The claim's CORE proposition contains two specific elements: (1) 'U.S. Pays $1 Billion into Green Climate Fund' and (2) 'Top Polluters Pay Nothing'. For SUPPORT, both elements must be entailed by the documents with citations. For REFUTE, either element must be explicitly contradicted with citations. DOC 2 shows the U.S. committed $3 billion to the fund, but does not specify a $1 billion payment. DOC 3 mentions a 'first payment' but does not state the amount. No document mentions 'top polluters' or their payment status. While DOC 2 shows the U.S. (a top polluter) committed to pay, this does not explicitly contradict 'Top Polluters Pay Nothing' as a universal statement about all top polluters. DOC 1 discusses emissions credits but does not address the Green Climate Fund or top polluters' payments to it. Therefore, neither CORE entailment nor CORE contradiction is supported by verbatim citations.",
+    "selected_citations": [
+      {
+        "doc_id": "DOC 2",
+        "quote": "U.S. President Obama committed the US to contributing US$3 billion to the fund.",
+        "reason": "Shows U.S. commitment but does not specify $1 billion payment"
+      },
+      {
+        "doc_id": "DOC 3",
+        "quote": "\"United States delivers first payment to global climate fund\". So far, the Green Climate Fund has now received over $10 billion in pledges.",
+        "reason": "Confirms payment but does not state amount or mention other polluters"
+      }
+    ],
+    "invalid_selected_citations": [],
+    "ignored_reasons": [
+      "Advocate_1's argument about general U.S. payments ignores the specific $1 billion claim",
+      "Advocate_2's interpretation of 'Top Polluters Pay Nothing' as universally contradicted by U.S. commitment goes beyond explicit textual contradiction"
+    ],
+    "guard_reasons": [],
+    "confidence": 0.6,
+    "raw": "```json\n{\n  \"final_label\": \"NOT_ENOUGH_INFO\",\n  \"winning_agent\": \"proposer\",\n  \"rationale\": \"The claim's CORE proposition contains two specific elements: (1) 'U.S. Pays $1 Billion into Green Climate Fund' and (2) 'Top Polluters Pay Nothing'. For SUPPORT, both elements must be entailed by the documents with citations. For REFUTE, either element must be explicitly contradicted with citations. DOC 2 shows the U.S. committed $3 billion to the fund, but does not specify a $1 billion payment. DOC 3 mentions a 'first payment' but does not state the amount. No document mentions 'top polluters' or their payment status. While DOC 2 shows the U.S. (a top polluter) committed to pay, this does not explicitly contradict 'Top Polluters Pay Nothing' as a universal statement about all top polluters. DOC 1 discusses emissions credits but does not address the Green Climate Fund or top polluters' payments to it. Therefore, neither CORE entailment nor CORE contradiction is supported by verbatim citations.\",\n  \"selected_citations\": [\n    {\"doc_id\": \"DOC 2\", \"quote\": \"U.S. President Obama committed the US to contributing US$3 billion to the fund.\", \"reason\": \"Shows U.S. commitment but does not specify $1 billion payment\"},\n    {\"doc_id\": \"DOC 3\", \"quote\": \"\\\"United States delivers first payment to global climate fund\\\". So far, the Green Climate Fund has now received over $10 billion in pledges.\", \"reason\": \"Confirms payment but does not state amount or mention other polluters\"}\n  ],\n  \"ignored_reasons\": [\"Advocate_1's argument about general U.S. payments ignores the specific $1 billion claim\", \"Advocate_2's interpretation of 'Top Polluters Pay Nothing' as universally contradicted by U.S. commitment goes beyond explicit textual contradiction\"],\n  \"confidence\": 0.9\n}\n```"
+  },
+  "web_evidence": [],
+  "web_failed": false,
+  "web_sources_used": [],
+  "initial_evidence": [],
+  "evidence_pool": [],
+  "pipeline": {
+    "type": "langgraph_closed_strict_debate",
+    "max_iter": 0,
+    "search_iterations": 0
+  },
+  "decoding": {
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "closed_reports": {
+    "proposer_report": {
+      "role": "proposer",
+      "label": "NOT_ENOUGH_INFO",
+      "rationale": "The documents confirm the U.S. committed $3 billion to the Green Climate Fund (DOC 2) and made a first payment (DOC 3), but no document explicitly states a $1 billion payment or that top polluters paid nothing. The claim's specifics cannot be verified from the provided texts.",
+      "citations": [
+        {
+          "doc_id": "DOC 2",
+          "quote": "U.S. President Obama committed the US to contributing US$3 billion to the fund.",
+          "reason": "Shows U.S. commitment to the Green Climate Fund but does not specify a $1 billion payment."
+        },
+        {
+          "doc_id": "DOC 3",
+          "quote": "\"United States delivers first payment to global climate fund\". So far, the Green Climate Fund has now received over $10 billion in pledges.",
+          "reason": "Indicates a first payment was made but does not state the amount or mention other polluters' contributions."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": true,
+      "confidence": 0.0,
+      "raw": "```json\n{\n  \"label\": \"NOT_ENOUGH_INFO\",\n  \"rationale\": \"The documents confirm the U.S. committed $3 billion to the Green Climate Fund (DOC 2) and made a first payment (DOC 3), but no document explicitly states a $1 billion payment or that top polluters paid nothing. The claim's specifics cannot be verified from the provided texts.\",\n  \"citations\": [\n    {\"doc_id\": \"DOC 2\", \"quote\": \"U.S. President Obama committed the US to contributing US$3 billion to the fund.\", \"reason\": \"Shows U.S. commitment to the Green Climate Fund but does not specify a $1 billion payment.\"},\n    {\"doc_id\": \"DOC 3\", \"quote\": \"\\\"United States delivers first payment to global climate fund\\\". So far, the Green Climate Fund has now received over $10 billion in pledges.\", \"reason\": \"Indicates a first payment was made but does not state the amount or mention other polluters' contributions.\"}\n  ],\n  \"no_evidence\": true,\n  \"confidence\": 0.0\n}\n```"
+    },
+    "advocate_labels": [
+      "SUPPORT",
+      "REFUTE"
+    ],
+    "advocate_a_report": {
+      "role": "advocate_1",
+      "assigned_label": "SUPPORT",
+      "argument": "The documents show that the U.S. has made a financial commitment to the Green Climate Fund, which supports the claim's core proposition that the U.S. pays into the fund. DOC 2 explicitly states that President Obama committed the U.S. to contributing $3 billion to the fund. DOC 3 further supports this by noting the U.S. delivered its first payment to the fund, and that the fund has received over $10 billion in pledges, indicating financial contributions are being made.",
+      "citations": [
+        {
+          "doc_id": "DOC 2",
+          "quote": "U.S. President Obama committed the US to contributing US$3 billion to the fund.",
+          "reason": "This directly supports the claim's core proposition that the U.S. pays into the Green Climate Fund by stating a specific financial commitment."
+        },
+        {
+          "doc_id": "DOC 3",
+          "quote": "\"United States delivers first payment to global climate fund\"",
+          "reason": "This confirms the U.S. has made a payment to the Green Climate Fund, supporting the claim that the U.S. pays into it."
+        },
+        {
+          "doc_id": "DOC 3",
+          "quote": "So far, the Green Climate Fund has now received over $10 billion in pledges.",
+          "reason": "This indicates financial contributions (pledges) are being made to the Green Climate Fund, consistent with the claim's core proposition about payments into the fund."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "",
+      "confidence": 0.8,
+      "raw": "```json\n{\n    \"assigned_label\": \"SUPPORT\",\n    \"argument\": \"The documents show that the U.S. has made a financial commitment to the Green Climate Fund, which supports the claim's core proposition that the U.S. pays into the fund. DOC 2 explicitly states that President Obama committed the U.S. to contributing $3 billion to the fund. DOC 3 further supports this by noting the U.S. delivered its first payment to the fund, and that the fund has received over $10 billion in pledges, indicating financial contributions are being made.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 2\",\n            \"quote\": \"U.S. President Obama committed the US to contributing US$3 billion to the fund.\",\n            \"reason\": \"This directly supports the claim's core proposition that the U.S. pays into the Green Climate Fund by stating a specific financial commitment.\"\n        },\n        {\n            \"doc_id\": \"DOC 3\",\n            \"quote\": \"\\\"United States delivers first payment to global climate fund\\\"\",\n            \"reason\": \"This confirms the U.S. has made a payment to the Green Climate Fund, supporting the claim that the U.S. pays into it.\"\n        },\n        {\n            \"doc_id\": \"DOC 3\",\n            \"quote\": \"So far, the Green Climate Fund has now received over $10 billion in pledges.\",\n            \"reason\": \"This indicates financial contributions (pledges) are being made to the Green Climate Fund, consistent with the claim's core proposition about payments into the fund.\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"\",\n    \"confidence\": 0.8\n}\n```"
+    },
+    "advocate_b_report": {
+      "role": "advocate_2",
+      "assigned_label": "REFUTE",
+      "argument": "The documents explicitly contradict the claim's core proposition that 'Top Polluters Pay Nothing' by showing that the U.S., a top polluter, has made financial commitments to climate funds, and that a carbon market exists where polluters pay for emissions.",
+      "citations": [
+        {
+          "doc_id": "DOC 2",
+          "quote": "U.S. President Obama committed the US to contributing US$3 billion to the fund.",
+          "reason": "This directly contradicts 'Top Polluters Pay Nothing' by showing the U.S., a major polluter, has committed to pay into the Green Climate Fund."
+        },
+        {
+          "doc_id": "DOC 1",
+          "quote": "President Barack Obama in his proposed 2010 United States federal budget wanted to support clean energy development with a 10-year investment of US$15 billion per year, generated from the sale of greenhouse gas (GHG) emissions credits.",
+          "reason": "This shows a mechanism where polluters pay for emissions through credits, contradicting the claim that top polluters pay nothing."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "",
+      "confidence": 0.9,
+      "raw": "```json\n{\n    \"assigned_label\": \"REFUTE\",\n    \"argument\": \"The documents explicitly contradict the claim's core proposition that 'Top Polluters Pay Nothing' by showing that the U.S., a top polluter, has made financial commitments to climate funds, and that a carbon market exists where polluters pay for emissions.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 2\",\n            \"quote\": \"U.S. President Obama committed the US to contributing US$3 billion to the fund.\",\n            \"reason\": \"This directly contradicts 'Top Polluters Pay Nothing' by showing the U.S., a major polluter, has committed to pay into the Green Climate Fund.\"\n        },\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"President Barack Obama in his proposed 2010 United States federal budget wanted to support clean energy development with a 10-year investment of US$15 billion per year, generated from the sale of greenhouse gas (GHG) emissions credits.\",\n            \"reason\": \"This shows a mechanism where polluters pay for emissions through credits, contradicting the claim that top polluters pay nothing.\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"\",\n    \"confidence\": 0.9\n}\n```"
+    },
+    "judge_report": {
+      "final_label_raw": "NOT_ENOUGH_INFO",
+      "final_label_after_guard": "NOT_ENOUGH_INFO",
+      "winning_agent": "proposer",
+      "rationale": "The claim's CORE proposition contains two specific elements: (1) 'U.S. Pays $1 Billion into Green Climate Fund' and (2) 'Top Polluters Pay Nothing'. For SUPPORT, both elements must be entailed by the documents with citations. For REFUTE, either element must be explicitly contradicted with citations. DOC 2 shows the U.S. committed $3 billion to the fund, but does not specify a $1 billion payment. DOC 3 mentions a 'first payment' but does not state the amount. No document mentions 'top polluters' or their payment status. While DOC 2 shows the U.S. (a top polluter) committed to pay, this does not explicitly contradict 'Top Polluters Pay Nothing' as a universal statement about all top polluters. DOC 1 discusses emissions credits but does not address the Green Climate Fund or top polluters' payments to it. Therefore, neither CORE entailment nor CORE contradiction is supported by verbatim citations.",
+      "selected_citations": [
+        {
+          "doc_id": "DOC 2",
+          "quote": "U.S. President Obama committed the US to contributing US$3 billion to the fund.",
+          "reason": "Shows U.S. commitment but does not specify $1 billion payment"
+        },
+        {
+          "doc_id": "DOC 3",
+          "quote": "\"United States delivers first payment to global climate fund\". So far, the Green Climate Fund has now received over $10 billion in pledges.",
+          "reason": "Confirms payment but does not state amount or mention other polluters"
+        }
+      ],
+      "invalid_selected_citations": [],
+      "ignored_reasons": [
+        "Advocate_1's argument about general U.S. payments ignores the specific $1 billion claim",
+        "Advocate_2's interpretation of 'Top Polluters Pay Nothing' as universally contradicted by U.S. commitment goes beyond explicit textual contradiction"
+      ],
+      "guard_reasons": [],
+      "confidence": 0.6,
+      "raw": "```json\n{\n  \"final_label\": \"NOT_ENOUGH_INFO\",\n  \"winning_agent\": \"proposer\",\n  \"rationale\": \"The claim's CORE proposition contains two specific elements: (1) 'U.S. Pays $1 Billion into Green Climate Fund' and (2) 'Top Polluters Pay Nothing'. For SUPPORT, both elements must be entailed by the documents with citations. For REFUTE, either element must be explicitly contradicted with citations. DOC 2 shows the U.S. committed $3 billion to the fund, but does not specify a $1 billion payment. DOC 3 mentions a 'first payment' but does not state the amount. No document mentions 'top polluters' or their payment status. While DOC 2 shows the U.S. (a top polluter) committed to pay, this does not explicitly contradict 'Top Polluters Pay Nothing' as a universal statement about all top polluters. DOC 1 discusses emissions credits but does not address the Green Climate Fund or top polluters' payments to it. Therefore, neither CORE entailment nor CORE contradiction is supported by verbatim citations.\",\n  \"selected_citations\": [\n    {\"doc_id\": \"DOC 2\", \"quote\": \"U.S. President Obama committed the US to contributing US$3 billion to the fund.\", \"reason\": \"Shows U.S. commitment but does not specify $1 billion payment\"},\n    {\"doc_id\": \"DOC 3\", \"quote\": \"\\\"United States delivers first payment to global climate fund\\\". So far, the Green Climate Fund has now received over $10 billion in pledges.\", \"reason\": \"Confirms payment but does not state amount or mention other polluters\"}\n  ],\n  \"ignored_reasons\": [\"Advocate_1's argument about general U.S. payments ignores the specific $1 billion claim\", \"Advocate_2's interpretation of 'Top Polluters Pay Nothing' as universally contradicted by U.S. commitment goes beyond explicit textual contradiction\"],\n  \"confidence\": 0.9\n}\n```"
+    }
+  }
+}

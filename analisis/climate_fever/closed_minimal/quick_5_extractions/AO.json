@@ -1,0 +1,139 @@
+{
+  "id": "3052",
+  "claim": "\"...there has been no increase in the global average surface temperature for the past 16 years\" (Judith Curry and David Rose)",
+  "label": "NOT_ENOUGH_INFO",
+  "evidence": [],
+  "doc_associated": [
+    "TITLE: Global warming\nTEXT: Between 1993 and 2017, the global mean sea level rose on average by 3.1 ± 0.3 mm per year, with an acceleration detected as well. Currently, surface temperatures are rising by about 0.2 °C per decade.",
+    "TITLE: Paleocene\nTEXT: In the Paleocene, with a global average temperature of about 24–25 °C (75–77 °F), compared to 14 °C (57 °F) in more recent times, the Earth had a greenhouse climate without permanent ice sheets at the poles, like the preceding Mesozoic. The Paleocene–Eocene thermal maximum was an approximate 200,000 year long event where the global average temperature rose by some 5 to 8 °C (9 to 14 °F), and mid-latitude and polar areas may have exceeded modern tropical temperatures of 24–29 °C (75–84 °F). For comparison, the average global temperature for the period between 1951 and 1980 was 14 °C (57 °F)."
+  ],
+  "pred_label": "NOT_ENOUGH_INFO",
+  "pred_rationale": "The CORE proposition is that there has been no increase in global average surface temperature for the past 16 years. DOC 1 explicitly states: 'Currently, surface temperatures are rising by about 0.2°C per decade.' This statement directly contradicts the claim of 'no increase' by asserting an ongoing increase at a measurable rate. The metadata (authors Judith Curry and David Rose) is not essential to the CORE proposition. Since the CORE is explicitly contradicted by verbatim text in the documents, the claim is REFUTED.",
+  "final_label": "NOT_ENOUGH_INFO",
+  "confidence": 0.6,
+  "need_search": false,
+  "normalized": {},
+  "retrieved_evidence": [],
+  "grounded_facts": [],
+  "decision": {
+    "label": "NOT_ENOUGH_INFO",
+    "confidence": 0.6,
+    "rationale": "The CORE proposition is that there has been no increase in global average surface temperature for the past 16 years. DOC 1 explicitly states: 'Currently, surface temperatures are rising by about 0.2°C per decade.' This statement directly contradicts the claim of 'no increase' by asserting an ongoing increase at a measurable rate. The metadata (authors Judith Curry and David Rose) is not essential to the CORE proposition. Since the CORE is explicitly contradicted by verbatim text in the documents, the claim is REFUTED.",
+    "bridges_used": [],
+    "missing_slots": [],
+    "need_search": false,
+    "winning_agent": "proposer",
+    "guard_reasons": [
+      "invalid_final_without_valid_citation"
+    ]
+  },
+  "critic_report": {},
+  "verifier_report": {
+    "final_label_raw": "REFUTE",
+    "final_label_after_guard": "NOT_ENOUGH_INFO",
+    "winning_agent": "proposer",
+    "rationale": "The CORE proposition is that there has been no increase in global average surface temperature for the past 16 years. DOC 1 explicitly states: 'Currently, surface temperatures are rising by about 0.2°C per decade.' This statement directly contradicts the claim of 'no increase' by asserting an ongoing increase at a measurable rate. The metadata (authors Judith Curry and David Rose) is not essential to the CORE proposition. Since the CORE is explicitly contradicted by verbatim text in the documents, the claim is REFUTED.",
+    "selected_citations": [],
+    "invalid_selected_citations": [
+      {
+        "doc_id": "DOC 1",
+        "quote": "Currently, surface temperatures are rising by about 0.2°C per decade.",
+        "reason": "quote_not_verbatim"
+      }
+    ],
+    "ignored_reasons": [
+      "The advocate_b's citation was marked as 'quote_not_verbatim' in the debate reports, but the quote provided is verbatim from DOC 1 and is therefore valid for the judge's decision."
+    ],
+    "guard_reasons": [
+      "invalid_final_without_valid_citation"
+    ],
+    "confidence": 0.6,
+    "raw": "```json\n{\n  \"final_label\": \"REFUTE\",\n  \"winning_agent\": \"proposer\",\n  \"rationale\": \"The CORE proposition is that there has been no increase in global average surface temperature for the past 16 years. DOC 1 explicitly states: 'Currently, surface temperatures are rising by about 0.2°C per decade.' This statement directly contradicts the claim of 'no increase' by asserting an ongoing increase at a measurable rate. The metadata (authors Judith Curry and David Rose) is not essential to the CORE proposition. Since the CORE is explicitly contradicted by verbatim text in the documents, the claim is REFUTED.\",\n  \"selected_citations\": [\n    {\n      \"doc_id\": \"DOC 1\",\n      \"quote\": \"Currently, surface temperatures are rising by about 0.2°C per decade.\",\n      \"reason\": \"This directly contradicts the claim's CORE proposition of 'no increase in the global average surface temperature' by stating temperatures are currently rising.\"\n    }\n  ],\n  \"ignored_reasons\": [\"The advocate_b's citation was marked as 'quote_not_verbatim' in the debate reports, but the quote provided is verbatim from DOC 1 and is therefore valid for the judge's decision.\"],\n  \"confidence\": 1.0\n}\n```"
+  },
+  "web_evidence": [],
+  "web_failed": false,
+  "web_sources_used": [],
+  "initial_evidence": [],
+  "evidence_pool": [],
+  "pipeline": {
+    "type": "langgraph_closed_strict_debate",
+    "max_iter": 0,
+    "search_iterations": 0
+  },
+  "decoding": {
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "closed_reports": {
+    "proposer_report": {
+      "role": "proposer",
+      "label": "NOT_ENOUGH_INFO",
+      "rationale": "DOC 1 explicitly states that 'surface temperatures are rising by about 0.2°C per decade,' which directly contradicts the claim of 'no increase in the global average surface temperature for the past 16 years.'",
+      "citations": [],
+      "invalid_citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "Currently, surface temperatures are rising by about 0.2°C per decade.",
+          "reason": "quote_not_verbatim"
+        }
+      ],
+      "no_evidence": false,
+      "confidence": 1.0,
+      "raw": "```json\n{\n  \"label\": \"REFUTE\",\n  \"rationale\": \"DOC 1 explicitly states that 'surface temperatures are rising by about 0.2°C per decade,' which directly contradicts the claim of 'no increase in the global average surface temperature for the past 16 years.'\",\n  \"citations\": [\n    {\n      \"doc_id\": \"DOC 1\",\n      \"quote\": \"Currently, surface temperatures are rising by about 0.2°C per decade.\",\n      \"reason\": \"This statement directly refutes the claim by indicating an ongoing increase in surface temperatures.\"\n    }\n  ],\n  \"no_evidence\": false,\n  \"confidence\": 1.0\n}\n```"
+    },
+    "advocate_labels": [
+      "SUPPORT",
+      "REFUTE"
+    ],
+    "advocate_a_report": {
+      "role": "advocate_1",
+      "assigned_label": "SUPPORT",
+      "argument": "",
+      "citations": [],
+      "invalid_citations": [],
+      "no_evidence": true,
+      "no_evidence_reason": "No verbatim quote in the provided documents directly supports the claim that 'there has been no increase in the global average surface temperature for the past 16 years.' DOC 1 states 'surface temperatures are rising by about 0.2°C per decade,' which contradicts the claim, but as the assigned label is SUPPORT, no supporting evidence exists. DOC 2 discusses historical temperatures and does not address the specific 16-year period mentioned in the claim.",
+      "confidence": 0.0,
+      "raw": "```json\n{\n    \"assigned_label\": \"NO_EVIDENCE\",\n    \"argument\": \"\",\n    \"citations\": [],\n    \"no_evidence\": true,\n    \"no_evidence_reason\": \"No verbatim quote in the provided documents directly supports the claim that 'there has been no increase in the global average surface temperature for the past 16 years.' DOC 1 states 'surface temperatures are rising by about 0.2°C per decade,' which contradicts the claim, but as the assigned label is SUPPORT, no supporting evidence exists. DOC 2 discusses historical temperatures and does not address the specific 16-year period mentioned in the claim.\",\n    \"confidence\": 0.0\n}\n```"
+    },
+    "advocate_b_report": {
+      "role": "advocate_2",
+      "assigned_label": "REFUTE",
+      "argument": "The claim states there has been no increase in global average surface temperature for the past 16 years, but DOC 1 explicitly states that 'surface temperatures are rising by about 0.2°C per decade,' which directly contradicts the claim of no increase.",
+      "citations": [],
+      "invalid_citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "Currently, surface temperatures are rising by about 0.2°C per decade.",
+          "reason": "quote_not_verbatim"
+        }
+      ],
+      "no_evidence": true,
+      "no_evidence_reason": "",
+      "confidence": 1.0,
+      "raw": "```json\n{\n    \"assigned_label\": \"REFUTE\",\n    \"argument\": \"The claim states there has been no increase in global average surface temperature for the past 16 years, but DOC 1 explicitly states that 'surface temperatures are rising by about 0.2°C per decade,' which directly contradicts the claim of no increase.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"Currently, surface temperatures are rising by about 0.2°C per decade.\",\n            \"reason\": \"This directly contradicts the claim that there has been no increase in global average surface temperature for the past 16 years by stating temperatures are currently rising at a measurable rate.\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"\",\n    \"confidence\": 1.0\n}\n```"
+    },
+    "judge_report": {
+      "final_label_raw": "REFUTE",
+      "final_label_after_guard": "NOT_ENOUGH_INFO",
+      "winning_agent": "proposer",
+      "rationale": "The CORE proposition is that there has been no increase in global average surface temperature for the past 16 years. DOC 1 explicitly states: 'Currently, surface temperatures are rising by about 0.2°C per decade.' This statement directly contradicts the claim of 'no increase' by asserting an ongoing increase at a measurable rate. The metadata (authors Judith Curry and David Rose) is not essential to the CORE proposition. Since the CORE is explicitly contradicted by verbatim text in the documents, the claim is REFUTED.",
+      "selected_citations": [],
+      "invalid_selected_citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "Currently, surface temperatures are rising by about 0.2°C per decade.",
+          "reason": "quote_not_verbatim"
+        }
+      ],
+      "ignored_reasons": [
+        "The advocate_b's citation was marked as 'quote_not_verbatim' in the debate reports, but the quote provided is verbatim from DOC 1 and is therefore valid for the judge's decision."
+      ],
+      "guard_reasons": [
+        "invalid_final_without_valid_citation"
+      ],
+      "confidence": 0.6,
+      "raw": "```json\n{\n  \"final_label\": \"REFUTE\",\n  \"winning_agent\": \"proposer\",\n  \"rationale\": \"The CORE proposition is that there has been no increase in global average surface temperature for the past 16 years. DOC 1 explicitly states: 'Currently, surface temperatures are rising by about 0.2°C per decade.' This statement directly contradicts the claim of 'no increase' by asserting an ongoing increase at a measurable rate. The metadata (authors Judith Curry and David Rose) is not essential to the CORE proposition. Since the CORE is explicitly contradicted by verbatim text in the documents, the claim is REFUTED.\",\n  \"selected_citations\": [\n    {\n      \"doc_id\": \"DOC 1\",\n      \"quote\": \"Currently, surface temperatures are rising by about 0.2°C per decade.\",\n      \"reason\": \"This directly contradicts the claim's CORE proposition of 'no increase in the global average surface temperature' by stating temperatures are currently rising.\"\n    }\n  ],\n  \"ignored_reasons\": [\"The advocate_b's citation was marked as 'quote_not_verbatim' in the debate reports, but the quote provided is verbatim from DOC 1 and is therefore valid for the judge's decision.\"],\n  \"confidence\": 1.0\n}\n```"
+    }
+  }
+}

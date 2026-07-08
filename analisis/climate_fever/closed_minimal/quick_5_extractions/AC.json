@@ -1,0 +1,200 @@
+{
+  "id": "2788",
+  "claim": "'On June 23, 1988, NASA scientist James Hansen testified before the House of Representatives that there was a strong \"cause and effect relationship\" between observed temperatures and human emissions into the atmosphere.",
+  "label": "SUPPORT",
+  "evidence": [],
+  "doc_associated": [
+    "TITLE: James Hansen\nTEXT: Hansen was invited by Rafe Pomerance to testify before the United States Senate Committee on Energy and Natural Resources on June 23, 1988. Hansen testified that \"Global warming has reached a level such that we can ascribe with a high degree of confidence a cause and effect relationship between the greenhouse effect and observed warming...It is already happening now\" and \"The greenhouse effect has been detected and it is changing our climate now...We already reached the point where the greenhouse effect is important.\" Hansen said that NASA was 99% confident that the warming was caused by the accumulation of greenhouse gases in the atmosphere and not a random fluctuation. During a senate meeting on June 23, 1988, Hansen reported that he was ninety-nine percent certain the earth was warmer then than it had ever been measured to be, there was a clear cause and effect relationship with the greenhouse effect and lastly that due to global warming, the likelihood of freak weather was steadily increasing. ...Dr. James E. Hansen of the National Aeronautics and Space Administration told a Congressional committee that it was 99 percent certain that the warming trend was not a natural variation but was caused by a buildup of carbon dioxide and other artificial gases in the atmosphere."
+  ],
+  "pred_label": "SUPPORT",
+  "pred_rationale": "The claim's CORE proposition is that James Hansen testified on June 23, 1988, about a cause-and-effect relationship between observed temperatures and human emissions. DOC 1 provides verbatim evidence that Hansen testified on June 23, 1988, stating: 'Global warming has reached a level such that we can ascribe with a high degree of confidence a cause and effect relationship between the greenhouse effect and observed warming' and that the warming was 'caused by a buildup of carbon dioxide and other artificial gases in the atmosphere.' The phrase 'artificial gases' directly implies human emissions, satisfying the CORE. The metadata discrepancy (Senate vs. House committee) does not block SUPPORT as it is not essential to the CORE proposition.",
+  "final_label": "SUPPORT",
+  "confidence": 1.0,
+  "need_search": false,
+  "normalized": {},
+  "retrieved_evidence": [],
+  "grounded_facts": [
+    {
+      "fact": "Hansen was invited by Rafe Pomerance to testify before the United States Senate Committee on Energy and Natural Resources on June 23, 1988.",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": true
+    },
+    {
+      "fact": "Hansen testified that \"Global warming has reached a level such that we can ascribe with a high degree of confidence a cause and effect relationship between the greenhouse effect and observed warming...It is already happening now\"",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    },
+    {
+      "fact": "During a senate meeting on June 23, 1988, Hansen reported that he was ninety-nine percent certain the earth was warmer then than it had ever been measured to be, there was a clear cause and effect relationship with the greenhouse effect",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    },
+    {
+      "fact": "Dr. James E. Hansen of the National Aeronautics and Space Administration told a Congressional committee that it was 99 percent certain that the warming trend was not a natural variation but was caused by a buildup of carbon dioxide and other artificial gases in the atmosphere.",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    },
+    {
+      "fact": "Dr. James E. Hansen of the National Aeronautics and Space Administration told a Congressional committee that it was 99 percent certain that the warming trend was not a natural variation but was caused by a buildup of carbon dioxide and other artificial gases in the atmosphere.",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": false
+    }
+  ],
+  "decision": {
+    "label": "SUPPORT",
+    "confidence": 1.0,
+    "rationale": "The claim's CORE proposition is that James Hansen testified on June 23, 1988, about a cause-and-effect relationship between observed temperatures and human emissions. DOC 1 provides verbatim evidence that Hansen testified on June 23, 1988, stating: 'Global warming has reached a level such that we can ascribe with a high degree of confidence a cause and effect relationship between the greenhouse effect and observed warming' and that the warming was 'caused by a buildup of carbon dioxide and other artificial gases in the atmosphere.' The phrase 'artificial gases' directly implies human emissions, satisfying the CORE. The metadata discrepancy (Senate vs. House committee) does not block SUPPORT as it is not essential to the CORE proposition.",
+    "bridges_used": [],
+    "missing_slots": [],
+    "need_search": false,
+    "winning_agent": "advocate_1",
+    "guard_reasons": []
+  },
+  "critic_report": {},
+  "verifier_report": {
+    "final_label_raw": "SUPPORT",
+    "final_label_after_guard": "SUPPORT",
+    "winning_agent": "advocate_1",
+    "rationale": "The claim's CORE proposition is that James Hansen testified on June 23, 1988, about a cause-and-effect relationship between observed temperatures and human emissions. DOC 1 provides verbatim evidence that Hansen testified on June 23, 1988, stating: 'Global warming has reached a level such that we can ascribe with a high degree of confidence a cause and effect relationship between the greenhouse effect and observed warming' and that the warming was 'caused by a buildup of carbon dioxide and other artificial gases in the atmosphere.' The phrase 'artificial gases' directly implies human emissions, satisfying the CORE. The metadata discrepancy (Senate vs. House committee) does not block SUPPORT as it is not essential to the CORE proposition.",
+    "selected_citations": [
+      {
+        "doc_id": "DOC 1",
+        "quote": "Hansen testified that \"Global warming has reached a level such that we can ascribe with a high degree of confidence a cause and effect relationship between the greenhouse effect and observed warming...It is already happening now\"",
+        "reason": "Directly supports the cause-and-effect relationship between greenhouse effect (implied human-caused) and observed warming."
+      },
+      {
+        "doc_id": "DOC 1",
+        "quote": "Dr. James E. Hansen of the National Aeronautics and Space Administration told a Congressional committee that it was 99 percent certain that the warming trend was not a natural variation but was caused by a buildup of carbon dioxide and other artificial gases in the atmosphere.",
+        "reason": "Explicitly links warming to human emissions ('artificial gases'), completing the CORE proposition."
+      }
+    ],
+    "invalid_selected_citations": [],
+    "ignored_reasons": [
+      "Metadata discrepancy (Senate vs. House) is not essential to CORE."
+    ],
+    "guard_reasons": [],
+    "confidence": 1.0,
+    "raw": "```json\n{\n  \"final_label\": \"SUPPORT\",\n  \"winning_agent\": \"advocate_1\",\n  \"rationale\": \"The claim's CORE proposition is that James Hansen testified on June 23, 1988, about a cause-and-effect relationship between observed temperatures and human emissions. DOC 1 provides verbatim evidence that Hansen testified on June 23, 1988, stating: 'Global warming has reached a level such that we can ascribe with a high degree of confidence a cause and effect relationship between the greenhouse effect and observed warming' and that the warming was 'caused by a buildup of carbon dioxide and other artificial gases in the atmosphere.' The phrase 'artificial gases' directly implies human emissions, satisfying the CORE. The metadata discrepancy (Senate vs. House committee) does not block SUPPORT as it is not essential to the CORE proposition.\",\n  \"selected_citations\": [\n    {\n      \"doc_id\": \"DOC 1\",\n      \"quote\": \"Hansen testified that \\\"Global warming has reached a level such that we can ascribe with a high degree of confidence a cause and effect relationship between the greenhouse effect and observed warming...It is already happening now\\\"\",\n      \"reason\": \"Directly supports the cause-and-effect relationship between greenhouse effect (implied human-caused) and observed warming.\"\n    },\n    {\n      \"doc_id\": \"DOC 1\",\n      \"quote\": \"Dr. James E. Hansen of the National Aeronautics and Space Administration told a Congressional committee that it was 99 percent certain that the warming trend was not a natural variation but was caused by a buildup of carbon dioxide and other artificial gases in the atmosphere.\",\n      \"reason\": \"Explicitly links warming to human emissions ('artificial gases'), completing the CORE proposition.\"\n    }\n  ],\n  \"ignored_reasons\": [\"Metadata discrepancy (Senate vs. House) is not essential to CORE.\"],\n  \"confidence\": 1.0\n}\n```"
+  },
+  "web_evidence": [],
+  "web_failed": false,
+  "web_sources_used": [],
+  "initial_evidence": [],
+  "evidence_pool": [],
+  "pipeline": {
+    "type": "langgraph_closed_strict_debate",
+    "max_iter": 0,
+    "search_iterations": 0
+  },
+  "decoding": {
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "closed_reports": {
+    "proposer_report": {
+      "role": "proposer",
+      "label": "REFUTE",
+      "rationale": "The documents state Hansen testified before the United States Senate Committee on Energy and Natural Resources, not the House of Representatives.",
+      "citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "Hansen was invited by Rafe Pomerance to testify before the United States Senate Committee on Energy and Natural Resources on June 23, 1988.",
+          "reason": "Explicitly identifies the committee as Senate, not House of Representatives."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "confidence": 1.0,
+      "raw": "```json\n{\n  \"label\": \"REFUTE\",\n  \"rationale\": \"The documents state Hansen testified before the United States Senate Committee on Energy and Natural Resources, not the House of Representatives.\",\n  \"citations\": [\n    {\n      \"doc_id\": \"DOC 1\",\n      \"quote\": \"Hansen was invited by Rafe Pomerance to testify before the United States Senate Committee on Energy and Natural Resources on June 23, 1988.\",\n      \"reason\": \"Explicitly identifies the committee as Senate, not House of Representatives.\"\n    }\n  ],\n  \"no_evidence\": false,\n  \"confidence\": 1.0\n}\n```"
+    },
+    "advocate_labels": [
+      "SUPPORT",
+      "NOT_ENOUGH_INFO"
+    ],
+    "advocate_a_report": {
+      "role": "advocate_1",
+      "assigned_label": "SUPPORT",
+      "argument": "The documents provide direct evidence that James Hansen testified on June 23, 1988, stating there was a cause and effect relationship between greenhouse gases and observed warming, specifically linking human emissions to temperature changes.",
+      "citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "Hansen testified that \"Global warming has reached a level such that we can ascribe with a high degree of confidence a cause and effect relationship between the greenhouse effect and observed warming...It is already happening now\"",
+          "reason": "This directly supports the claim's core proposition that Hansen testified about a cause and effect relationship between observed temperatures and the greenhouse effect."
+        },
+        {
+          "doc_id": "DOC 1",
+          "quote": "During a senate meeting on June 23, 1988, Hansen reported that he was ninety-nine percent certain the earth was warmer then than it had ever been measured to be, there was a clear cause and effect relationship with the greenhouse effect",
+          "reason": "This confirms the date (June 23, 1988) and restates the cause and effect relationship claim."
+        },
+        {
+          "doc_id": "DOC 1",
+          "quote": "Dr. James E. Hansen of the National Aeronautics and Space Administration told a Congressional committee that it was 99 percent certain that the warming trend was not a natural variation but was caused by a buildup of carbon dioxide and other artificial gases in the atmosphere.",
+          "reason": "This explicitly links human emissions (carbon dioxide and other artificial gases) to the warming trend, supporting the claim's connection between human emissions and observed temperatures."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "",
+      "confidence": 1.0,
+      "raw": "```json\n{\n    \"assigned_label\": \"SUPPORT\",\n    \"argument\": \"The documents provide direct evidence that James Hansen testified on June 23, 1988, stating there was a cause and effect relationship between greenhouse gases and observed warming, specifically linking human emissions to temperature changes.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"Hansen testified that \\\"Global warming has reached a level such that we can ascribe with a high degree of confidence a cause and effect relationship between the greenhouse effect and observed warming...It is already happening now\\\"\",\n            \"reason\": \"This directly supports the claim's core proposition that Hansen testified about a cause and effect relationship between observed temperatures and the greenhouse effect.\"\n        },\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"During a senate meeting on June 23, 1988, Hansen reported that he was ninety-nine percent certain the earth was warmer then than it had ever been measured to be, there was a clear cause and effect relationship with the greenhouse effect\",\n            \"reason\": \"This confirms the date (June 23, 1988) and restates the cause and effect relationship claim.\"\n        },\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"Dr. James E. Hansen of the National Aeronautics and Space Administration told a Congressional committee that it was 99 percent certain that the warming trend was not a natural variation but was caused by a buildup of carbon dioxide and other artificial gases in the atmosphere.\",\n            \"reason\": \"This explicitly links human emissions (carbon dioxide and other artificial gases) to the warming trend, supporting the claim's connection between human emissions and observed temperatures.\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"\",\n    \"confidence\": 1.0\n}\n```"
+    },
+    "advocate_b_report": {
+      "role": "advocate_2",
+      "assigned_label": "NOT_ENOUGH_INFO",
+      "argument": "The documents provide evidence that James Hansen testified on June 23, 1988, about a cause-and-effect relationship between the greenhouse effect and observed warming, but they do not contain the exact phrase 'human emissions into the atmosphere' or a verbatim match to the claim's specific wording about 'human emissions.' While the documents mention 'greenhouse gases,' 'carbon dioxide and other artificial gases,' and 'accumulation of greenhouse gases,' the core proposition linking observed temperatures specifically to 'human emissions' is not directly supported with the required verbatim evidence.",
+      "citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "Dr. James E. Hansen of the National Aeronautics and Space Administration told a Congressional committee that it was 99 percent certain that the warming trend was not a natural variation but was caused by a buildup of carbon dioxide and other artificial gases in the atmosphere.",
+          "reason": "Indicates the warming was caused by 'carbon dioxide and other artificial gases,' which implies human activity, but the exact phrase 'human emissions' is not present."
+        }
+      ],
+      "invalid_citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "Hansen testified that 'Global warming has reached a level such that we can ascribe with a high degree of confidence a cause and effect relationship between the greenhouse effect and observed warming...It is already happening now'",
+          "reason": "quote_not_verbatim"
+        }
+      ],
+      "no_evidence": false,
+      "no_evidence_reason": "None",
+      "confidence": 0.8,
+      "raw": "```json\n{\n    \"assigned_label\": \"NOT_ENOUGH_INFO\",\n    \"argument\": \"The documents provide evidence that James Hansen testified on June 23, 1988, about a cause-and-effect relationship between the greenhouse effect and observed warming, but they do not contain the exact phrase 'human emissions into the atmosphere' or a verbatim match to the claim's specific wording about 'human emissions.' While the documents mention 'greenhouse gases,' 'carbon dioxide and other artificial gases,' and 'accumulation of greenhouse gases,' the core proposition linking observed temperatures specifically to 'human emissions' is not directly supported with the required verbatim evidence.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"Hansen testified that 'Global warming has reached a level such that we can ascribe with a high degree of confidence a cause and effect relationship between the greenhouse effect and observed warming...It is already happening now'\",\n            \"reason\": \"Shows Hansen testified about a cause-and-effect relationship between the greenhouse effect and observed warming, but does not verbatim mention 'human emissions.'\"\n        },\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"Dr. James E. Hansen of the National Aeronautics and Space Administration told a Congressional committee that it was 99 percent certain that the warming trend was not a natural variation but was caused by a buildup of carbon dioxide and other artificial gases in the atmosphere.\",\n            \"reason\": \"Indicates the warming was caused by 'carbon dioxide and other artificial gases,' which implies human activity, but the exact phrase 'human emissions' is not present.\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": null,\n    \"confidence\": 0.8\n}\n```"
+    },
+    "judge_report": {
+      "final_label_raw": "SUPPORT",
+      "final_label_after_guard": "SUPPORT",
+      "winning_agent": "advocate_1",
+      "rationale": "The claim's CORE proposition is that James Hansen testified on June 23, 1988, about a cause-and-effect relationship between observed temperatures and human emissions. DOC 1 provides verbatim evidence that Hansen testified on June 23, 1988, stating: 'Global warming has reached a level such that we can ascribe with a high degree of confidence a cause and effect relationship between the greenhouse effect and observed warming' and that the warming was 'caused by a buildup of carbon dioxide and other artificial gases in the atmosphere.' The phrase 'artificial gases' directly implies human emissions, satisfying the CORE. The metadata discrepancy (Senate vs. House committee) does not block SUPPORT as it is not essential to the CORE proposition.",
+      "selected_citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "Hansen testified that \"Global warming has reached a level such that we can ascribe with a high degree of confidence a cause and effect relationship between the greenhouse effect and observed warming...It is already happening now\"",
+          "reason": "Directly supports the cause-and-effect relationship between greenhouse effect (implied human-caused) and observed warming."
+        },
+        {
+          "doc_id": "DOC 1",
+          "quote": "Dr. James E. Hansen of the National Aeronautics and Space Administration told a Congressional committee that it was 99 percent certain that the warming trend was not a natural variation but was caused by a buildup of carbon dioxide and other artificial gases in the atmosphere.",
+          "reason": "Explicitly links warming to human emissions ('artificial gases'), completing the CORE proposition."
+        }
+      ],
+      "invalid_selected_citations": [],
+      "ignored_reasons": [
+        "Metadata discrepancy (Senate vs. House) is not essential to CORE."
+      ],
+      "guard_reasons": [],
+      "confidence": 1.0,
+      "raw": "```json\n{\n  \"final_label\": \"SUPPORT\",\n  \"winning_agent\": \"advocate_1\",\n  \"rationale\": \"The claim's CORE proposition is that James Hansen testified on June 23, 1988, about a cause-and-effect relationship between observed temperatures and human emissions. DOC 1 provides verbatim evidence that Hansen testified on June 23, 1988, stating: 'Global warming has reached a level such that we can ascribe with a high degree of confidence a cause and effect relationship between the greenhouse effect and observed warming' and that the warming was 'caused by a buildup of carbon dioxide and other artificial gases in the atmosphere.' The phrase 'artificial gases' directly implies human emissions, satisfying the CORE. The metadata discrepancy (Senate vs. House committee) does not block SUPPORT as it is not essential to the CORE proposition.\",\n  \"selected_citations\": [\n    {\n      \"doc_id\": \"DOC 1\",\n      \"quote\": \"Hansen testified that \\\"Global warming has reached a level such that we can ascribe with a high degree of confidence a cause and effect relationship between the greenhouse effect and observed warming...It is already happening now\\\"\",\n      \"reason\": \"Directly supports the cause-and-effect relationship between greenhouse effect (implied human-caused) and observed warming.\"\n    },\n    {\n      \"doc_id\": \"DOC 1\",\n      \"quote\": \"Dr. James E. Hansen of the National Aeronautics and Space Administration told a Congressional committee that it was 99 percent certain that the warming trend was not a natural variation but was caused by a buildup of carbon dioxide and other artificial gases in the atmosphere.\",\n      \"reason\": \"Explicitly links warming to human emissions ('artificial gases'), completing the CORE proposition.\"\n    }\n  ],\n  \"ignored_reasons\": [\"Metadata discrepancy (Senate vs. House) is not essential to CORE.\"],\n  \"confidence\": 1.0\n}\n```"
+    }
+  }
+}

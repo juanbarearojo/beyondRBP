@@ -1,0 +1,122 @@
+{
+  "id": "577",
+  "claim": "‘Heatwaves are far more intense than when my parents were growing up in the 1950s.",
+  "label": "SUPPORT",
+  "evidence": [],
+  "doc_associated": [
+    "TITLE: Heat wave\nTEXT: A heat wave, or heatwave, is a period of excessively hot weather, which may be accompanied by high humidity, especially in oceanic climate countries. The World Meteorological Organization, defines a heat wave as 5 or more consecutive days of prolonged heat in which the daily maximum temperature is higher than the average maximum temperature by 5 °C (9 °F) or more. Increased anthropogenic activities causing increased greenhouse gas emissions show that heat waves will be more severe. \"More Intense, More Frequent, and Longer Lasting Heat Waves in the 21st Century\". 's Heat Wave Duration Index is that a heat wave occurs when the daily maximum temperature of more than five consecutive days exceeds the average maximum temperature by 5 °C (9 °F), the normal period being 1961–1990."
+  ],
+  "pred_label": "NOT_ENOUGH_INFO",
+  "pred_rationale": "The claim's CORE proposition is that heatwaves are 'far more intense' now than in the 1950s. The document provides no verbatim text comparing heatwave intensity between the present and the 1950s. The cited quote, 'More Intense, More Frequent, and Longer Lasting Heat Waves in the 21st Century,' is a projection about the 21st century relative to an unspecified past baseline. It does not explicitly state that current heatwaves are more intense than those in the 1950s. The document's definitional baseline period (1961–1990) also does not address the 1950s. Therefore, neither SUPPORT (entailment) nor REFUTE (explicit contradiction) of the CORE proposition is established by the provided citations.",
+  "final_label": "NOT_ENOUGH_INFO",
+  "confidence": 0.0,
+  "need_search": false,
+  "normalized": {},
+  "retrieved_evidence": [],
+  "grounded_facts": [
+    {
+      "fact": "\"More Intense, More Frequent, and Longer Lasting Heat Waves in the 21st Century\"",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    }
+  ],
+  "decision": {
+    "label": "NOT_ENOUGH_INFO",
+    "confidence": 0.0,
+    "rationale": "The claim's CORE proposition is that heatwaves are 'far more intense' now than in the 1950s. The document provides no verbatim text comparing heatwave intensity between the present and the 1950s. The cited quote, 'More Intense, More Frequent, and Longer Lasting Heat Waves in the 21st Century,' is a projection about the 21st century relative to an unspecified past baseline. It does not explicitly state that current heatwaves are more intense than those in the 1950s. The document's definitional baseline period (1961–1990) also does not address the 1950s. Therefore, neither SUPPORT (entailment) nor REFUTE (explicit contradiction) of the CORE proposition is established by the provided citations.",
+    "bridges_used": [],
+    "missing_slots": [],
+    "need_search": false,
+    "winning_agent": "proposer",
+    "guard_reasons": []
+  },
+  "critic_report": {},
+  "verifier_report": {
+    "final_label_raw": "NOT_ENOUGH_INFO",
+    "final_label_after_guard": "NOT_ENOUGH_INFO",
+    "winning_agent": "proposer",
+    "rationale": "The claim's CORE proposition is that heatwaves are 'far more intense' now than in the 1950s. The document provides no verbatim text comparing heatwave intensity between the present and the 1950s. The cited quote, 'More Intense, More Frequent, and Longer Lasting Heat Waves in the 21st Century,' is a projection about the 21st century relative to an unspecified past baseline. It does not explicitly state that current heatwaves are more intense than those in the 1950s. The document's definitional baseline period (1961–1990) also does not address the 1950s. Therefore, neither SUPPORT (entailment) nor REFUTE (explicit contradiction) of the CORE proposition is established by the provided citations.",
+    "selected_citations": [],
+    "invalid_selected_citations": [],
+    "ignored_reasons": [
+      "The advocate_1 citation is invalid for SUPPORT because the quoted text is a projection about the 21st century and does not contain a direct comparison to the 1950s."
+    ],
+    "guard_reasons": [],
+    "confidence": 0.0,
+    "raw": "```json\n{\n  \"final_label\": \"NOT_ENOUGH_INFO\",\n  \"winning_agent\": \"proposer\",\n  \"rationale\": \"The claim's CORE proposition is that heatwaves are 'far more intense' now than in the 1950s. The document provides no verbatim text comparing heatwave intensity between the present and the 1950s. The cited quote, 'More Intense, More Frequent, and Longer Lasting Heat Waves in the 21st Century,' is a projection about the 21st century relative to an unspecified past baseline. It does not explicitly state that current heatwaves are more intense than those in the 1950s. The document's definitional baseline period (1961–1990) also does not address the 1950s. Therefore, neither SUPPORT (entailment) nor REFUTE (explicit contradiction) of the CORE proposition is established by the provided citations.\",\n  \"selected_citations\": [],\n  \"ignored_reasons\": [\"The advocate_1 citation is invalid for SUPPORT because the quoted text is a projection about the 21st century and does not contain a direct comparison to the 1950s.\"],\n  \"confidence\": 0.0\n}\n```"
+  },
+  "web_evidence": [],
+  "web_failed": false,
+  "web_sources_used": [],
+  "initial_evidence": [],
+  "evidence_pool": [],
+  "pipeline": {
+    "type": "langgraph_closed_strict_debate",
+    "max_iter": 0,
+    "search_iterations": 0
+  },
+  "decoding": {
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "closed_reports": {
+    "proposer_report": {
+      "role": "proposer",
+      "label": "NOT_ENOUGH_INFO",
+      "rationale": "The document discusses future projections of heat waves becoming more severe in the 21st century and mentions increased greenhouse gas emissions, but provides no explicit comparison between current heat wave intensity and the 1950s. The claim references a specific historical period (1950s) that is not addressed in the document.",
+      "citations": [],
+      "invalid_citations": [],
+      "no_evidence": true,
+      "confidence": 0.0,
+      "raw": "```json\n{\n  \"label\": \"NOT_ENOUGH_INFO\",\n  \"rationale\": \"The document discusses future projections of heat waves becoming more severe in the 21st century and mentions increased greenhouse gas emissions, but provides no explicit comparison between current heat wave intensity and the 1950s. The claim references a specific historical period (1950s) that is not addressed in the document.\",\n  \"citations\": [],\n  \"no_evidence\": true,\n  \"confidence\": 0.0\n}\n```"
+    },
+    "advocate_labels": [
+      "SUPPORT",
+      "REFUTE"
+    ],
+    "advocate_a_report": {
+      "role": "advocate_1",
+      "assigned_label": "SUPPORT",
+      "argument": "The document states that heat waves will be more severe and more intense in the 21st century compared to the past, which supports the claim that heatwaves are far more intense now than in the 1950s.",
+      "citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "\"More Intense, More Frequent, and Longer Lasting Heat Waves in the 21st Century\"",
+          "reason": "This quote directly states that heat waves in the 21st century are more intense, which supports the claim that current heatwaves are more intense than those in the 1950s."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "",
+      "confidence": 0.9,
+      "raw": "```json\n{\n    \"assigned_label\": \"SUPPORT\",\n    \"argument\": \"The document states that heat waves will be more severe and more intense in the 21st century compared to the past, which supports the claim that heatwaves are far more intense now than in the 1950s.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"\\\"More Intense, More Frequent, and Longer Lasting Heat Waves in the 21st Century\\\"\",\n            \"reason\": \"This quote directly states that heat waves in the 21st century are more intense, which supports the claim that current heatwaves are more intense than those in the 1950s.\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"\",\n    \"confidence\": 0.9\n}\n```"
+    },
+    "advocate_b_report": {
+      "role": "advocate_2",
+      "assigned_label": "REFUTE",
+      "argument": "The documents do not provide any explicit comparison between heatwave intensity in the 1950s and the present day. The claim requires evidence that heatwaves are 'far more intense' now than in the 1950s, but the documents only discuss future projections and definitions using a baseline period of 1961-1990, which does not address the 1950s.",
+      "citations": [],
+      "invalid_citations": [],
+      "no_evidence": true,
+      "no_evidence_reason": "No verbatim quote in the provided documents explicitly compares heatwave intensity in the 1950s to the present. The documents mention future projections ('more severe' in the 21st century) and use a baseline period of 1961-1990, but contain no information about the 1950s.",
+      "confidence": 0.0,
+      "raw": "```json\n{\n    \"assigned_label\": \"REFUTE\",\n    \"argument\": \"The documents do not provide any explicit comparison between heatwave intensity in the 1950s and the present day. The claim requires evidence that heatwaves are 'far more intense' now than in the 1950s, but the documents only discuss future projections and definitions using a baseline period of 1961-1990, which does not address the 1950s.\",\n    \"citations\": [],\n    \"no_evidence\": true,\n    \"no_evidence_reason\": \"No verbatim quote in the provided documents explicitly compares heatwave intensity in the 1950s to the present. The documents mention future projections ('more severe' in the 21st century) and use a baseline period of 1961-1990, but contain no information about the 1950s.\",\n    \"confidence\": 0.0\n}\n```"
+    },
+    "judge_report": {
+      "final_label_raw": "NOT_ENOUGH_INFO",
+      "final_label_after_guard": "NOT_ENOUGH_INFO",
+      "winning_agent": "proposer",
+      "rationale": "The claim's CORE proposition is that heatwaves are 'far more intense' now than in the 1950s. The document provides no verbatim text comparing heatwave intensity between the present and the 1950s. The cited quote, 'More Intense, More Frequent, and Longer Lasting Heat Waves in the 21st Century,' is a projection about the 21st century relative to an unspecified past baseline. It does not explicitly state that current heatwaves are more intense than those in the 1950s. The document's definitional baseline period (1961–1990) also does not address the 1950s. Therefore, neither SUPPORT (entailment) nor REFUTE (explicit contradiction) of the CORE proposition is established by the provided citations.",
+      "selected_citations": [],
+      "invalid_selected_citations": [],
+      "ignored_reasons": [
+        "The advocate_1 citation is invalid for SUPPORT because the quoted text is a projection about the 21st century and does not contain a direct comparison to the 1950s."
+      ],
+      "guard_reasons": [],
+      "confidence": 0.0,
+      "raw": "```json\n{\n  \"final_label\": \"NOT_ENOUGH_INFO\",\n  \"winning_agent\": \"proposer\",\n  \"rationale\": \"The claim's CORE proposition is that heatwaves are 'far more intense' now than in the 1950s. The document provides no verbatim text comparing heatwave intensity between the present and the 1950s. The cited quote, 'More Intense, More Frequent, and Longer Lasting Heat Waves in the 21st Century,' is a projection about the 21st century relative to an unspecified past baseline. It does not explicitly state that current heatwaves are more intense than those in the 1950s. The document's definitional baseline period (1961–1990) also does not address the 1950s. Therefore, neither SUPPORT (entailment) nor REFUTE (explicit contradiction) of the CORE proposition is established by the provided citations.\",\n  \"selected_citations\": [],\n  \"ignored_reasons\": [\"The advocate_1 citation is invalid for SUPPORT because the quoted text is a projection about the 21st century and does not contain a direct comparison to the 1950s.\"],\n  \"confidence\": 0.0\n}\n```"
+    }
+  }
+}

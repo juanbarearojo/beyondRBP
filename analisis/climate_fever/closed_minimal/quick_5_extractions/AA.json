@@ -1,0 +1,197 @@
+{
+  "id": "1529",
+  "claim": "Human activities (mainly greenhouse-gas emissions) are the dominant cause of the rapid warming since the middle 1900s (IPCC, 2013).",
+  "label": "SUPPORT",
+  "evidence": [],
+  "doc_associated": [
+    "TITLE: Global warming\nTEXT: Over the last three decades of the twentieth century, gross domestic product per capita and population growth were the main drivers of increases in greenhouse gas emissions. In the scientific literature, there is an overwhelming consensus that global surface temperatures have increased in recent decades and that the trend is caused mainly by human-induced emissions of greenhouse gases. Human activity since the Industrial Revolution has increased the amount of greenhouse gases in the atmosphere, leading to increased radiative forcing from CO2, methane, tropospheric ozone, CFCs, and nitrous oxide.",
+    "TITLE: Scientific consensus on climate change\nTEXT: The dominant cause of the warming since the 1950s is human activities. Human activities (primarily greenhouse gas emissions) are the primary cause."
+  ],
+  "pred_label": "SUPPORT",
+  "pred_rationale": "The claim's CORE proposition is that 'Human activities (mainly greenhouse-gas emissions) are the dominant cause of the rapid warming since the middle 1900s.' The metadata 'IPCC, 2013' is not essential to the core factual claim. DOC 1 states: 'the trend is caused mainly by human-induced emissions of greenhouse gases' and DOC 2 explicitly states: 'The dominant cause of the warming since the 1950s is human activities. Human activities (primarily greenhouse gas emissions) are the primary cause.' The timeframe 'since the 1950s' (DOC 2) aligns with 'since the middle 1900s' in the claim. The cited text directly entails the core proposition.",
+  "final_label": "SUPPORT",
+  "confidence": 1.0,
+  "need_search": false,
+  "normalized": {},
+  "retrieved_evidence": [],
+  "grounded_facts": [
+    {
+      "fact": "the trend is caused mainly by human-induced emissions of greenhouse gases",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    },
+    {
+      "fact": "The dominant cause of the warming since the 1950s is human activities. Human activities (primarily greenhouse gas emissions) are the primary cause.",
+      "source_title": "DOC 2",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    },
+    {
+      "fact": "The dominant cause of the warming since the 1950s is human activities.",
+      "source_title": "DOC 2",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": true
+    },
+    {
+      "fact": "the trend is caused mainly by human-induced emissions of greenhouse gases",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": false
+    },
+    {
+      "fact": "The dominant cause of the warming since the 1950s is human activities",
+      "source_title": "DOC 2",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": false
+    }
+  ],
+  "decision": {
+    "label": "SUPPORT",
+    "confidence": 1.0,
+    "rationale": "The claim's CORE proposition is that 'Human activities (mainly greenhouse-gas emissions) are the dominant cause of the rapid warming since the middle 1900s.' The metadata 'IPCC, 2013' is not essential to the core factual claim. DOC 1 states: 'the trend is caused mainly by human-induced emissions of greenhouse gases' and DOC 2 explicitly states: 'The dominant cause of the warming since the 1950s is human activities. Human activities (primarily greenhouse gas emissions) are the primary cause.' The timeframe 'since the 1950s' (DOC 2) aligns with 'since the middle 1900s' in the claim. The cited text directly entails the core proposition.",
+    "bridges_used": [],
+    "missing_slots": [],
+    "need_search": false,
+    "winning_agent": "proposer",
+    "guard_reasons": []
+  },
+  "critic_report": {},
+  "verifier_report": {
+    "final_label_raw": "SUPPORT",
+    "final_label_after_guard": "SUPPORT",
+    "winning_agent": "proposer",
+    "rationale": "The claim's CORE proposition is that 'Human activities (mainly greenhouse-gas emissions) are the dominant cause of the rapid warming since the middle 1900s.' The metadata 'IPCC, 2013' is not essential to the core factual claim. DOC 1 states: 'the trend is caused mainly by human-induced emissions of greenhouse gases' and DOC 2 explicitly states: 'The dominant cause of the warming since the 1950s is human activities. Human activities (primarily greenhouse gas emissions) are the primary cause.' The timeframe 'since the 1950s' (DOC 2) aligns with 'since the middle 1900s' in the claim. The cited text directly entails the core proposition.",
+    "selected_citations": [
+      {
+        "doc_id": "DOC 1",
+        "quote": "the trend is caused mainly by human-induced emissions of greenhouse gases",
+        "reason": "Supports that human activities are the main cause of warming"
+      },
+      {
+        "doc_id": "DOC 2",
+        "quote": "The dominant cause of the warming since the 1950s is human activities. Human activities (primarily greenhouse gas emissions) are the primary cause.",
+        "reason": "Directly states human greenhouse gas emissions are the dominant cause of warming since the 1950s, matching the claim's timeframe and core proposition"
+      }
+    ],
+    "invalid_selected_citations": [],
+    "ignored_reasons": [
+      "The metadata 'IPCC, 2013' is not essential to the core factual claim and its absence does not block SUPPORT.",
+      "The argument that 'since the 1950s' contradicts 'since the middle 1900s' is invalid as they refer to the same period."
+    ],
+    "guard_reasons": [],
+    "confidence": 1.0,
+    "raw": "```json\n{\n  \"final_label\": \"SUPPORT\",\n  \"winning_agent\": \"proposer\",\n  \"rationale\": \"The claim's CORE proposition is that 'Human activities (mainly greenhouse-gas emissions) are the dominant cause of the rapid warming since the middle 1900s.' The metadata 'IPCC, 2013' is not essential to the core factual claim. DOC 1 states: 'the trend is caused mainly by human-induced emissions of greenhouse gases' and DOC 2 explicitly states: 'The dominant cause of the warming since the 1950s is human activities. Human activities (primarily greenhouse gas emissions) are the primary cause.' The timeframe 'since the 1950s' (DOC 2) aligns with 'since the middle 1900s' in the claim. The cited text directly entails the core proposition.\",\n  \"selected_citations\": [\n    {\"doc_id\": \"DOC 1\", \"quote\": \"the trend is caused mainly by human-induced emissions of greenhouse gases\", \"reason\": \"Supports that human activities are the main cause of warming\"},\n    {\"doc_id\": \"DOC 2\", \"quote\": \"The dominant cause of the warming since the 1950s is human activities. Human activities (primarily greenhouse gas emissions) are the primary cause.\", \"reason\": \"Directly states human greenhouse gas emissions are the dominant cause of warming since the 1950s, matching the claim's timeframe and core proposition\"}\n  ],\n  \"ignored_reasons\": [\"The metadata 'IPCC, 2013' is not essential to the core factual claim and its absence does not block SUPPORT.\", \"The argument that 'since the 1950s' contradicts 'since the middle 1900s' is invalid as they refer to the same period.\"],\n  \"confidence\": 1.0\n}\n```"
+  },
+  "web_evidence": [],
+  "web_failed": false,
+  "web_sources_used": [],
+  "initial_evidence": [],
+  "evidence_pool": [],
+  "pipeline": {
+    "type": "langgraph_closed_strict_debate",
+    "max_iter": 0,
+    "search_iterations": 0
+  },
+  "decoding": {
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "closed_reports": {
+    "proposer_report": {
+      "role": "proposer",
+      "label": "SUPPORT",
+      "rationale": "DOC 1 states that 'the trend is caused mainly by human-induced emissions of greenhouse gases' and DOC 2 explicitly says 'The dominant cause of the warming since the 1950s is human activities. Human activities (primarily greenhouse gas emissions) are the primary cause.' Both documents directly support the claim that human activities (mainly greenhouse-gas emissions) are the dominant cause of rapid warming since the mid-1900s.",
+      "citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "the trend is caused mainly by human-induced emissions of greenhouse gases",
+          "reason": "Supports the claim that human activities are the main cause of warming"
+        },
+        {
+          "doc_id": "DOC 2",
+          "quote": "The dominant cause of the warming since the 1950s is human activities. Human activities (primarily greenhouse gas emissions) are the primary cause.",
+          "reason": "Directly supports the claim that human greenhouse gas emissions are the dominant cause of warming since the mid-1900s"
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "confidence": 1.0,
+      "raw": "```json\n{\n  \"label\": \"SUPPORT\",\n  \"rationale\": \"DOC 1 states that 'the trend is caused mainly by human-induced emissions of greenhouse gases' and DOC 2 explicitly says 'The dominant cause of the warming since the 1950s is human activities. Human activities (primarily greenhouse gas emissions) are the primary cause.' Both documents directly support the claim that human activities (mainly greenhouse-gas emissions) are the dominant cause of rapid warming since the mid-1900s.\",\n  \"citations\": [\n    {\"doc_id\": \"DOC 1\", \"quote\": \"the trend is caused mainly by human-induced emissions of greenhouse gases\", \"reason\": \"Supports the claim that human activities are the main cause of warming\"},\n    {\"doc_id\": \"DOC 2\", \"quote\": \"The dominant cause of the warming since the 1950s is human activities. Human activities (primarily greenhouse gas emissions) are the primary cause.\", \"reason\": \"Directly supports the claim that human greenhouse gas emissions are the dominant cause of warming since the mid-1900s\"}\n  ],\n  \"no_evidence\": false,\n  \"confidence\": 1.0\n}\n```"
+    },
+    "advocate_labels": [
+      "REFUTE",
+      "NOT_ENOUGH_INFO"
+    ],
+    "advocate_a_report": {
+      "role": "advocate_1",
+      "assigned_label": "REFUTE",
+      "argument": "The documents explicitly state that human activities (primarily greenhouse gas emissions) are the dominant cause of warming since the 1950s, which directly contradicts the claim's timeframe of 'since the middle 1900s' (which would include earlier decades).",
+      "citations": [
+        {
+          "doc_id": "DOC 2",
+          "quote": "The dominant cause of the warming since the 1950s is human activities.",
+          "reason": "This explicitly contradicts the claim's timeframe by specifying warming since the 1950s rather than 'since the middle 1900s'"
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "",
+      "confidence": 0.9,
+      "raw": "```json\n{\n    \"assigned_label\": \"REFUTE\",\n    \"argument\": \"The documents explicitly state that human activities (primarily greenhouse gas emissions) are the dominant cause of warming since the 1950s, which directly contradicts the claim's timeframe of 'since the middle 1900s' (which would include earlier decades).\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 2\",\n            \"quote\": \"The dominant cause of the warming since the 1950s is human activities.\",\n            \"reason\": \"This explicitly contradicts the claim's timeframe by specifying warming since the 1950s rather than 'since the middle 1900s'\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"\",\n    \"confidence\": 0.9\n}\n```"
+    },
+    "advocate_b_report": {
+      "role": "advocate_2",
+      "assigned_label": "NOT_ENOUGH_INFO",
+      "argument": "The documents provide evidence that human activities are the dominant cause of warming, but the claim specifies 'since the middle 1900s' and references 'IPCC, 2013'. DOC 1 discusses drivers 'over the last three decades of the twentieth century' and 'in recent decades', but does not explicitly confirm the timeframe 'since the middle 1900s' or cite IPCC 2013. DOC 2 states 'since the 1950s', which aligns with 'middle 1900s', but lacks the IPCC 2013 citation. Since the claim includes the specific source 'IPCC, 2013' as part of its core proposition, and no document provides verbatim evidence matching this source reference, there is insufficient information to fully support or refute the claim as stated.",
+      "citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "the trend is caused mainly by human-induced emissions of greenhouse gases",
+          "reason": "Supports human causation but lacks the specific timeframe 'since the middle 1900s' and IPCC 2013 reference"
+        },
+        {
+          "doc_id": "DOC 2",
+          "quote": "The dominant cause of the warming since the 1950s is human activities",
+          "reason": "Aligns with the timeframe but lacks the IPCC 2013 citation specified in the claim"
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "",
+      "confidence": 0.7,
+      "raw": "```json\n{\n    \"assigned_label\": \"NOT_ENOUGH_INFO\",\n    \"argument\": \"The documents provide evidence that human activities are the dominant cause of warming, but the claim specifies 'since the middle 1900s' and references 'IPCC, 2013'. DOC 1 discusses drivers 'over the last three decades of the twentieth century' and 'in recent decades', but does not explicitly confirm the timeframe 'since the middle 1900s' or cite IPCC 2013. DOC 2 states 'since the 1950s', which aligns with 'middle 1900s', but lacks the IPCC 2013 citation. Since the claim includes the specific source 'IPCC, 2013' as part of its core proposition, and no document provides verbatim evidence matching this source reference, there is insufficient information to fully support or refute the claim as stated.\",\n    \"citations\": [\n        {\"doc_id\": \"DOC 1\", \"quote\": \"the trend is caused mainly by human-induced emissions of greenhouse gases\", \"reason\": \"Supports human causation but lacks the specific timeframe 'since the middle 1900s' and IPCC 2013 reference\"},\n        {\"doc_id\": \"DOC 2\", \"quote\": \"The dominant cause of the warming since the 1950s is human activities\", \"reason\": \"Aligns with the timeframe but lacks the IPCC 2013 citation specified in the claim\"}\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"\",\n    \"confidence\": 0.7\n}\n```"
+    },
+    "judge_report": {
+      "final_label_raw": "SUPPORT",
+      "final_label_after_guard": "SUPPORT",
+      "winning_agent": "proposer",
+      "rationale": "The claim's CORE proposition is that 'Human activities (mainly greenhouse-gas emissions) are the dominant cause of the rapid warming since the middle 1900s.' The metadata 'IPCC, 2013' is not essential to the core factual claim. DOC 1 states: 'the trend is caused mainly by human-induced emissions of greenhouse gases' and DOC 2 explicitly states: 'The dominant cause of the warming since the 1950s is human activities. Human activities (primarily greenhouse gas emissions) are the primary cause.' The timeframe 'since the 1950s' (DOC 2) aligns with 'since the middle 1900s' in the claim. The cited text directly entails the core proposition.",
+      "selected_citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "the trend is caused mainly by human-induced emissions of greenhouse gases",
+          "reason": "Supports that human activities are the main cause of warming"
+        },
+        {
+          "doc_id": "DOC 2",
+          "quote": "The dominant cause of the warming since the 1950s is human activities. Human activities (primarily greenhouse gas emissions) are the primary cause.",
+          "reason": "Directly states human greenhouse gas emissions are the dominant cause of warming since the 1950s, matching the claim's timeframe and core proposition"
+        }
+      ],
+      "invalid_selected_citations": [],
+      "ignored_reasons": [
+        "The metadata 'IPCC, 2013' is not essential to the core factual claim and its absence does not block SUPPORT.",
+        "The argument that 'since the 1950s' contradicts 'since the middle 1900s' is invalid as they refer to the same period."
+      ],
+      "guard_reasons": [],
+      "confidence": 1.0,
+      "raw": "```json\n{\n  \"final_label\": \"SUPPORT\",\n  \"winning_agent\": \"proposer\",\n  \"rationale\": \"The claim's CORE proposition is that 'Human activities (mainly greenhouse-gas emissions) are the dominant cause of the rapid warming since the middle 1900s.' The metadata 'IPCC, 2013' is not essential to the core factual claim. DOC 1 states: 'the trend is caused mainly by human-induced emissions of greenhouse gases' and DOC 2 explicitly states: 'The dominant cause of the warming since the 1950s is human activities. Human activities (primarily greenhouse gas emissions) are the primary cause.' The timeframe 'since the 1950s' (DOC 2) aligns with 'since the middle 1900s' in the claim. The cited text directly entails the core proposition.\",\n  \"selected_citations\": [\n    {\"doc_id\": \"DOC 1\", \"quote\": \"the trend is caused mainly by human-induced emissions of greenhouse gases\", \"reason\": \"Supports that human activities are the main cause of warming\"},\n    {\"doc_id\": \"DOC 2\", \"quote\": \"The dominant cause of the warming since the 1950s is human activities. Human activities (primarily greenhouse gas emissions) are the primary cause.\", \"reason\": \"Directly states human greenhouse gas emissions are the dominant cause of warming since the 1950s, matching the claim's timeframe and core proposition\"}\n  ],\n  \"ignored_reasons\": [\"The metadata 'IPCC, 2013' is not essential to the core factual claim and its absence does not block SUPPORT.\", \"The argument that 'since the 1950s' contradicts 'since the middle 1900s' is invalid as they refer to the same period.\"],\n  \"confidence\": 1.0\n}\n```"
+    }
+  }
+}

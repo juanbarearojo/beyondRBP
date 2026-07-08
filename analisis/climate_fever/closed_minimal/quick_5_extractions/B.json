@@ -1,0 +1,188 @@
+{
+  "id": "168",
+  "claim": "As the temperature has increased, so has the ability of scientists to determine whether specific events are linked to climate change.",
+  "label": "SUPPORT",
+  "evidence": [],
+  "doc_associated": [
+    "TITLE: Attribution of recent climate change\nTEXT: Attribution of recent climate change is the effort to scientifically ascertain mechanisms responsible for recent global warming and related climate changes on Earth. For example, scientists have established causal links between human activities and the changes in snowpack, maximum and minimum (diurnal) temperature, and the seasonal timing of runoff over mountainous regions of the western United States. This has led to increases in mean global temperature, or global warming.",
+    "TITLE: Climate change mitigation\nTEXT: Although proving that particular weather events are due specifically to global warming may never be possible, methodologies have been developed to show the increased risk of such events caused by global warming.",
+    "TITLE: Scientific consensus on climate change\nTEXT: Increases in ambient temperatures and changes in related processes are directly linked to rising anthropogenic greenhouse gas (GHG) concentrations in the atmosphere."
+  ],
+  "pred_label": "REFUTE",
+  "pred_rationale": "The claim's CORE proposition is that as temperature has increased, scientists' ability to determine whether specific events are linked to climate change has also increased. DOC 2 explicitly contradicts this by stating: 'Although proving that particular weather events are due specifically to global warming may never be possible'. This verbatim citation directly refutes the claim's core by asserting a fundamental limitation in proving specific event attribution, which contradicts the claim of an increased ability. The subsequent mention of methodologies showing increased risk does not negate this explicit contradiction regarding proving specific events.",
+  "final_label": "REFUTE",
+  "confidence": 0.9,
+  "need_search": false,
+  "normalized": {},
+  "retrieved_evidence": [],
+  "grounded_facts": [
+    {
+      "fact": "methodologies have been developed to show the increased risk of such events caused by global warming",
+      "source_title": "DOC 2",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    },
+    {
+      "fact": "Although proving that particular weather events are due specifically to global warming may never be possible",
+      "source_title": "DOC 2",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": true
+    },
+    {
+      "fact": "Although proving that particular weather events are due specifically to global warming may never be possible",
+      "source_title": "DOC 2",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": false
+    },
+    {
+      "fact": "Attribution of recent climate change is the effort to scientifically ascertain mechanisms responsible for recent global warming and related climate changes on Earth.",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": false
+    },
+    {
+      "fact": "Increases in ambient temperatures and changes in related processes are directly linked to rising anthropogenic greenhouse gas (GHG) concentrations in the atmosphere.",
+      "source_title": "DOC 3",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": false
+    }
+  ],
+  "decision": {
+    "label": "REFUTE",
+    "confidence": 0.9,
+    "rationale": "The claim's CORE proposition is that as temperature has increased, scientists' ability to determine whether specific events are linked to climate change has also increased. DOC 2 explicitly contradicts this by stating: 'Although proving that particular weather events are due specifically to global warming may never be possible'. This verbatim citation directly refutes the claim's core by asserting a fundamental limitation in proving specific event attribution, which contradicts the claim of an increased ability. The subsequent mention of methodologies showing increased risk does not negate this explicit contradiction regarding proving specific events.",
+    "bridges_used": [],
+    "missing_slots": [],
+    "need_search": false,
+    "winning_agent": "advocate_1",
+    "guard_reasons": []
+  },
+  "critic_report": {},
+  "verifier_report": {
+    "final_label_raw": "REFUTE",
+    "final_label_after_guard": "REFUTE",
+    "winning_agent": "advocate_1",
+    "rationale": "The claim's CORE proposition is that as temperature has increased, scientists' ability to determine whether specific events are linked to climate change has also increased. DOC 2 explicitly contradicts this by stating: 'Although proving that particular weather events are due specifically to global warming may never be possible'. This verbatim citation directly refutes the claim's core by asserting a fundamental limitation in proving specific event attribution, which contradicts the claim of an increased ability. The subsequent mention of methodologies showing increased risk does not negate this explicit contradiction regarding proving specific events.",
+    "selected_citations": [
+      {
+        "doc_id": "DOC 2",
+        "quote": "Although proving that particular weather events are due specifically to global warming may never be possible",
+        "reason": "This directly and explicitly contradicts the claim's core proposition that scientists' ability to determine whether specific events are linked to climate change has increased."
+      }
+    ],
+    "invalid_selected_citations": [],
+    "ignored_reasons": [
+      "The proposer's citation from DOC 2 about methodologies showing increased risk was not ignored, but it does not override the explicit contradiction regarding proving specific events.",
+      "Advocate_2's citations from DOC 1 and DOC 3 were not decisive as they do not directly address the claim's core about ability increasing with temperature."
+    ],
+    "guard_reasons": [],
+    "confidence": 0.9,
+    "raw": "{\n  \"final_label\": \"REFUTE\",\n  \"winning_agent\": \"advocate_1\",\n  \"rationale\": \"The claim's CORE proposition is that as temperature has increased, scientists' ability to determine whether specific events are linked to climate change has also increased. DOC 2 explicitly contradicts this by stating: 'Although proving that particular weather events are due specifically to global warming may never be possible'. This verbatim citation directly refutes the claim's core by asserting a fundamental limitation in proving specific event attribution, which contradicts the claim of an increased ability. The subsequent mention of methodologies showing increased risk does not negate this explicit contradiction regarding proving specific events.\",\n  \"selected_citations\": [\n    {\n      \"doc_id\": \"DOC 2\",\n      \"quote\": \"Although proving that particular weather events are due specifically to global warming may never be possible\",\n      \"reason\": \"This directly and explicitly contradicts the claim's core proposition that scientists' ability to determine whether specific events are linked to climate change has increased.\"\n    }\n  ],\n  \"ignored_reasons\": [\n    \"The proposer's citation from DOC 2 about methodologies showing increased risk was not ignored, but it does not override the explicit contradiction regarding proving specific events.\",\n    \"Advocate_2's citations from DOC 1 and DOC 3 were not decisive as they do not directly address the claim's core about ability increasing with temperature.\"\n  ],\n  \"confidence\": 0.9\n}"
+  },
+  "web_evidence": [],
+  "web_failed": false,
+  "web_sources_used": [],
+  "initial_evidence": [],
+  "evidence_pool": [],
+  "pipeline": {
+    "type": "langgraph_closed_strict_debate",
+    "max_iter": 0,
+    "search_iterations": 0
+  },
+  "decoding": {
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "closed_reports": {
+    "proposer_report": {
+      "role": "proposer",
+      "label": "SUPPORT",
+      "rationale": "DOC 2 states that methodologies have been developed to show the increased risk of weather events caused by global warming, which directly supports the claim about scientists' ability to determine links between specific events and climate change.",
+      "citations": [
+        {
+          "doc_id": "DOC 2",
+          "quote": "methodologies have been developed to show the increased risk of such events caused by global warming",
+          "reason": "This explicitly states that scientific methodologies exist to assess links between specific events and global warming, supporting the claim about scientists' ability to determine such links."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "confidence": 0.9,
+      "raw": "```json\n{\n  \"label\": \"SUPPORT\",\n  \"rationale\": \"DOC 2 states that methodologies have been developed to show the increased risk of weather events caused by global warming, which directly supports the claim about scientists' ability to determine links between specific events and climate change.\",\n  \"citations\": [\n    {\n      \"doc_id\": \"DOC 2\",\n      \"quote\": \"methodologies have been developed to show the increased risk of such events caused by global warming\",\n      \"reason\": \"This explicitly states that scientific methodologies exist to assess links between specific events and global warming, supporting the claim about scientists' ability to determine such links.\"\n    }\n  ],\n  \"no_evidence\": false,\n  \"confidence\": 0.9\n}\n```"
+    },
+    "advocate_labels": [
+      "REFUTE",
+      "NOT_ENOUGH_INFO"
+    ],
+    "advocate_a_report": {
+      "role": "advocate_1",
+      "assigned_label": "REFUTE",
+      "argument": "The documents explicitly state that proving specific weather events are due to global warming may never be possible, which contradicts the claim that increased temperature has enhanced scientists' ability to determine whether specific events are linked to climate change.",
+      "citations": [
+        {
+          "doc_id": "DOC 2",
+          "quote": "Although proving that particular weather events are due specifically to global warming may never be possible",
+          "reason": "This directly contradicts the claim's core proposition that scientists' ability to determine whether specific events are linked to climate change has increased with temperature."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "",
+      "confidence": 0.9,
+      "raw": "```json\n{\n    \"assigned_label\": \"REFUTE\",\n    \"argument\": \"The documents explicitly state that proving specific weather events are due to global warming may never be possible, which contradicts the claim that increased temperature has enhanced scientists' ability to determine whether specific events are linked to climate change.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 2\",\n            \"quote\": \"Although proving that particular weather events are due specifically to global warming may never be possible\",\n            \"reason\": \"This directly contradicts the claim's core proposition that scientists' ability to determine whether specific events are linked to climate change has increased with temperature.\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"\",\n    \"confidence\": 0.9\n}\n```"
+    },
+    "advocate_b_report": {
+      "role": "advocate_2",
+      "assigned_label": "NOT_ENOUGH_INFO",
+      "argument": "The documents discuss climate change attribution generally but do not provide evidence that increasing temperature has directly enhanced scientists' ability to determine whether specific events are linked to climate change. DOC 2 states that proving specific weather events are due to global warming 'may never be possible', while DOC 1 and DOC 3 discuss attribution of broader climate changes, not the relationship between temperature increase and improved scientific capability for event attribution.",
+      "citations": [
+        {
+          "doc_id": "DOC 2",
+          "quote": "Although proving that particular weather events are due specifically to global warming may never be possible",
+          "reason": "This directly addresses the difficulty of attributing specific events to climate change, contradicting the claim that ability has increased with temperature."
+        },
+        {
+          "doc_id": "DOC 1",
+          "quote": "Attribution of recent climate change is the effort to scientifically ascertain mechanisms responsible for recent global warming and related climate changes on Earth.",
+          "reason": "Describes attribution efforts generally but does not link increasing temperature to improved ability for specific event attribution."
+        },
+        {
+          "doc_id": "DOC 3",
+          "quote": "Increases in ambient temperatures and changes in related processes are directly linked to rising anthropogenic greenhouse gas (GHG) concentrations in the atmosphere.",
+          "reason": "Discusses temperature increases but does not connect them to enhanced scientific capability for event attribution."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "",
+      "confidence": 0.8,
+      "raw": "```json\n{\n    \"assigned_label\": \"NOT_ENOUGH_INFO\",\n    \"argument\": \"The documents discuss climate change attribution generally but do not provide evidence that increasing temperature has directly enhanced scientists' ability to determine whether specific events are linked to climate change. DOC 2 states that proving specific weather events are due to global warming 'may never be possible', while DOC 1 and DOC 3 discuss attribution of broader climate changes, not the relationship between temperature increase and improved scientific capability for event attribution.\",\n    \"citations\": [\n        {\"doc_id\": \"DOC 2\", \"quote\": \"Although proving that particular weather events are due specifically to global warming may never be possible\", \"reason\": \"This directly addresses the difficulty of attributing specific events to climate change, contradicting the claim that ability has increased with temperature.\"},\n        {\"doc_id\": \"DOC 1\", \"quote\": \"Attribution of recent climate change is the effort to scientifically ascertain mechanisms responsible for recent global warming and related climate changes on Earth.\", \"reason\": \"Describes attribution efforts generally but does not link increasing temperature to improved ability for specific event attribution.\"},\n        {\"doc_id\": \"DOC 3\", \"quote\": \"Increases in ambient temperatures and changes in related processes are directly linked to rising anthropogenic greenhouse gas (GHG) concentrations in the atmosphere.\", \"reason\": \"Discusses temperature increases but does not connect them to enhanced scientific capability for event attribution.\"}\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"\",\n    \"confidence\": 0.8\n}\n```"
+    },
+    "judge_report": {
+      "final_label_raw": "REFUTE",
+      "final_label_after_guard": "REFUTE",
+      "winning_agent": "advocate_1",
+      "rationale": "The claim's CORE proposition is that as temperature has increased, scientists' ability to determine whether specific events are linked to climate change has also increased. DOC 2 explicitly contradicts this by stating: 'Although proving that particular weather events are due specifically to global warming may never be possible'. This verbatim citation directly refutes the claim's core by asserting a fundamental limitation in proving specific event attribution, which contradicts the claim of an increased ability. The subsequent mention of methodologies showing increased risk does not negate this explicit contradiction regarding proving specific events.",
+      "selected_citations": [
+        {
+          "doc_id": "DOC 2",
+          "quote": "Although proving that particular weather events are due specifically to global warming may never be possible",
+          "reason": "This directly and explicitly contradicts the claim's core proposition that scientists' ability to determine whether specific events are linked to climate change has increased."
+        }
+      ],
+      "invalid_selected_citations": [],
+      "ignored_reasons": [
+        "The proposer's citation from DOC 2 about methodologies showing increased risk was not ignored, but it does not override the explicit contradiction regarding proving specific events.",
+        "Advocate_2's citations from DOC 1 and DOC 3 were not decisive as they do not directly address the claim's core about ability increasing with temperature."
+      ],
+      "guard_reasons": [],
+      "confidence": 0.9,
+      "raw": "{\n  \"final_label\": \"REFUTE\",\n  \"winning_agent\": \"advocate_1\",\n  \"rationale\": \"The claim's CORE proposition is that as temperature has increased, scientists' ability to determine whether specific events are linked to climate change has also increased. DOC 2 explicitly contradicts this by stating: 'Although proving that particular weather events are due specifically to global warming may never be possible'. This verbatim citation directly refutes the claim's core by asserting a fundamental limitation in proving specific event attribution, which contradicts the claim of an increased ability. The subsequent mention of methodologies showing increased risk does not negate this explicit contradiction regarding proving specific events.\",\n  \"selected_citations\": [\n    {\n      \"doc_id\": \"DOC 2\",\n      \"quote\": \"Although proving that particular weather events are due specifically to global warming may never be possible\",\n      \"reason\": \"This directly and explicitly contradicts the claim's core proposition that scientists' ability to determine whether specific events are linked to climate change has increased.\"\n    }\n  ],\n  \"ignored_reasons\": [\n    \"The proposer's citation from DOC 2 about methodologies showing increased risk was not ignored, but it does not override the explicit contradiction regarding proving specific events.\",\n    \"Advocate_2's citations from DOC 1 and DOC 3 were not decisive as they do not directly address the claim's core about ability increasing with temperature.\"\n  ],\n  \"confidence\": 0.9\n}"
+    }
+  }
+}

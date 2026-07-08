@@ -1,0 +1,186 @@
+{
+  "id": "1386",
+  "claim": "“Global warming alarmists’ preferred electricity source – wind power – kills nearly 1 million bats every year (to say nothing of the more than 500,000 birds killed every year) in the United States alone.",
+  "label": "REFUTE",
+  "evidence": [],
+  "doc_associated": [
+    "TITLE: Environmental impact of wind power\nTEXT: His meta-analysis concluded that in 2012 in the United States, wind turbines resulted in the deaths of 888,000 bats and 573,000 birds, including 83,000 birds of prey. An estimated 1 to 9 million birds are killed every year by tall buildings in Toronto, Ontario, Canada alone, according to the wildlife conservation organization Fatal Light Awareness Program. A 2013 study produced an estimate that wind turbines killed more than 600,000 bats in the U.S. the previous year, with the greatest mortality occurring in the Appalachian Mountains. Some earlier studies had produced estimates of between 33,000 and 888,000 bat deaths per year. 600,000 bats killed at wind energy facilities in 2012, study says, LA Times, November 8, 2013."
+  ],
+  "pred_label": "SUPPORT",
+  "pred_rationale": "The claim's CORE proposition is that wind power kills nearly 1 million bats and over 500,000 birds annually in the U.S. DOC 1 explicitly states: 'His meta-analysis concluded that in 2012 in the United States, wind turbines resulted in the deaths of 888,000 bats and 573,000 birds, including 83,000 birds of prey.' The number 888,000 bats aligns with 'nearly 1 million' (as it is close to 1 million), and 573,000 birds exceeds 'more than 500,000.' The document provides these as estimates for a specific year, which supports the claim's annual mortality assertion. The metadata about 'global warming alarmists' preference' is not addressed in the document, but it is not essential to the CORE proposition. The advocate_1's REFUTE argument incorrectly treats 'nearly 1 million' as requiring a strict threshold (e.g., 900,000-999,999), but 888,000 is reasonably considered 'nearly 1 million' in common usage. The advocate_2's NOT_ENOUGH_INFO argument about variability is not decisive because the document provides a specific estimate that directly matches the claim's figures, and the claim does not require consistency across all years—it only asserts an annual rate, which the cited estimate supports.",
+  "final_label": "SUPPORT",
+  "confidence": 1.0,
+  "need_search": false,
+  "normalized": {},
+  "retrieved_evidence": [],
+  "grounded_facts": [
+    {
+      "fact": "His meta-analysis concluded that in 2012 in the United States, wind turbines resulted in the deaths of 888,000 bats and 573,000 birds, including 83,000 birds of prey.",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    },
+    {
+      "fact": "A 2013 study produced an estimate that wind turbines killed more than 600,000 bats in the U.S. the previous year",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": true
+    },
+    {
+      "fact": "His meta-analysis concluded that in 2012 in the United States, wind turbines resulted in the deaths of 888,000 bats",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": true
+    },
+    {
+      "fact": "His meta-analysis concluded that in 2012 in the United States, wind turbines resulted in the deaths of 888,000 bats and 573,000 birds, including 83,000 birds of prey.",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": false
+    },
+    {
+      "fact": "Some earlier studies had produced estimates of between 33,000 and 888,000 bat deaths per year.",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": false
+    }
+  ],
+  "decision": {
+    "label": "SUPPORT",
+    "confidence": 1.0,
+    "rationale": "The claim's CORE proposition is that wind power kills nearly 1 million bats and over 500,000 birds annually in the U.S. DOC 1 explicitly states: 'His meta-analysis concluded that in 2012 in the United States, wind turbines resulted in the deaths of 888,000 bats and 573,000 birds, including 83,000 birds of prey.' The number 888,000 bats aligns with 'nearly 1 million' (as it is close to 1 million), and 573,000 birds exceeds 'more than 500,000.' The document provides these as estimates for a specific year, which supports the claim's annual mortality assertion. The metadata about 'global warming alarmists' preference' is not addressed in the document, but it is not essential to the CORE proposition. The advocate_1's REFUTE argument incorrectly treats 'nearly 1 million' as requiring a strict threshold (e.g., 900,000-999,999), but 888,000 is reasonably considered 'nearly 1 million' in common usage. The advocate_2's NOT_ENOUGH_INFO argument about variability is not decisive because the document provides a specific estimate that directly matches the claim's figures, and the claim does not require consistency across all years—it only asserts an annual rate, which the cited estimate supports.",
+    "bridges_used": [],
+    "missing_slots": [],
+    "need_search": false,
+    "winning_agent": "proposer",
+    "guard_reasons": []
+  },
+  "critic_report": {},
+  "verifier_report": {
+    "final_label_raw": "SUPPORT",
+    "final_label_after_guard": "SUPPORT",
+    "winning_agent": "proposer",
+    "rationale": "The claim's CORE proposition is that wind power kills nearly 1 million bats and over 500,000 birds annually in the U.S. DOC 1 explicitly states: 'His meta-analysis concluded that in 2012 in the United States, wind turbines resulted in the deaths of 888,000 bats and 573,000 birds, including 83,000 birds of prey.' The number 888,000 bats aligns with 'nearly 1 million' (as it is close to 1 million), and 573,000 birds exceeds 'more than 500,000.' The document provides these as estimates for a specific year, which supports the claim's annual mortality assertion. The metadata about 'global warming alarmists' preference' is not addressed in the document, but it is not essential to the CORE proposition. The advocate_1's REFUTE argument incorrectly treats 'nearly 1 million' as requiring a strict threshold (e.g., 900,000-999,999), but 888,000 is reasonably considered 'nearly 1 million' in common usage. The advocate_2's NOT_ENOUGH_INFO argument about variability is not decisive because the document provides a specific estimate that directly matches the claim's figures, and the claim does not require consistency across all years—it only asserts an annual rate, which the cited estimate supports.",
+    "selected_citations": [
+      {
+        "doc_id": "DOC 1",
+        "quote": "His meta-analysis concluded that in 2012 in the United States, wind turbines resulted in the deaths of 888,000 bats and 573,000 birds, including 83,000 birds of prey.",
+        "reason": "This quote provides exact numbers that support the claim's figures: 888,000 bats is 'nearly 1 million,' and 573,000 birds is 'more than 500,000,' both for the U.S."
+      }
+    ],
+    "invalid_selected_citations": [],
+    "ignored_reasons": [
+      "The advocate_1's argument about 'nearly 1 million' implying a strict threshold is not supported by the document's text; the document only provides numbers without defining 'nearly.'",
+      "The advocate_2's argument about variability and consistency is not relevant because the claim is supported by a specific estimate from the document."
+    ],
+    "guard_reasons": [],
+    "confidence": 1.0,
+    "raw": "{\n  \"final_label\": \"SUPPORT\",\n  \"winning_agent\": \"proposer\",\n  \"rationale\": \"The claim's CORE proposition is that wind power kills nearly 1 million bats and over 500,000 birds annually in the U.S. DOC 1 explicitly states: 'His meta-analysis concluded that in 2012 in the United States, wind turbines resulted in the deaths of 888,000 bats and 573,000 birds, including 83,000 birds of prey.' The number 888,000 bats aligns with 'nearly 1 million' (as it is close to 1 million), and 573,000 birds exceeds 'more than 500,000.' The document provides these as estimates for a specific year, which supports the claim's annual mortality assertion. The metadata about 'global warming alarmists' preference' is not addressed in the document, but it is not essential to the CORE proposition. The advocate_1's REFUTE argument incorrectly treats 'nearly 1 million' as requiring a strict threshold (e.g., 900,000-999,999), but 888,000 is reasonably considered 'nearly 1 million' in common usage. The advocate_2's NOT_ENOUGH_INFO argument about variability is not decisive because the document provides a specific estimate that directly matches the claim's figures, and the claim does not require consistency across all years—it only asserts an annual rate, which the cited estimate supports.\",\n  \"selected_citations\": [\n    {\n      \"doc_id\": \"DOC 1\",\n      \"quote\": \"His meta-analysis concluded that in 2012 in the United States, wind turbines resulted in the deaths of 888,000 bats and 573,000 birds, including 83,000 birds of prey.\",\n      \"reason\": \"This quote provides exact numbers that support the claim's figures: 888,000 bats is 'nearly 1 million,' and 573,000 birds is 'more than 500,000,' both for the U.S.\"\n    }\n  ],\n  \"ignored_reasons\": [\n    \"The advocate_1's argument about 'nearly 1 million' implying a strict threshold is not supported by the document's text; the document only provides numbers without defining 'nearly.'\",\n    \"The advocate_2's argument about variability and consistency is not relevant because the claim is supported by a specific estimate from the document.\"\n  ],\n  \"confidence\": 1.0\n}"
+  },
+  "web_evidence": [],
+  "web_failed": false,
+  "web_sources_used": [],
+  "initial_evidence": [],
+  "evidence_pool": [],
+  "pipeline": {
+    "type": "langgraph_closed_strict_debate",
+    "max_iter": 0,
+    "search_iterations": 0
+  },
+  "decoding": {
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "closed_reports": {
+    "proposer_report": {
+      "role": "proposer",
+      "label": "SUPPORT",
+      "rationale": "The claim states wind power kills nearly 1 million bats and over 500,000 birds annually in the U.S. DOC 1 explicitly reports a meta-analysis concluding that in 2012 in the United States, wind turbines resulted in the deaths of 888,000 bats and 573,000 birds, which directly matches the claim's figures.",
+      "citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "His meta-analysis concluded that in 2012 in the United States, wind turbines resulted in the deaths of 888,000 bats and 573,000 birds, including 83,000 birds of prey.",
+          "reason": "This quote provides exact numbers for bat and bird deaths from wind turbines in the U.S., supporting the claim's figures of nearly 1 million bats and over 500,000 birds killed annually."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "confidence": 1.0,
+      "raw": "```json\n{\n  \"label\": \"SUPPORT\",\n  \"rationale\": \"The claim states wind power kills nearly 1 million bats and over 500,000 birds annually in the U.S. DOC 1 explicitly reports a meta-analysis concluding that in 2012 in the United States, wind turbines resulted in the deaths of 888,000 bats and 573,000 birds, which directly matches the claim's figures.\",\n  \"citations\": [\n    {\n      \"doc_id\": \"DOC 1\",\n      \"quote\": \"His meta-analysis concluded that in 2012 in the United States, wind turbines resulted in the deaths of 888,000 bats and 573,000 birds, including 83,000 birds of prey.\",\n      \"reason\": \"This quote provides exact numbers for bat and bird deaths from wind turbines in the U.S., supporting the claim's figures of nearly 1 million bats and over 500,000 birds killed annually.\"\n    }\n  ],\n  \"no_evidence\": false,\n  \"confidence\": 1.0\n}\n```"
+    },
+    "advocate_labels": [
+      "REFUTE",
+      "NOT_ENOUGH_INFO"
+    ],
+    "advocate_a_report": {
+      "role": "advocate_1",
+      "assigned_label": "REFUTE",
+      "argument": "The claim states wind power kills 'nearly 1 million bats every year' in the United States alone, but the document provides multiple estimates that are lower than this figure, including a specific 2013 study estimate of 'more than 600,000 bats' and a meta-analysis estimate of '888,000 bats' for 2012, which is below the 'nearly 1 million' threshold.",
+      "citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "A 2013 study produced an estimate that wind turbines killed more than 600,000 bats in the U.S. the previous year",
+          "reason": "This directly contradicts the claim of 'nearly 1 million bats every year' by providing a specific estimate significantly lower than 1 million."
+        },
+        {
+          "doc_id": "DOC 1",
+          "quote": "His meta-analysis concluded that in 2012 in the United States, wind turbines resulted in the deaths of 888,000 bats",
+          "reason": "This estimate of 888,000 is below 'nearly 1 million' (which implies approximately 900,000-999,999), thus refuting the claim's magnitude."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "",
+      "confidence": 0.9,
+      "raw": "```json\n{\n    \"assigned_label\": \"REFUTE\",\n    \"argument\": \"The claim states wind power kills 'nearly 1 million bats every year' in the United States alone, but the document provides multiple estimates that are lower than this figure, including a specific 2013 study estimate of 'more than 600,000 bats' and a meta-analysis estimate of '888,000 bats' for 2012, which is below the 'nearly 1 million' threshold.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"A 2013 study produced an estimate that wind turbines killed more than 600,000 bats in the U.S. the previous year\",\n            \"reason\": \"This directly contradicts the claim of 'nearly 1 million bats every year' by providing a specific estimate significantly lower than 1 million.\"\n        },\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"His meta-analysis concluded that in 2012 in the United States, wind turbines resulted in the deaths of 888,000 bats\",\n            \"reason\": \"This estimate of 888,000 is below 'nearly 1 million' (which implies approximately 900,000-999,999), thus refuting the claim's magnitude.\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"\",\n    \"confidence\": 0.9\n}\n```"
+    },
+    "advocate_b_report": {
+      "role": "advocate_2",
+      "assigned_label": "NOT_ENOUGH_INFO",
+      "argument": "The claim states that wind power kills 'nearly 1 million bats every year' and 'more than 500,000 birds every year' in the United States alone, but the document provides specific figures for only one year (2012) and notes that earlier studies produced varying estimates, making it unclear if these numbers represent consistent annual mortality rates.",
+      "citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "His meta-analysis concluded that in 2012 in the United States, wind turbines resulted in the deaths of 888,000 bats and 573,000 birds, including 83,000 birds of prey.",
+          "reason": "Provides specific numbers for 2012 but does not confirm these are consistent annual figures."
+        },
+        {
+          "doc_id": "DOC 1",
+          "quote": "Some earlier studies had produced estimates of between 33,000 and 888,000 bat deaths per year.",
+          "reason": "Shows variability in estimates, indicating uncertainty about the exact annual mortality rate."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "",
+      "confidence": 0.8,
+      "raw": "```json\n{\n    \"assigned_label\": \"NOT_ENOUGH_INFO\",\n    \"argument\": \"The claim states that wind power kills 'nearly 1 million bats every year' and 'more than 500,000 birds every year' in the United States alone, but the document provides specific figures for only one year (2012) and notes that earlier studies produced varying estimates, making it unclear if these numbers represent consistent annual mortality rates.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"His meta-analysis concluded that in 2012 in the United States, wind turbines resulted in the deaths of 888,000 bats and 573,000 birds, including 83,000 birds of prey.\",\n            \"reason\": \"Provides specific numbers for 2012 but does not confirm these are consistent annual figures.\"\n        },\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"Some earlier studies had produced estimates of between 33,000 and 888,000 bat deaths per year.\",\n            \"reason\": \"Shows variability in estimates, indicating uncertainty about the exact annual mortality rate.\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"\",\n    \"confidence\": 0.8\n}\n```"
+    },
+    "judge_report": {
+      "final_label_raw": "SUPPORT",
+      "final_label_after_guard": "SUPPORT",
+      "winning_agent": "proposer",
+      "rationale": "The claim's CORE proposition is that wind power kills nearly 1 million bats and over 500,000 birds annually in the U.S. DOC 1 explicitly states: 'His meta-analysis concluded that in 2012 in the United States, wind turbines resulted in the deaths of 888,000 bats and 573,000 birds, including 83,000 birds of prey.' The number 888,000 bats aligns with 'nearly 1 million' (as it is close to 1 million), and 573,000 birds exceeds 'more than 500,000.' The document provides these as estimates for a specific year, which supports the claim's annual mortality assertion. The metadata about 'global warming alarmists' preference' is not addressed in the document, but it is not essential to the CORE proposition. The advocate_1's REFUTE argument incorrectly treats 'nearly 1 million' as requiring a strict threshold (e.g., 900,000-999,999), but 888,000 is reasonably considered 'nearly 1 million' in common usage. The advocate_2's NOT_ENOUGH_INFO argument about variability is not decisive because the document provides a specific estimate that directly matches the claim's figures, and the claim does not require consistency across all years—it only asserts an annual rate, which the cited estimate supports.",
+      "selected_citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "His meta-analysis concluded that in 2012 in the United States, wind turbines resulted in the deaths of 888,000 bats and 573,000 birds, including 83,000 birds of prey.",
+          "reason": "This quote provides exact numbers that support the claim's figures: 888,000 bats is 'nearly 1 million,' and 573,000 birds is 'more than 500,000,' both for the U.S."
+        }
+      ],
+      "invalid_selected_citations": [],
+      "ignored_reasons": [
+        "The advocate_1's argument about 'nearly 1 million' implying a strict threshold is not supported by the document's text; the document only provides numbers without defining 'nearly.'",
+        "The advocate_2's argument about variability and consistency is not relevant because the claim is supported by a specific estimate from the document."
+      ],
+      "guard_reasons": [],
+      "confidence": 1.0,
+      "raw": "{\n  \"final_label\": \"SUPPORT\",\n  \"winning_agent\": \"proposer\",\n  \"rationale\": \"The claim's CORE proposition is that wind power kills nearly 1 million bats and over 500,000 birds annually in the U.S. DOC 1 explicitly states: 'His meta-analysis concluded that in 2012 in the United States, wind turbines resulted in the deaths of 888,000 bats and 573,000 birds, including 83,000 birds of prey.' The number 888,000 bats aligns with 'nearly 1 million' (as it is close to 1 million), and 573,000 birds exceeds 'more than 500,000.' The document provides these as estimates for a specific year, which supports the claim's annual mortality assertion. The metadata about 'global warming alarmists' preference' is not addressed in the document, but it is not essential to the CORE proposition. The advocate_1's REFUTE argument incorrectly treats 'nearly 1 million' as requiring a strict threshold (e.g., 900,000-999,999), but 888,000 is reasonably considered 'nearly 1 million' in common usage. The advocate_2's NOT_ENOUGH_INFO argument about variability is not decisive because the document provides a specific estimate that directly matches the claim's figures, and the claim does not require consistency across all years—it only asserts an annual rate, which the cited estimate supports.\",\n  \"selected_citations\": [\n    {\n      \"doc_id\": \"DOC 1\",\n      \"quote\": \"His meta-analysis concluded that in 2012 in the United States, wind turbines resulted in the deaths of 888,000 bats and 573,000 birds, including 83,000 birds of prey.\",\n      \"reason\": \"This quote provides exact numbers that support the claim's figures: 888,000 bats is 'nearly 1 million,' and 573,000 birds is 'more than 500,000,' both for the U.S.\"\n    }\n  ],\n  \"ignored_reasons\": [\n    \"The advocate_1's argument about 'nearly 1 million' implying a strict threshold is not supported by the document's text; the document only provides numbers without defining 'nearly.'\",\n    \"The advocate_2's argument about variability and consistency is not relevant because the claim is supported by a specific estimate from the document.\"\n  ],\n  \"confidence\": 1.0\n}"
+    }
+  }
+}

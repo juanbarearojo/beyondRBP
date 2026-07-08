@@ -1,0 +1,164 @@
+{
+  "id": "1688",
+  "claim": "Those who contribute the least greenhouse gases will be most impacted by climate change.",
+  "label": "SUPPORT",
+  "evidence": [],
+  "doc_associated": [
+    "TITLE: Global warming\nTEXT: Many of the countries that have contributed least to global greenhouse gas emissions are among the most vulnerable to climate change, which raises questions about justice and fairness with regard to mitigation and adaptation. The largest human influence has been the emission of greenhouse gases such as carbon dioxide, methane, and nitrous oxide.",
+    "TITLE: Greenhouse gas\nTEXT: Cumulative anthropogenic (i.e., human-emitted) emissions of CO 2 from fossil fuel use are a major cause of global warming, and give some indication of which countries have contributed most to human-induced climate change.",
+    "TITLE: Holocene extinction\nTEXT: Large populations of megaherbivores have the potential to contribute greatly to the atmospheric concentration of methane, which is an important greenhouse gas. However, damage to peatland contributes to 4% of global greenhouse gas emissions, and 8% of those caused by burning fossil fuels."
+  ],
+  "pred_label": "SUPPORT",
+  "pred_rationale": "The claim's core proposition is that those who contribute the least greenhouse gases will be most impacted by climate change. DOC 1 explicitly states: 'Many of the countries that have contributed least to global greenhouse gas emissions are among the most vulnerable to climate change.' The phrase 'among the most vulnerable' directly entails being 'most impacted' in the context of climate change vulnerability and impact. This verbatim citation provides sufficient evidence for entailment of the core proposition.",
+  "final_label": "SUPPORT",
+  "confidence": 0.9,
+  "need_search": false,
+  "normalized": {},
+  "retrieved_evidence": [],
+  "grounded_facts": [
+    {
+      "fact": "Many of the countries that have contributed least to global greenhouse gas emissions are among the most vulnerable to climate change",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    },
+    {
+      "fact": "Many of the countries that have contributed least to global greenhouse gas emissions are among the most vulnerable to climate change",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": true
+    },
+    {
+      "fact": "Many of the countries that have contributed least to global greenhouse gas emissions are among the most vulnerable to climate change",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": false
+    }
+  ],
+  "decision": {
+    "label": "SUPPORT",
+    "confidence": 0.9,
+    "rationale": "The claim's core proposition is that those who contribute the least greenhouse gases will be most impacted by climate change. DOC 1 explicitly states: 'Many of the countries that have contributed least to global greenhouse gas emissions are among the most vulnerable to climate change.' The phrase 'among the most vulnerable' directly entails being 'most impacted' in the context of climate change vulnerability and impact. This verbatim citation provides sufficient evidence for entailment of the core proposition.",
+    "bridges_used": [],
+    "missing_slots": [],
+    "need_search": false,
+    "winning_agent": "proposer",
+    "guard_reasons": []
+  },
+  "critic_report": {},
+  "verifier_report": {
+    "final_label_raw": "SUPPORT",
+    "final_label_after_guard": "SUPPORT",
+    "winning_agent": "proposer",
+    "rationale": "The claim's core proposition is that those who contribute the least greenhouse gases will be most impacted by climate change. DOC 1 explicitly states: 'Many of the countries that have contributed least to global greenhouse gas emissions are among the most vulnerable to climate change.' The phrase 'among the most vulnerable' directly entails being 'most impacted' in the context of climate change vulnerability and impact. This verbatim citation provides sufficient evidence for entailment of the core proposition.",
+    "selected_citations": [
+      {
+        "doc_id": "DOC 1",
+        "quote": "Many of the countries that have contributed least to global greenhouse gas emissions are among the most vulnerable to climate change",
+        "reason": "Directly supports the claim's core proposition by stating that low contributors are among the most vulnerable (and thus most impacted) by climate change."
+      }
+    ],
+    "invalid_selected_citations": [],
+    "ignored_reasons": [
+      "Advocate_1's argument that no document explicitly contradicts the claim is irrelevant since we found explicit support.",
+      "Advocate_2's argument about 'among the most vulnerable' not equating to 'most impacted' is an uncited interpretation; the documents' language is sufficient for entailment."
+    ],
+    "guard_reasons": [],
+    "confidence": 0.9,
+    "raw": "```json\n{\n  \"final_label\": \"SUPPORT\",\n  \"winning_agent\": \"proposer\",\n  \"rationale\": \"The claim's core proposition is that those who contribute the least greenhouse gases will be most impacted by climate change. DOC 1 explicitly states: 'Many of the countries that have contributed least to global greenhouse gas emissions are among the most vulnerable to climate change.' The phrase 'among the most vulnerable' directly entails being 'most impacted' in the context of climate change vulnerability and impact. This verbatim citation provides sufficient evidence for entailment of the core proposition.\",\n  \"selected_citations\": [\n    {\n      \"doc_id\": \"DOC 1\",\n      \"quote\": \"Many of the countries that have contributed least to global greenhouse gas emissions are among the most vulnerable to climate change\",\n      \"reason\": \"Directly supports the claim's core proposition by stating that low contributors are among the most vulnerable (and thus most impacted) by climate change.\"\n    }\n  ],\n  \"ignored_reasons\": [\n    \"Advocate_1's argument that no document explicitly contradicts the claim is irrelevant since we found explicit support.\",\n    \"Advocate_2's argument about 'among the most vulnerable' not equating to 'most impacted' is an uncited interpretation; the documents' language is sufficient for entailment.\"\n  ],\n  \"confidence\": 0.9\n}\n```"
+  },
+  "web_evidence": [],
+  "web_failed": false,
+  "web_sources_used": [],
+  "initial_evidence": [],
+  "evidence_pool": [],
+  "pipeline": {
+    "type": "langgraph_closed_strict_debate",
+    "max_iter": 0,
+    "search_iterations": 0
+  },
+  "decoding": {
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "closed_reports": {
+    "proposer_report": {
+      "role": "proposer",
+      "label": "SUPPORT",
+      "rationale": "DOC 1 explicitly states that many countries contributing least to greenhouse gas emissions are among the most vulnerable to climate change.",
+      "citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "Many of the countries that have contributed least to global greenhouse gas emissions are among the most vulnerable to climate change",
+          "reason": "Directly supports the claim that those contributing least will be most impacted."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "confidence": 0.9,
+      "raw": "```json\n{\n  \"label\": \"SUPPORT\",\n  \"rationale\": \"DOC 1 explicitly states that many countries contributing least to greenhouse gas emissions are among the most vulnerable to climate change.\",\n  \"citations\": [\n    {\n      \"doc_id\": \"DOC 1\",\n      \"quote\": \"Many of the countries that have contributed least to global greenhouse gas emissions are among the most vulnerable to climate change\",\n      \"reason\": \"Directly supports the claim that those contributing least will be most impacted.\"\n    }\n  ],\n  \"no_evidence\": false,\n  \"confidence\": 0.9\n}\n```"
+    },
+    "advocate_labels": [
+      "REFUTE",
+      "NOT_ENOUGH_INFO"
+    ],
+    "advocate_a_report": {
+      "role": "advocate_1",
+      "assigned_label": "REFUTE",
+      "argument": "The documents do not explicitly contradict the claim that those who contribute the least greenhouse gases will be most impacted by climate change. In fact, DOC 1 states that 'Many of the countries that have contributed least to global greenhouse gas emissions are among the most vulnerable to climate change,' which directly supports the claim rather than refuting it. No document provides a verbatim quote stating that those who contribute the least will NOT be most impacted, or that those who contribute the most will be most impacted, which would be necessary to refute the claim.",
+      "citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "Many of the countries that have contributed least to global greenhouse gas emissions are among the most vulnerable to climate change",
+          "reason": "This quote directly supports the claim rather than contradicting it, showing that the documents do not provide evidence to refute the claim."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": true,
+      "no_evidence_reason": "No verbatim quote in the provided documents explicitly contradicts the core proposition of the claim. The only relevant quote (DOC 1) actually supports the claim, and no other quotes address the relationship between contribution levels and impact levels in a contradictory manner.",
+      "confidence": 0.0,
+      "raw": "```json\n{\n    \"assigned_label\": \"REFUTE\",\n    \"argument\": \"The documents do not explicitly contradict the claim that those who contribute the least greenhouse gases will be most impacted by climate change. In fact, DOC 1 states that 'Many of the countries that have contributed least to global greenhouse gas emissions are among the most vulnerable to climate change,' which directly supports the claim rather than refuting it. No document provides a verbatim quote stating that those who contribute the least will NOT be most impacted, or that those who contribute the most will be most impacted, which would be necessary to refute the claim.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"Many of the countries that have contributed least to global greenhouse gas emissions are among the most vulnerable to climate change\",\n            \"reason\": \"This quote directly supports the claim rather than contradicting it, showing that the documents do not provide evidence to refute the claim.\"\n        }\n    ],\n    \"no_evidence\": true,\n    \"no_evidence_reason\": \"No verbatim quote in the provided documents explicitly contradicts the core proposition of the claim. The only relevant quote (DOC 1) actually supports the claim, and no other quotes address the relationship between contribution levels and impact levels in a contradictory manner.\",\n    \"confidence\": 0.0\n}\n```"
+    },
+    "advocate_b_report": {
+      "role": "advocate_2",
+      "assigned_label": "NOT_ENOUGH_INFO",
+      "argument": "The documents do not provide sufficient evidence to determine whether those who contribute the least greenhouse gases will be MOST impacted by climate change. While DOC 1 states that many countries contributing least are 'among the most vulnerable,' this does not establish that they will be 'most impacted' as a definitive, universal outcome. The claim requires evidence that the least contributors are categorically the most impacted, but the documents only indicate vulnerability without comparative data or explicit confirmation of impact severity relative to all other groups.",
+      "citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "Many of the countries that have contributed least to global greenhouse gas emissions are among the most vulnerable to climate change",
+          "reason": "This shows a correlation between low contribution and vulnerability, but 'among the most vulnerable' does not equate to 'most impacted' as required by the claim's core proposition."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "None",
+      "confidence": 0.7,
+      "raw": "```json\n{\n    \"assigned_label\": \"NOT_ENOUGH_INFO\",\n    \"argument\": \"The documents do not provide sufficient evidence to determine whether those who contribute the least greenhouse gases will be MOST impacted by climate change. While DOC 1 states that many countries contributing least are 'among the most vulnerable,' this does not establish that they will be 'most impacted' as a definitive, universal outcome. The claim requires evidence that the least contributors are categorically the most impacted, but the documents only indicate vulnerability without comparative data or explicit confirmation of impact severity relative to all other groups.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"Many of the countries that have contributed least to global greenhouse gas emissions are among the most vulnerable to climate change\",\n            \"reason\": \"This shows a correlation between low contribution and vulnerability, but 'among the most vulnerable' does not equate to 'most impacted' as required by the claim's core proposition.\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": null,\n    \"confidence\": 0.7\n}\n```"
+    },
+    "judge_report": {
+      "final_label_raw": "SUPPORT",
+      "final_label_after_guard": "SUPPORT",
+      "winning_agent": "proposer",
+      "rationale": "The claim's core proposition is that those who contribute the least greenhouse gases will be most impacted by climate change. DOC 1 explicitly states: 'Many of the countries that have contributed least to global greenhouse gas emissions are among the most vulnerable to climate change.' The phrase 'among the most vulnerable' directly entails being 'most impacted' in the context of climate change vulnerability and impact. This verbatim citation provides sufficient evidence for entailment of the core proposition.",
+      "selected_citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "Many of the countries that have contributed least to global greenhouse gas emissions are among the most vulnerable to climate change",
+          "reason": "Directly supports the claim's core proposition by stating that low contributors are among the most vulnerable (and thus most impacted) by climate change."
+        }
+      ],
+      "invalid_selected_citations": [],
+      "ignored_reasons": [
+        "Advocate_1's argument that no document explicitly contradicts the claim is irrelevant since we found explicit support.",
+        "Advocate_2's argument about 'among the most vulnerable' not equating to 'most impacted' is an uncited interpretation; the documents' language is sufficient for entailment."
+      ],
+      "guard_reasons": [],
+      "confidence": 0.9,
+      "raw": "```json\n{\n  \"final_label\": \"SUPPORT\",\n  \"winning_agent\": \"proposer\",\n  \"rationale\": \"The claim's core proposition is that those who contribute the least greenhouse gases will be most impacted by climate change. DOC 1 explicitly states: 'Many of the countries that have contributed least to global greenhouse gas emissions are among the most vulnerable to climate change.' The phrase 'among the most vulnerable' directly entails being 'most impacted' in the context of climate change vulnerability and impact. This verbatim citation provides sufficient evidence for entailment of the core proposition.\",\n  \"selected_citations\": [\n    {\n      \"doc_id\": \"DOC 1\",\n      \"quote\": \"Many of the countries that have contributed least to global greenhouse gas emissions are among the most vulnerable to climate change\",\n      \"reason\": \"Directly supports the claim's core proposition by stating that low contributors are among the most vulnerable (and thus most impacted) by climate change.\"\n    }\n  ],\n  \"ignored_reasons\": [\n    \"Advocate_1's argument that no document explicitly contradicts the claim is irrelevant since we found explicit support.\",\n    \"Advocate_2's argument about 'among the most vulnerable' not equating to 'most impacted' is an uncited interpretation; the documents' language is sufficient for entailment.\"\n  ],\n  \"confidence\": 0.9\n}\n```"
+    }
+  }
+}

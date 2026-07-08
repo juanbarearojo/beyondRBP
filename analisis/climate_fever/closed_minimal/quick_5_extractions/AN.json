@@ -1,0 +1,211 @@
+{
+  "id": "2927",
+  "claim": "CO2 changes are closely related to temperature.",
+  "label": "SUPPORT",
+  "evidence": [],
+  "doc_associated": [
+    "TITLE: Carbon capture and storage\nTEXT: These three changes are closely interrelated, because Venus's extreme temperature is due to the high pressure of its dense atmosphere, and the greenhouse effect.",
+    "TITLE: Climate sensitivity\nTEXT: Climate sensitivity is the globally averaged temperature change in response to changes in radiative forcing, which can occur, for instance, due to increased levels of carbon dioxide (CO 2). A related concept is the transient climate response to cumulative carbon emissions, which is the globally averaged surface temperature change per unit of CO 2 emitted. The sensitivity of temperature to atmospheric gasses, most notably CO 2, is often expressed in terms of the change in temperature per doubling of the concentration of the gas. The transient climate response (TCR) is the amount of temperature increase that might occur at the time when CO2 doubles, having increased gradually by 1% each year."
+  ],
+  "pred_label": "SUPPORT",
+  "pred_rationale": "The core proposition is that CO2 changes are closely related to temperature. DOC 2 explicitly states: 'Climate sensitivity is the globally averaged temperature change in response to changes in radiative forcing, which can occur, for instance, due to increased levels of carbon dioxide (CO 2).' This directly entails that temperature change occurs in response to CO2 changes. A second quote from DOC 2 reinforces this: 'The sensitivity of temperature to atmospheric gasses, most notably CO 2, is often expressed in terms of the change in temperature per doubling of the concentration of the gas.' This explicitly links temperature change to CO2 concentration changes. The cited text provides verbatim support for the core proposition. The advocate_1's attempt to refute by arguing the relationship is 'mediated' is not supported by the documents, as the text does not qualify the relationship as indirect or distant. The advocate_2's NOT_ENOUGH_INFO argument is invalid because the documents do provide direct textual evidence of the relationship.",
+  "final_label": "SUPPORT",
+  "confidence": 0.9,
+  "need_search": false,
+  "normalized": {},
+  "retrieved_evidence": [],
+  "grounded_facts": [
+    {
+      "fact": "Climate sensitivity is the globally averaged temperature change in response to changes in radiative forcing, which can occur, for instance, due to increased levels of carbon dioxide (CO 2).",
+      "source_title": "DOC 2",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    },
+    {
+      "fact": "The sensitivity of temperature to atmospheric gasses, most notably CO 2, is often expressed in terms of the change in temperature per doubling of the concentration of the gas.",
+      "source_title": "DOC 2",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    },
+    {
+      "fact": "Venus's extreme temperature is due to the high pressure of its dense atmosphere, and the greenhouse effect.",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": true
+    },
+    {
+      "fact": "Climate sensitivity is the globally averaged temperature change in response to changes in radiative forcing, which can occur, for instance, due to increased levels of carbon dioxide (CO 2).",
+      "source_title": "DOC 2",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": true
+    },
+    {
+      "fact": "Climate sensitivity is the globally averaged temperature change in response to changes in radiative forcing, which can occur, for instance, due to increased levels of carbon dioxide (CO 2).",
+      "source_title": "DOC 2",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": false
+    },
+    {
+      "fact": "The sensitivity of temperature to atmospheric gasses, most notably CO 2, is often expressed in terms of the change in temperature per doubling of the concentration of the gas.",
+      "source_title": "DOC 2",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": false
+    }
+  ],
+  "decision": {
+    "label": "SUPPORT",
+    "confidence": 0.9,
+    "rationale": "The core proposition is that CO2 changes are closely related to temperature. DOC 2 explicitly states: 'Climate sensitivity is the globally averaged temperature change in response to changes in radiative forcing, which can occur, for instance, due to increased levels of carbon dioxide (CO 2).' This directly entails that temperature change occurs in response to CO2 changes. A second quote from DOC 2 reinforces this: 'The sensitivity of temperature to atmospheric gasses, most notably CO 2, is often expressed in terms of the change in temperature per doubling of the concentration of the gas.' This explicitly links temperature change to CO2 concentration changes. The cited text provides verbatim support for the core proposition. The advocate_1's attempt to refute by arguing the relationship is 'mediated' is not supported by the documents, as the text does not qualify the relationship as indirect or distant. The advocate_2's NOT_ENOUGH_INFO argument is invalid because the documents do provide direct textual evidence of the relationship.",
+    "bridges_used": [],
+    "missing_slots": [],
+    "need_search": false,
+    "winning_agent": "proposer",
+    "guard_reasons": []
+  },
+  "critic_report": {},
+  "verifier_report": {
+    "final_label_raw": "SUPPORT",
+    "final_label_after_guard": "SUPPORT",
+    "winning_agent": "proposer",
+    "rationale": "The core proposition is that CO2 changes are closely related to temperature. DOC 2 explicitly states: 'Climate sensitivity is the globally averaged temperature change in response to changes in radiative forcing, which can occur, for instance, due to increased levels of carbon dioxide (CO 2).' This directly entails that temperature change occurs in response to CO2 changes. A second quote from DOC 2 reinforces this: 'The sensitivity of temperature to atmospheric gasses, most notably CO 2, is often expressed in terms of the change in temperature per doubling of the concentration of the gas.' This explicitly links temperature change to CO2 concentration changes. The cited text provides verbatim support for the core proposition. The advocate_1's attempt to refute by arguing the relationship is 'mediated' is not supported by the documents, as the text does not qualify the relationship as indirect or distant. The advocate_2's NOT_ENOUGH_INFO argument is invalid because the documents do provide direct textual evidence of the relationship.",
+    "selected_citations": [
+      {
+        "doc_id": "DOC 2",
+        "quote": "Climate sensitivity is the globally averaged temperature change in response to changes in radiative forcing, which can occur, for instance, due to increased levels of carbon dioxide (CO 2).",
+        "reason": "Directly states temperature change occurs in response to CO2 changes, entailing the core proposition."
+      },
+      {
+        "doc_id": "DOC 2",
+        "quote": "The sensitivity of temperature to atmospheric gasses, most notably CO 2, is often expressed in terms of the change in temperature per doubling of the concentration of the gas.",
+        "reason": "Explicitly links temperature change to CO2 concentration changes, further supporting the core proposition."
+      }
+    ],
+    "invalid_selected_citations": [],
+    "ignored_reasons": [
+      "Advocate_1's citation from DOC 1 about Venus is irrelevant to the core proposition about the general relationship between CO2 and temperature.",
+      "Advocate_1's interpretation that the relationship is 'mediated' and not 'direct' is an uncited claim not present in the documents.",
+      "Advocate_2's argument about 'theoretical models' and lack of 'actual correlation' is an uncited claim; the documents present the relationship as factual."
+    ],
+    "guard_reasons": [],
+    "confidence": 0.9,
+    "raw": "{\n  \"final_label\": \"SUPPORT\",\n  \"winning_agent\": \"proposer\",\n  \"rationale\": \"The core proposition is that CO2 changes are closely related to temperature. DOC 2 explicitly states: 'Climate sensitivity is the globally averaged temperature change in response to changes in radiative forcing, which can occur, for instance, due to increased levels of carbon dioxide (CO 2).' This directly entails that temperature change occurs in response to CO2 changes. A second quote from DOC 2 reinforces this: 'The sensitivity of temperature to atmospheric gasses, most notably CO 2, is often expressed in terms of the change in temperature per doubling of the concentration of the gas.' This explicitly links temperature change to CO2 concentration changes. The cited text provides verbatim support for the core proposition. The advocate_1's attempt to refute by arguing the relationship is 'mediated' is not supported by the documents, as the text does not qualify the relationship as indirect or distant. The advocate_2's NOT_ENOUGH_INFO argument is invalid because the documents do provide direct textual evidence of the relationship.\",\n  \"selected_citations\": [\n    {\n      \"doc_id\": \"DOC 2\",\n      \"quote\": \"Climate sensitivity is the globally averaged temperature change in response to changes in radiative forcing, which can occur, for instance, due to increased levels of carbon dioxide (CO 2).\",\n      \"reason\": \"Directly states temperature change occurs in response to CO2 changes, entailing the core proposition.\"\n    },\n    {\n      \"doc_id\": \"DOC 2\",\n      \"quote\": \"The sensitivity of temperature to atmospheric gasses, most notably CO 2, is often expressed in terms of the change in temperature per doubling of the concentration of the gas.\",\n      \"reason\": \"Explicitly links temperature change to CO2 concentration changes, further supporting the core proposition.\"\n    }\n  ],\n  \"ignored_reasons\": [\n    \"Advocate_1's citation from DOC 1 about Venus is irrelevant to the core proposition about the general relationship between CO2 and temperature.\",\n    \"Advocate_1's interpretation that the relationship is 'mediated' and not 'direct' is an uncited claim not present in the documents.\",\n    \"Advocate_2's argument about 'theoretical models' and lack of 'actual correlation' is an uncited claim; the documents present the relationship as factual.\"\n  ],\n  \"confidence\": 0.9\n}"
+  },
+  "web_evidence": [],
+  "web_failed": false,
+  "web_sources_used": [],
+  "initial_evidence": [],
+  "evidence_pool": [],
+  "pipeline": {
+    "type": "langgraph_closed_strict_debate",
+    "max_iter": 0,
+    "search_iterations": 0
+  },
+  "decoding": {
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "closed_reports": {
+    "proposer_report": {
+      "role": "proposer",
+      "label": "SUPPORT",
+      "rationale": "DOC 2 explicitly states that temperature changes occur in response to changes in CO2 levels, and that temperature sensitivity is expressed per doubling of CO2 concentration.",
+      "citations": [
+        {
+          "doc_id": "DOC 2",
+          "quote": "Climate sensitivity is the globally averaged temperature change in response to changes in radiative forcing, which can occur, for instance, due to increased levels of carbon dioxide (CO 2).",
+          "reason": "Directly states that temperature change occurs in response to CO2 changes."
+        },
+        {
+          "doc_id": "DOC 2",
+          "quote": "The sensitivity of temperature to atmospheric gasses, most notably CO 2, is often expressed in terms of the change in temperature per doubling of the concentration of the gas.",
+          "reason": "Explicitly links temperature change to CO2 concentration changes."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "confidence": 0.9,
+      "raw": "```json\n{\n  \"label\": \"SUPPORT\",\n  \"rationale\": \"DOC 2 explicitly states that temperature changes occur in response to changes in CO2 levels, and that temperature sensitivity is expressed per doubling of CO2 concentration.\",\n  \"citations\": [\n    {\n      \"doc_id\": \"DOC 2\",\n      \"quote\": \"Climate sensitivity is the globally averaged temperature change in response to changes in radiative forcing, which can occur, for instance, due to increased levels of carbon dioxide (CO 2).\",\n      \"reason\": \"Directly states that temperature change occurs in response to CO2 changes.\"\n    },\n    {\n      \"doc_id\": \"DOC 2\",\n      \"quote\": \"The sensitivity of temperature to atmospheric gasses, most notably CO 2, is often expressed in terms of the change in temperature per doubling of the concentration of the gas.\",\n      \"reason\": \"Explicitly links temperature change to CO2 concentration changes.\"\n    }\n  ],\n  \"no_evidence\": false,\n  \"confidence\": 0.9\n}\n```"
+    },
+    "advocate_labels": [
+      "REFUTE",
+      "NOT_ENOUGH_INFO"
+    ],
+    "advocate_a_report": {
+      "role": "advocate_1",
+      "assigned_label": "REFUTE",
+      "argument": "The documents do not support that CO2 changes are closely related to temperature; instead, they indicate that temperature changes are related to radiative forcing or atmospheric pressure, not directly to CO2 changes. DOC 1 states Venus's temperature is due to atmospheric pressure and the greenhouse effect, not specifically CO2. DOC 2 describes temperature change in response to radiative forcing, which can occur due to increased CO2 levels, but this is a mediated relationship through forcing, not a direct close relation.",
+      "citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "Venus's extreme temperature is due to the high pressure of its dense atmosphere, and the greenhouse effect.",
+          "reason": "This quote attributes temperature to atmospheric pressure and greenhouse effect, not specifically to CO2 changes, contradicting the claim that CO2 changes are closely related to temperature."
+        },
+        {
+          "doc_id": "DOC 2",
+          "quote": "Climate sensitivity is the globally averaged temperature change in response to changes in radiative forcing, which can occur, for instance, due to increased levels of carbon dioxide (CO 2).",
+          "reason": "This quote shows temperature change is in response to radiative forcing, which can be due to CO2 changes, but it is not a direct close relation; it is mediated by forcing, refuting the claim's core proposition."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "",
+      "confidence": 0.8,
+      "raw": "```json\n{\n    \"assigned_label\": \"REFUTE\",\n    \"argument\": \"The documents do not support that CO2 changes are closely related to temperature; instead, they indicate that temperature changes are related to radiative forcing or atmospheric pressure, not directly to CO2 changes. DOC 1 states Venus's temperature is due to atmospheric pressure and the greenhouse effect, not specifically CO2. DOC 2 describes temperature change in response to radiative forcing, which can occur due to increased CO2 levels, but this is a mediated relationship through forcing, not a direct close relation.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"Venus's extreme temperature is due to the high pressure of its dense atmosphere, and the greenhouse effect.\",\n            \"reason\": \"This quote attributes temperature to atmospheric pressure and greenhouse effect, not specifically to CO2 changes, contradicting the claim that CO2 changes are closely related to temperature.\"\n        },\n        {\n            \"doc_id\": \"DOC 2\",\n            \"quote\": \"Climate sensitivity is the globally averaged temperature change in response to changes in radiative forcing, which can occur, for instance, due to increased levels of carbon dioxide (CO 2).\",\n            \"reason\": \"This quote shows temperature change is in response to radiative forcing, which can be due to CO2 changes, but it is not a direct close relation; it is mediated by forcing, refuting the claim's core proposition.\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"\",\n    \"confidence\": 0.8\n}\n```"
+    },
+    "advocate_b_report": {
+      "role": "advocate_2",
+      "assigned_label": "NOT_ENOUGH_INFO",
+      "argument": "The documents do not provide direct evidence about the relationship between CO2 changes and temperature. DOC 1 discusses Venus's temperature being due to atmospheric pressure and greenhouse effect, but does not mention CO2 specifically. DOC 2 discusses climate sensitivity to radiative forcing and mentions CO2 as one factor, but does not state that CO2 changes are 'closely related' to temperature - it only describes theoretical models and relationships without providing evidence of actual correlation.",
+      "citations": [
+        {
+          "doc_id": "DOC 2",
+          "quote": "Climate sensitivity is the globally averaged temperature change in response to changes in radiative forcing, which can occur, for instance, due to increased levels of carbon dioxide (CO 2).",
+          "reason": "This shows CO2 is mentioned as one possible factor in radiative forcing changes, but does not establish a 'close relationship' between CO2 changes and temperature."
+        },
+        {
+          "doc_id": "DOC 2",
+          "quote": "The sensitivity of temperature to atmospheric gasses, most notably CO 2, is often expressed in terms of the change in temperature per doubling of the concentration of the gas.",
+          "reason": "This describes a theoretical relationship but does not provide evidence that CO2 changes are closely related to temperature in practice."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "Documents mention CO2 in relation to temperature but do not provide sufficient evidence to support or refute the claim that they are 'closely related'.",
+      "confidence": 0.7,
+      "raw": "```json\n{\n    \"assigned_label\": \"NOT_ENOUGH_INFO\",\n    \"argument\": \"The documents do not provide direct evidence about the relationship between CO2 changes and temperature. DOC 1 discusses Venus's temperature being due to atmospheric pressure and greenhouse effect, but does not mention CO2 specifically. DOC 2 discusses climate sensitivity to radiative forcing and mentions CO2 as one factor, but does not state that CO2 changes are 'closely related' to temperature - it only describes theoretical models and relationships without providing evidence of actual correlation.\",\n    \"citations\": [\n        {\"doc_id\": \"DOC 2\", \"quote\": \"Climate sensitivity is the globally averaged temperature change in response to changes in radiative forcing, which can occur, for instance, due to increased levels of carbon dioxide (CO 2).\", \"reason\": \"This shows CO2 is mentioned as one possible factor in radiative forcing changes, but does not establish a 'close relationship' between CO2 changes and temperature.\"},\n        {\"doc_id\": \"DOC 2\", \"quote\": \"The sensitivity of temperature to atmospheric gasses, most notably CO 2, is often expressed in terms of the change in temperature per doubling of the concentration of the gas.\", \"reason\": \"This describes a theoretical relationship but does not provide evidence that CO2 changes are closely related to temperature in practice.\"}\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"Documents mention CO2 in relation to temperature but do not provide sufficient evidence to support or refute the claim that they are 'closely related'.\",\n    \"confidence\": 0.7\n}\n```"
+    },
+    "judge_report": {
+      "final_label_raw": "SUPPORT",
+      "final_label_after_guard": "SUPPORT",
+      "winning_agent": "proposer",
+      "rationale": "The core proposition is that CO2 changes are closely related to temperature. DOC 2 explicitly states: 'Climate sensitivity is the globally averaged temperature change in response to changes in radiative forcing, which can occur, for instance, due to increased levels of carbon dioxide (CO 2).' This directly entails that temperature change occurs in response to CO2 changes. A second quote from DOC 2 reinforces this: 'The sensitivity of temperature to atmospheric gasses, most notably CO 2, is often expressed in terms of the change in temperature per doubling of the concentration of the gas.' This explicitly links temperature change to CO2 concentration changes. The cited text provides verbatim support for the core proposition. The advocate_1's attempt to refute by arguing the relationship is 'mediated' is not supported by the documents, as the text does not qualify the relationship as indirect or distant. The advocate_2's NOT_ENOUGH_INFO argument is invalid because the documents do provide direct textual evidence of the relationship.",
+      "selected_citations": [
+        {
+          "doc_id": "DOC 2",
+          "quote": "Climate sensitivity is the globally averaged temperature change in response to changes in radiative forcing, which can occur, for instance, due to increased levels of carbon dioxide (CO 2).",
+          "reason": "Directly states temperature change occurs in response to CO2 changes, entailing the core proposition."
+        },
+        {
+          "doc_id": "DOC 2",
+          "quote": "The sensitivity of temperature to atmospheric gasses, most notably CO 2, is often expressed in terms of the change in temperature per doubling of the concentration of the gas.",
+          "reason": "Explicitly links temperature change to CO2 concentration changes, further supporting the core proposition."
+        }
+      ],
+      "invalid_selected_citations": [],
+      "ignored_reasons": [
+        "Advocate_1's citation from DOC 1 about Venus is irrelevant to the core proposition about the general relationship between CO2 and temperature.",
+        "Advocate_1's interpretation that the relationship is 'mediated' and not 'direct' is an uncited claim not present in the documents.",
+        "Advocate_2's argument about 'theoretical models' and lack of 'actual correlation' is an uncited claim; the documents present the relationship as factual."
+      ],
+      "guard_reasons": [],
+      "confidence": 0.9,
+      "raw": "{\n  \"final_label\": \"SUPPORT\",\n  \"winning_agent\": \"proposer\",\n  \"rationale\": \"The core proposition is that CO2 changes are closely related to temperature. DOC 2 explicitly states: 'Climate sensitivity is the globally averaged temperature change in response to changes in radiative forcing, which can occur, for instance, due to increased levels of carbon dioxide (CO 2).' This directly entails that temperature change occurs in response to CO2 changes. A second quote from DOC 2 reinforces this: 'The sensitivity of temperature to atmospheric gasses, most notably CO 2, is often expressed in terms of the change in temperature per doubling of the concentration of the gas.' This explicitly links temperature change to CO2 concentration changes. The cited text provides verbatim support for the core proposition. The advocate_1's attempt to refute by arguing the relationship is 'mediated' is not supported by the documents, as the text does not qualify the relationship as indirect or distant. The advocate_2's NOT_ENOUGH_INFO argument is invalid because the documents do provide direct textual evidence of the relationship.\",\n  \"selected_citations\": [\n    {\n      \"doc_id\": \"DOC 2\",\n      \"quote\": \"Climate sensitivity is the globally averaged temperature change in response to changes in radiative forcing, which can occur, for instance, due to increased levels of carbon dioxide (CO 2).\",\n      \"reason\": \"Directly states temperature change occurs in response to CO2 changes, entailing the core proposition.\"\n    },\n    {\n      \"doc_id\": \"DOC 2\",\n      \"quote\": \"The sensitivity of temperature to atmospheric gasses, most notably CO 2, is often expressed in terms of the change in temperature per doubling of the concentration of the gas.\",\n      \"reason\": \"Explicitly links temperature change to CO2 concentration changes, further supporting the core proposition.\"\n    }\n  ],\n  \"ignored_reasons\": [\n    \"Advocate_1's citation from DOC 1 about Venus is irrelevant to the core proposition about the general relationship between CO2 and temperature.\",\n    \"Advocate_1's interpretation that the relationship is 'mediated' and not 'direct' is an uncited claim not present in the documents.\",\n    \"Advocate_2's argument about 'theoretical models' and lack of 'actual correlation' is an uncited claim; the documents present the relationship as factual.\"\n  ],\n  \"confidence\": 0.9\n}"
+    }
+  }
+}

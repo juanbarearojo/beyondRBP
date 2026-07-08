@@ -1,0 +1,244 @@
+{
+  "id": "1685",
+  "claim": "Weather and climate are different; climate predictions do not need weather detail.",
+  "label": "NOT_ENOUGH_INFO",
+  "evidence": [],
+  "doc_associated": [
+    "TITLE: Chaos theory\nTEXT: Lorenz's discovery, which gave its name to Lorenz attractors, showed that even detailed atmospheric modelling cannot, in general, make precise long-term weather predictions.",
+    "TITLE: Climate\nTEXT: A humid continental climate is marked by variable weather patterns and a large seasonal temperature variance.",
+    "TITLE: European Centre for Medium-Range Weather Forecasts\nTEXT: Reanalysis provides a four-dimensional picture of the atmosphere and effectively allows monitoring of the variability and change of global climate, thereby contributing also to the understanding and attribution of climate change.",
+    "TITLE: Met Office\nTEXT: The Met Office makes meteorological predictions across all timescales from weather forecasts to climate change.",
+    "TITLE: Scientific consensus on climate change\nTEXT: Documented long-term climate changes include changes in Arctic temperatures and ice, widespread changes in precipitation amounts, ocean salinity, wind patterns and extreme weather including droughts, heavy precipitation, heat waves and the intensity of tropical cyclones."
+  ],
+  "pred_label": "NOT_ENOUGH_INFO",
+  "pred_rationale": "The claim's CORE proposition is: 'climate predictions do not need weather detail.' No document provides a verbatim textual citation that either entails or explicitly contradicts this specific proposition. DOC 1 states detailed atmospheric modeling cannot make precise long-term weather predictions, but this is about weather prediction limitations, not a statement about what climate predictions need. DOC 2 distinguishes climate from weather by describing patterns, but does not address the need for detail in predictions. DOC 3 describes reanalysis for monitoring climate, but does not specify whether weather detail is needed for predictions. DOC 4 mentions predictions across timescales but does not address the necessity of weather detail. DOC 5 lists documented climate changes including extreme weather, but does not state whether predictions require weather detail. Since neither entailment nor contradiction of the CORE is supported by citations, NOT_ENOUGH_INFO is required.",
+  "final_label": "NOT_ENOUGH_INFO",
+  "confidence": 0.6,
+  "need_search": false,
+  "normalized": {},
+  "retrieved_evidence": [],
+  "grounded_facts": [
+    {
+      "fact": "Lorenz's discovery, which gave its name to Lorenz attractors, showed that even detailed atmospheric modelling cannot, in general, make precise long-term weather predictions.",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    },
+    {
+      "fact": "A humid continental climate is marked by variable weather patterns and a large seasonal temperature variance.",
+      "source_title": "DOC 2",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    },
+    {
+      "fact": "Reanalysis provides a four-dimensional picture of the atmosphere and effectively allows monitoring of the variability and change of global climate",
+      "source_title": "DOC 3",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": true
+    },
+    {
+      "fact": "The Met Office makes meteorological predictions across all timescales from weather forecasts to climate change.",
+      "source_title": "DOC 4",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": true
+    },
+    {
+      "fact": "Documented long-term climate changes include changes in Arctic temperatures and ice, widespread changes in precipitation amounts, ocean salinity, wind patterns and extreme weather including droughts, heavy precipitation, heat waves and the intensity of tropical cyclones.",
+      "source_title": "DOC 5",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": true
+    },
+    {
+      "fact": "detailed atmospheric modelling cannot, in general, make precise long-term weather predictions",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": false
+    },
+    {
+      "fact": "Reanalysis provides a four-dimensional picture of the atmosphere and effectively allows monitoring of the variability and change of global climate",
+      "source_title": "DOC 3",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": false
+    },
+    {
+      "fact": "The Met Office makes meteorological predictions across all timescales from weather forecasts to climate change",
+      "source_title": "DOC 4",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": false
+    }
+  ],
+  "decision": {
+    "label": "NOT_ENOUGH_INFO",
+    "confidence": 0.6,
+    "rationale": "The claim's CORE proposition is: 'climate predictions do not need weather detail.' No document provides a verbatim textual citation that either entails or explicitly contradicts this specific proposition. DOC 1 states detailed atmospheric modeling cannot make precise long-term weather predictions, but this is about weather prediction limitations, not a statement about what climate predictions need. DOC 2 distinguishes climate from weather by describing patterns, but does not address the need for detail in predictions. DOC 3 describes reanalysis for monitoring climate, but does not specify whether weather detail is needed for predictions. DOC 4 mentions predictions across timescales but does not address the necessity of weather detail. DOC 5 lists documented climate changes including extreme weather, but does not state whether predictions require weather detail. Since neither entailment nor contradiction of the CORE is supported by citations, NOT_ENOUGH_INFO is required.",
+    "bridges_used": [],
+    "missing_slots": [],
+    "need_search": false,
+    "winning_agent": "advocate_2",
+    "guard_reasons": []
+  },
+  "critic_report": {},
+  "verifier_report": {
+    "final_label_raw": "NOT_ENOUGH_INFO",
+    "final_label_after_guard": "NOT_ENOUGH_INFO",
+    "winning_agent": "advocate_2",
+    "rationale": "The claim's CORE proposition is: 'climate predictions do not need weather detail.' No document provides a verbatim textual citation that either entails or explicitly contradicts this specific proposition. DOC 1 states detailed atmospheric modeling cannot make precise long-term weather predictions, but this is about weather prediction limitations, not a statement about what climate predictions need. DOC 2 distinguishes climate from weather by describing patterns, but does not address the need for detail in predictions. DOC 3 describes reanalysis for monitoring climate, but does not specify whether weather detail is needed for predictions. DOC 4 mentions predictions across timescales but does not address the necessity of weather detail. DOC 5 lists documented climate changes including extreme weather, but does not state whether predictions require weather detail. Since neither entailment nor contradiction of the CORE is supported by citations, NOT_ENOUGH_INFO is required.",
+    "selected_citations": [
+      {
+        "doc_id": "DOC 1",
+        "quote": "Lorenz's discovery, which gave its name to Lorenz attractors, showed that even detailed atmospheric modelling cannot, in general, make precise long-term weather predictions.",
+        "reason": "Discusses limitations for weather predictions, not climate prediction requirements."
+      },
+      {
+        "doc_id": "DOC 2",
+        "quote": "A humid continental climate is marked by variable weather patterns and a large seasonal temperature variance.",
+        "reason": "Describes climate characteristics but does not address prediction needs."
+      },
+      {
+        "doc_id": "DOC 3",
+        "quote": "Reanalysis provides a four-dimensional picture of the atmosphere and effectively allows monitoring of the variability and change of global climate, thereby contributing also to the understanding and attribution of climate change.",
+        "reason": "Describes a tool for climate monitoring but does not specify if weather detail is needed for predictions."
+      }
+    ],
+    "invalid_selected_citations": [],
+    "ignored_reasons": [
+      "Uncited reasoning about the connection between weather detail and climate predictions in advocate arguments."
+    ],
+    "guard_reasons": [],
+    "confidence": 0.6,
+    "raw": "{\n  \"final_label\": \"NOT_ENOUGH_INFO\",\n  \"winning_agent\": \"advocate_2\",\n  \"rationale\": \"The claim's CORE proposition is: 'climate predictions do not need weather detail.' No document provides a verbatim textual citation that either entails or explicitly contradicts this specific proposition. DOC 1 states detailed atmospheric modeling cannot make precise long-term weather predictions, but this is about weather prediction limitations, not a statement about what climate predictions need. DOC 2 distinguishes climate from weather by describing patterns, but does not address the need for detail in predictions. DOC 3 describes reanalysis for monitoring climate, but does not specify whether weather detail is needed for predictions. DOC 4 mentions predictions across timescales but does not address the necessity of weather detail. DOC 5 lists documented climate changes including extreme weather, but does not state whether predictions require weather detail. Since neither entailment nor contradiction of the CORE is supported by citations, NOT_ENOUGH_INFO is required.\",\n  \"selected_citations\": [\n    {\"doc_id\": \"DOC 1\", \"quote\": \"Lorenz's discovery, which gave its name to Lorenz attractors, showed that even detailed atmospheric modelling cannot, in general, make precise long-term weather predictions.\", \"reason\": \"Discusses limitations for weather predictions, not climate prediction requirements.\"},\n    {\"doc_id\": \"DOC 2\", \"quote\": \"A humid continental climate is marked by variable weather patterns and a large seasonal temperature variance.\", \"reason\": \"Describes climate characteristics but does not address prediction needs.\"},\n    {\"doc_id\": \"DOC 3\", \"quote\": \"Reanalysis provides a four-dimensional picture of the atmosphere and effectively allows monitoring of the variability and change of global climate, thereby contributing also to the understanding and attribution of climate change.\", \"reason\": \"Describes a tool for climate monitoring but does not specify if weather detail is needed for predictions.\"}\n  ],\n  \"ignored_reasons\": [\"Uncited reasoning about the connection between weather detail and climate predictions in advocate arguments.\"],\n  \"confidence\": 0.9\n}"
+  },
+  "web_evidence": [],
+  "web_failed": false,
+  "web_sources_used": [],
+  "initial_evidence": [],
+  "evidence_pool": [],
+  "pipeline": {
+    "type": "langgraph_closed_strict_debate",
+    "max_iter": 0,
+    "search_iterations": 0
+  },
+  "decoding": {
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "closed_reports": {
+    "proposer_report": {
+      "role": "proposer",
+      "label": "SUPPORT",
+      "rationale": "DOC 1 states that detailed atmospheric modeling cannot make precise long-term weather predictions, which supports the claim that climate predictions do not need weather detail. DOC 2 distinguishes climate from weather by describing climate as having variable weather patterns, further supporting the distinction mentioned in the claim.",
+      "citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "Lorenz's discovery, which gave its name to Lorenz attractors, showed that even detailed atmospheric modelling cannot, in general, make precise long-term weather predictions.",
+          "reason": "This directly supports that climate predictions (long-term) do not require precise weather detail."
+        },
+        {
+          "doc_id": "DOC 2",
+          "quote": "A humid continental climate is marked by variable weather patterns and a large seasonal temperature variance.",
+          "reason": "This distinguishes climate (patterns and variance) from weather, supporting the first part of the claim."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "confidence": 0.9,
+      "raw": "```json\n{\n  \"label\": \"SUPPORT\",\n  \"rationale\": \"DOC 1 states that detailed atmospheric modeling cannot make precise long-term weather predictions, which supports the claim that climate predictions do not need weather detail. DOC 2 distinguishes climate from weather by describing climate as having variable weather patterns, further supporting the distinction mentioned in the claim.\",\n  \"citations\": [\n    {\"doc_id\": \"DOC 1\", \"quote\": \"Lorenz's discovery, which gave its name to Lorenz attractors, showed that even detailed atmospheric modelling cannot, in general, make precise long-term weather predictions.\", \"reason\": \"This directly supports that climate predictions (long-term) do not require precise weather detail.\"},\n    {\"doc_id\": \"DOC 2\", \"quote\": \"A humid continental climate is marked by variable weather patterns and a large seasonal temperature variance.\", \"reason\": \"This distinguishes climate (patterns and variance) from weather, supporting the first part of the claim.\"}\n  ],\n  \"no_evidence\": false,\n  \"confidence\": 0.9\n}\n```"
+    },
+    "advocate_labels": [
+      "REFUTE",
+      "NOT_ENOUGH_INFO"
+    ],
+    "advocate_a_report": {
+      "role": "advocate_1",
+      "assigned_label": "REFUTE",
+      "argument": "The documents show that climate predictions require detailed atmospheric data and weather information, contradicting the claim that climate predictions do not need weather detail. DOC 3 states that reanalysis provides a four-dimensional picture of the atmosphere for monitoring climate variability and change, indicating detailed atmospheric data is essential. DOC 4 shows the Met Office makes predictions across all timescales from weather to climate, suggesting weather detail is integrated into climate predictions. DOC 5 documents climate changes include changes in extreme weather patterns, implying weather detail is part of understanding climate change.",
+      "citations": [
+        {
+          "doc_id": "DOC 3",
+          "quote": "Reanalysis provides a four-dimensional picture of the atmosphere and effectively allows monitoring of the variability and change of global climate",
+          "reason": "Shows detailed atmospheric data (four-dimensional picture) is used for climate monitoring, contradicting that climate predictions don't need weather detail."
+        },
+        {
+          "doc_id": "DOC 4",
+          "quote": "The Met Office makes meteorological predictions across all timescales from weather forecasts to climate change.",
+          "reason": "Indicates weather forecasts and climate change predictions are connected across timescales, suggesting weather detail is relevant to climate predictions."
+        },
+        {
+          "doc_id": "DOC 5",
+          "quote": "Documented long-term climate changes include changes in Arctic temperatures and ice, widespread changes in precipitation amounts, ocean salinity, wind patterns and extreme weather including droughts, heavy precipitation, heat waves and the intensity of tropical cyclones.",
+          "reason": "Shows climate changes include extreme weather patterns, meaning weather detail is part of documented climate changes."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "",
+      "confidence": 0.8,
+      "raw": "```json\n{\n    \"assigned_label\": \"REFUTE\",\n    \"argument\": \"The documents show that climate predictions require detailed atmospheric data and weather information, contradicting the claim that climate predictions do not need weather detail. DOC 3 states that reanalysis provides a four-dimensional picture of the atmosphere for monitoring climate variability and change, indicating detailed atmospheric data is essential. DOC 4 shows the Met Office makes predictions across all timescales from weather to climate, suggesting weather detail is integrated into climate predictions. DOC 5 documents climate changes include changes in extreme weather patterns, implying weather detail is part of understanding climate change.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 3\",\n            \"quote\": \"Reanalysis provides a four-dimensional picture of the atmosphere and effectively allows monitoring of the variability and change of global climate\",\n            \"reason\": \"Shows detailed atmospheric data (four-dimensional picture) is used for climate monitoring, contradicting that climate predictions don't need weather detail.\"\n        },\n        {\n            \"doc_id\": \"DOC 4\",\n            \"quote\": \"The Met Office makes meteorological predictions across all timescales from weather forecasts to climate change.\",\n            \"reason\": \"Indicates weather forecasts and climate change predictions are connected across timescales, suggesting weather detail is relevant to climate predictions.\"\n        },\n        {\n            \"doc_id\": \"DOC 5\",\n            \"quote\": \"Documented long-term climate changes include changes in Arctic temperatures and ice, widespread changes in precipitation amounts, ocean salinity, wind patterns and extreme weather including droughts, heavy precipitation, heat waves and the intensity of tropical cyclones.\",\n            \"reason\": \"Shows climate changes include extreme weather patterns, meaning weather detail is part of documented climate changes.\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"\",\n    \"confidence\": 0.8\n}\n```"
+    },
+    "advocate_b_report": {
+      "role": "advocate_2",
+      "assigned_label": "NOT_ENOUGH_INFO",
+      "argument": "The documents discuss weather and climate separately but do not directly address whether climate predictions require weather detail. DOC 1 states that detailed atmospheric modeling cannot make precise long-term weather predictions, but this does not specify whether such detail is needed for climate predictions. DOC 3 mentions reanalysis contributes to understanding climate variability and change, but does not specify the level of weather detail required. DOC 4 notes the Met Office makes predictions across timescales from weather to climate, but does not address the need for weather detail in climate predictions. No document explicitly states whether climate predictions do or do not need weather detail.",
+      "citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "detailed atmospheric modelling cannot, in general, make precise long-term weather predictions",
+          "reason": "Discusses limitations of detailed modeling for weather predictions but does not address climate predictions"
+        },
+        {
+          "doc_id": "DOC 3",
+          "quote": "Reanalysis provides a four-dimensional picture of the atmosphere and effectively allows monitoring of the variability and change of global climate",
+          "reason": "Mentions climate monitoring but does not specify whether weather detail is needed for climate predictions"
+        },
+        {
+          "doc_id": "DOC 4",
+          "quote": "The Met Office makes meteorological predictions across all timescales from weather forecasts to climate change",
+          "reason": "Notes predictions across timescales but does not address the need for weather detail in climate predictions"
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "None",
+      "confidence": 0.8,
+      "raw": "```json\n{\n    \"assigned_label\": \"NOT_ENOUGH_INFO\",\n    \"argument\": \"The documents discuss weather and climate separately but do not directly address whether climate predictions require weather detail. DOC 1 states that detailed atmospheric modeling cannot make precise long-term weather predictions, but this does not specify whether such detail is needed for climate predictions. DOC 3 mentions reanalysis contributes to understanding climate variability and change, but does not specify the level of weather detail required. DOC 4 notes the Met Office makes predictions across timescales from weather to climate, but does not address the need for weather detail in climate predictions. No document explicitly states whether climate predictions do or do not need weather detail.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"detailed atmospheric modelling cannot, in general, make precise long-term weather predictions\",\n            \"reason\": \"Discusses limitations of detailed modeling for weather predictions but does not address climate predictions\"\n        },\n        {\n            \"doc_id\": \"DOC 3\",\n            \"quote\": \"Reanalysis provides a four-dimensional picture of the atmosphere and effectively allows monitoring of the variability and change of global climate\",\n            \"reason\": \"Mentions climate monitoring but does not specify whether weather detail is needed for climate predictions\"\n        },\n        {\n            \"doc_id\": \"DOC 4\",\n            \"quote\": \"The Met Office makes meteorological predictions across all timescales from weather forecasts to climate change\",\n            \"reason\": \"Notes predictions across timescales but does not address the need for weather detail in climate predictions\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": null,\n    \"confidence\": 0.8\n}\n```"
+    },
+    "judge_report": {
+      "final_label_raw": "NOT_ENOUGH_INFO",
+      "final_label_after_guard": "NOT_ENOUGH_INFO",
+      "winning_agent": "advocate_2",
+      "rationale": "The claim's CORE proposition is: 'climate predictions do not need weather detail.' No document provides a verbatim textual citation that either entails or explicitly contradicts this specific proposition. DOC 1 states detailed atmospheric modeling cannot make precise long-term weather predictions, but this is about weather prediction limitations, not a statement about what climate predictions need. DOC 2 distinguishes climate from weather by describing patterns, but does not address the need for detail in predictions. DOC 3 describes reanalysis for monitoring climate, but does not specify whether weather detail is needed for predictions. DOC 4 mentions predictions across timescales but does not address the necessity of weather detail. DOC 5 lists documented climate changes including extreme weather, but does not state whether predictions require weather detail. Since neither entailment nor contradiction of the CORE is supported by citations, NOT_ENOUGH_INFO is required.",
+      "selected_citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "Lorenz's discovery, which gave its name to Lorenz attractors, showed that even detailed atmospheric modelling cannot, in general, make precise long-term weather predictions.",
+          "reason": "Discusses limitations for weather predictions, not climate prediction requirements."
+        },
+        {
+          "doc_id": "DOC 2",
+          "quote": "A humid continental climate is marked by variable weather patterns and a large seasonal temperature variance.",
+          "reason": "Describes climate characteristics but does not address prediction needs."
+        },
+        {
+          "doc_id": "DOC 3",
+          "quote": "Reanalysis provides a four-dimensional picture of the atmosphere and effectively allows monitoring of the variability and change of global climate, thereby contributing also to the understanding and attribution of climate change.",
+          "reason": "Describes a tool for climate monitoring but does not specify if weather detail is needed for predictions."
+        }
+      ],
+      "invalid_selected_citations": [],
+      "ignored_reasons": [
+        "Uncited reasoning about the connection between weather detail and climate predictions in advocate arguments."
+      ],
+      "guard_reasons": [],
+      "confidence": 0.6,
+      "raw": "{\n  \"final_label\": \"NOT_ENOUGH_INFO\",\n  \"winning_agent\": \"advocate_2\",\n  \"rationale\": \"The claim's CORE proposition is: 'climate predictions do not need weather detail.' No document provides a verbatim textual citation that either entails or explicitly contradicts this specific proposition. DOC 1 states detailed atmospheric modeling cannot make precise long-term weather predictions, but this is about weather prediction limitations, not a statement about what climate predictions need. DOC 2 distinguishes climate from weather by describing patterns, but does not address the need for detail in predictions. DOC 3 describes reanalysis for monitoring climate, but does not specify whether weather detail is needed for predictions. DOC 4 mentions predictions across timescales but does not address the necessity of weather detail. DOC 5 lists documented climate changes including extreme weather, but does not state whether predictions require weather detail. Since neither entailment nor contradiction of the CORE is supported by citations, NOT_ENOUGH_INFO is required.\",\n  \"selected_citations\": [\n    {\"doc_id\": \"DOC 1\", \"quote\": \"Lorenz's discovery, which gave its name to Lorenz attractors, showed that even detailed atmospheric modelling cannot, in general, make precise long-term weather predictions.\", \"reason\": \"Discusses limitations for weather predictions, not climate prediction requirements.\"},\n    {\"doc_id\": \"DOC 2\", \"quote\": \"A humid continental climate is marked by variable weather patterns and a large seasonal temperature variance.\", \"reason\": \"Describes climate characteristics but does not address prediction needs.\"},\n    {\"doc_id\": \"DOC 3\", \"quote\": \"Reanalysis provides a four-dimensional picture of the atmosphere and effectively allows monitoring of the variability and change of global climate, thereby contributing also to the understanding and attribution of climate change.\", \"reason\": \"Describes a tool for climate monitoring but does not specify if weather detail is needed for predictions.\"}\n  ],\n  \"ignored_reasons\": [\"Uncited reasoning about the connection between weather detail and climate predictions in advocate arguments.\"],\n  \"confidence\": 0.9\n}"
+    }
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "id": "1173",
+  "claim": "[…]until we develop a practical, cost-competitive alternative to fossil fuels, it is unlikely that renewable energy will ever make up more than 15-20% of global energy requirements.",
+  "label": "SUPPORT",
+  "evidence": [],
+  "doc_associated": [
+    "TITLE: Cellulosic ethanol\nTEXT: \"The production of cellulosic ethanol represents not only a step toward true energy diversity for the country, but a very cost-effective alternative to fossil fuels.",
+    "TITLE: Nuclear power debate\nTEXT: The World Nuclear Association argues that: \"Obviously sun, wind, tides and waves cannot be controlled to provide directly either continuous base-load power, or peak-load power when it is needed,...\" \"In practical terms non-hydro renewables are therefore able to supply up to some 15–20% of the capacity of an electricity grid, though they cannot directly be applied as economic substitutes for most coal or nuclear power, however significant they become in particular areas with favourable conditions.\"",
+    "TITLE: Renewable energy\nTEXT: According to the International Energy Agency, biofuels have the potential to meet more than a quarter of world demand for transportation fuels by 2050. National renewable energy markets are projected to continue to grow strongly in the coming decade and beyond, and some 120 countries have various policy targets for longer-term shares of renewable energy, including a 20% target of all electricity generated for the European Union by 2020. Globally, the long-term technical potential of wind energy is believed to be five times total current global energy production, or 40 times current electricity demand, assuming all practical barriers needed were overcome."
+  ],
+  "pred_label": "NOT_ENOUGH_INFO",
+  "pred_rationale": "The claim's CORE proposition is a conditional statement: without a practical, cost-competitive alternative to fossil fuels, renewable energy is unlikely to exceed 15-20% of global energy requirements. DOC 2 provides a 15-20% figure, but it is explicitly about 'the capacity of an electricity grid' and refers to 'non-hydro renewables,' not all renewable energy or global energy requirements. This is a scope misalignment. DOC 1 mentions a 'very cost-effective alternative to fossil fuels' (cellulosic ethanol), but does not address the 15-20% threshold or the conditional relationship. DOC 3 discusses growth, targets, and technical potential for renewables, but does not address the conditional premise linking the lack of an alternative to the 15-20% limit. No cited text entails or explicitly contradicts the CORE proposition as stated.",
+  "final_label": "NOT_ENOUGH_INFO",
+  "confidence": 0.6,
+  "need_search": false,
+  "normalized": {},
+  "retrieved_evidence": [],
+  "grounded_facts": [
+    {
+      "fact": "In practical terms non-hydro renewables are therefore able to supply up to some 15–20% of the capacity of an electricity grid, though they cannot directly be applied as economic substitutes for most coal or nuclear power, however significant they become in particular areas with favourable conditions.",
+      "source_title": "DOC 2",
+      "source_type": "initial_dataset",
+      "supports_core": true,
+      "refutes_core": false
+    },
+    {
+      "fact": "a very cost-effective alternative to fossil fuels.",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": true
+    },
+    {
+      "fact": "biofuels have the potential to meet more than a quarter of world demand for transportation fuels by 2050.",
+      "source_title": "DOC 3",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": true
+    },
+    {
+      "fact": "including a 20% target of all electricity generated for the European Union by 2020.",
+      "source_title": "DOC 3",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": true
+    },
+    {
+      "fact": "the long-term technical potential of wind energy is believed to be five times total current global energy production",
+      "source_title": "DOC 3",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": true
+    },
+    {
+      "fact": "In practical terms non-hydro renewables are therefore able to supply up to some 15–20% of the capacity of an electricity grid",
+      "source_title": "DOC 2",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": false
+    },
+    {
+      "fact": "The production of cellulosic ethanol represents not only a step toward true energy diversity for the country, but a very cost-effective alternative to fossil fuels.",
+      "source_title": "DOC 1",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": false
+    },
+    {
+      "fact": "National renewable energy markets are projected to continue to grow strongly in the coming decade and beyond, and some 120 countries have various policy targets for longer-term shares of renewable energy",
+      "source_title": "DOC 3",
+      "source_type": "initial_dataset",
+      "supports_core": false,
+      "refutes_core": false
+    }
+  ],
+  "decision": {
+    "label": "NOT_ENOUGH_INFO",
+    "confidence": 0.6,
+    "rationale": "The claim's CORE proposition is a conditional statement: without a practical, cost-competitive alternative to fossil fuels, renewable energy is unlikely to exceed 15-20% of global energy requirements. DOC 2 provides a 15-20% figure, but it is explicitly about 'the capacity of an electricity grid' and refers to 'non-hydro renewables,' not all renewable energy or global energy requirements. This is a scope misalignment. DOC 1 mentions a 'very cost-effective alternative to fossil fuels' (cellulosic ethanol), but does not address the 15-20% threshold or the conditional relationship. DOC 3 discusses growth, targets, and technical potential for renewables, but does not address the conditional premise linking the lack of an alternative to the 15-20% limit. No cited text entails or explicitly contradicts the CORE proposition as stated.",
+    "bridges_used": [],
+    "missing_slots": [],
+    "need_search": false,
+    "winning_agent": "advocate_2",
+    "guard_reasons": []
+  },
+  "critic_report": {},
+  "verifier_report": {
+    "final_label_raw": "NOT_ENOUGH_INFO",
+    "final_label_after_guard": "NOT_ENOUGH_INFO",
+    "winning_agent": "advocate_2",
+    "rationale": "The claim's CORE proposition is a conditional statement: without a practical, cost-competitive alternative to fossil fuels, renewable energy is unlikely to exceed 15-20% of global energy requirements. DOC 2 provides a 15-20% figure, but it is explicitly about 'the capacity of an electricity grid' and refers to 'non-hydro renewables,' not all renewable energy or global energy requirements. This is a scope misalignment. DOC 1 mentions a 'very cost-effective alternative to fossil fuels' (cellulosic ethanol), but does not address the 15-20% threshold or the conditional relationship. DOC 3 discusses growth, targets, and technical potential for renewables, but does not address the conditional premise linking the lack of an alternative to the 15-20% limit. No cited text entails or explicitly contradicts the CORE proposition as stated.",
+    "selected_citations": [
+      {
+        "doc_id": "DOC 2",
+        "quote": "In practical terms non-hydro renewables are therefore able to supply up to some 15–20% of the capacity of an electricity grid, though they cannot directly be applied as economic substitutes for most coal or nuclear power, however significant they become in particular areas with favourable conditions.",
+        "reason": "Shows the 15-20% figure is for electricity grid capacity, not global energy requirements, and is about non-hydro renewables, creating a scope misalignment with the claim."
+      },
+      {
+        "doc_id": "DOC 1",
+        "quote": "a very cost-effective alternative to fossil fuels.",
+        "reason": "Mentions an alternative but does not address the 15-20% limit or the conditional relationship in the claim."
+      }
+    ],
+    "invalid_selected_citations": [],
+    "ignored_reasons": [
+      "Uncited reasoning about global energy requirements vs. electricity grid capacity.",
+      "Citations from DOC 3 about biofuels, targets, and wind potential are not about the conditional claim's core relationship."
+    ],
+    "guard_reasons": [],
+    "confidence": 0.6,
+    "raw": "{\n  \"final_label\": \"NOT_ENOUGH_INFO\",\n  \"winning_agent\": \"advocate_2\",\n  \"rationale\": \"The claim's CORE proposition is a conditional statement: without a practical, cost-competitive alternative to fossil fuels, renewable energy is unlikely to exceed 15-20% of global energy requirements. DOC 2 provides a 15-20% figure, but it is explicitly about 'the capacity of an electricity grid' and refers to 'non-hydro renewables,' not all renewable energy or global energy requirements. This is a scope misalignment. DOC 1 mentions a 'very cost-effective alternative to fossil fuels' (cellulosic ethanol), but does not address the 15-20% threshold or the conditional relationship. DOC 3 discusses growth, targets, and technical potential for renewables, but does not address the conditional premise linking the lack of an alternative to the 15-20% limit. No cited text entails or explicitly contradicts the CORE proposition as stated.\",\n  \"selected_citations\": [\n    {\n      \"doc_id\": \"DOC 2\",\n      \"quote\": \"In practical terms non-hydro renewables are therefore able to supply up to some 15–20% of the capacity of an electricity grid, though they cannot directly be applied as economic substitutes for most coal or nuclear power, however significant they become in particular areas with favourable conditions.\",\n      \"reason\": \"Shows the 15-20% figure is for electricity grid capacity, not global energy requirements, and is about non-hydro renewables, creating a scope misalignment with the claim.\"\n    },\n    {\n      \"doc_id\": \"DOC 1\",\n      \"quote\": \"a very cost-effective alternative to fossil fuels.\",\n      \"reason\": \"Mentions an alternative but does not address the 15-20% limit or the conditional relationship in the claim.\"\n    }\n  ],\n  \"ignored_reasons\": [\n    \"Uncited reasoning about global energy requirements vs. electricity grid capacity.\",\n    \"Citations from DOC 3 about biofuels, targets, and wind potential are not about the conditional claim's core relationship.\"\n  ],\n  \"confidence\": 0.8\n}"
+  },
+  "web_evidence": [],
+  "web_failed": false,
+  "web_sources_used": [],
+  "initial_evidence": [],
+  "evidence_pool": [],
+  "pipeline": {
+    "type": "langgraph_closed_strict_debate",
+    "max_iter": 0,
+    "search_iterations": 0
+  },
+  "decoding": {
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "closed_reports": {
+    "proposer_report": {
+      "role": "proposer",
+      "label": "SUPPORT",
+      "rationale": "DOC 2 explicitly states that non-hydro renewables 'are therefore able to supply up to some 15–20% of the capacity of an electricity grid' and 'cannot directly be applied as economic substitutes for most coal or nuclear power', which directly supports the claim's assertion about the 15-20% limit for renewable energy without a practical, cost-competitive alternative to fossil fuels.",
+      "citations": [
+        {
+          "doc_id": "DOC 2",
+          "quote": "In practical terms non-hydro renewables are therefore able to supply up to some 15–20% of the capacity of an electricity grid, though they cannot directly be applied as economic substitutes for most coal or nuclear power, however significant they become in particular areas with favourable conditions.",
+          "reason": "This quote directly supports the claim's assertion about the 15-20% limit for renewable energy without a practical, cost-competitive alternative to fossil fuels."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "confidence": 0.9,
+      "raw": "```json\n{\n  \"label\": \"SUPPORT\",\n  \"rationale\": \"DOC 2 explicitly states that non-hydro renewables 'are therefore able to supply up to some 15–20% of the capacity of an electricity grid' and 'cannot directly be applied as economic substitutes for most coal or nuclear power', which directly supports the claim's assertion about the 15-20% limit for renewable energy without a practical, cost-competitive alternative to fossil fuels.\",\n  \"citations\": [\n    {\n      \"doc_id\": \"DOC 2\",\n      \"quote\": \"In practical terms non-hydro renewables are therefore able to supply up to some 15–20% of the capacity of an electricity grid, though they cannot directly be applied as economic substitutes for most coal or nuclear power, however significant they become in particular areas with favourable conditions.\",\n      \"reason\": \"This quote directly supports the claim's assertion about the 15-20% limit for renewable energy without a practical, cost-competitive alternative to fossil fuels.\"\n    }\n  ],\n  \"no_evidence\": false,\n  \"confidence\": 0.9\n}\n```"
+    },
+    "advocate_labels": [
+      "REFUTE",
+      "NOT_ENOUGH_INFO"
+    ],
+    "advocate_a_report": {
+      "role": "advocate_1",
+      "assigned_label": "REFUTE",
+      "argument": "The documents provide evidence that renewable energy can exceed 15-20% of global energy requirements through specific examples and projections. DOC 1 states that cellulosic ethanol is a 'very cost-effective alternative to fossil fuels,' contradicting the claim's premise about lacking practical, cost-competitive alternatives. DOC 3 projects that biofuels could meet 'more than a quarter of world demand for transportation fuels by 2050' (exceeding 25%), and notes the EU has a '20% target of all electricity generated... by 2020,' while also stating wind energy's technical potential is 'five times total current global energy production,' all indicating renewable energy can surpass the 15-20% threshold.",
+      "citations": [
+        {
+          "doc_id": "DOC 1",
+          "quote": "a very cost-effective alternative to fossil fuels.",
+          "reason": "Directly contradicts the claim's core premise that a practical, cost-competitive alternative to fossil fuels does not yet exist."
+        },
+        {
+          "doc_id": "DOC 3",
+          "quote": "biofuels have the potential to meet more than a quarter of world demand for transportation fuels by 2050.",
+          "reason": "Shows a renewable energy source (biofuels) projected to exceed 25% of a major energy sector (transportation fuels), refuting the claim that renewables are unlikely to exceed 15-20%."
+        },
+        {
+          "doc_id": "DOC 3",
+          "quote": "including a 20% target of all electricity generated for the European Union by 2020.",
+          "reason": "Demonstrates a policy target for renewable energy at the 20% level for electricity in a major region, and growth is projected to continue, indicating potential to exceed this."
+        },
+        {
+          "doc_id": "DOC 3",
+          "quote": "the long-term technical potential of wind energy is believed to be five times total current global energy production",
+          "reason": "Indicates the technical potential for a renewable source (wind) vastly exceeds current global energy production, directly contradicting the claim's limit of 15-20%."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "",
+      "confidence": 0.9,
+      "raw": "```json\n{\n    \"assigned_label\": \"REFUTE\",\n    \"argument\": \"The documents provide evidence that renewable energy can exceed 15-20% of global energy requirements through specific examples and projections. DOC 1 states that cellulosic ethanol is a 'very cost-effective alternative to fossil fuels,' contradicting the claim's premise about lacking practical, cost-competitive alternatives. DOC 3 projects that biofuels could meet 'more than a quarter of world demand for transportation fuels by 2050' (exceeding 25%), and notes the EU has a '20% target of all electricity generated... by 2020,' while also stating wind energy's technical potential is 'five times total current global energy production,' all indicating renewable energy can surpass the 15-20% threshold.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"a very cost-effective alternative to fossil fuels.\",\n            \"reason\": \"Directly contradicts the claim's core premise that a practical, cost-competitive alternative to fossil fuels does not yet exist.\"\n        },\n        {\n            \"doc_id\": \"DOC 3\",\n            \"quote\": \"biofuels have the potential to meet more than a quarter of world demand for transportation fuels by 2050.\",\n            \"reason\": \"Shows a renewable energy source (biofuels) projected to exceed 25% of a major energy sector (transportation fuels), refuting the claim that renewables are unlikely to exceed 15-20%.\"\n        },\n        {\n            \"doc_id\": \"DOC 3\",\n            \"quote\": \"including a 20% target of all electricity generated for the European Union by 2020.\",\n            \"reason\": \"Demonstrates a policy target for renewable energy at the 20% level for electricity in a major region, and growth is projected to continue, indicating potential to exceed this.\"\n        },\n        {\n            \"doc_id\": \"DOC 3\",\n            \"quote\": \"the long-term technical potential of wind energy is believed to be five times total current global energy production\",\n            \"reason\": \"Indicates the technical potential for a renewable source (wind) vastly exceeds current global energy production, directly contradicting the claim's limit of 15-20%.\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"\",\n    \"confidence\": 0.9\n}\n```"
+    },
+    "advocate_b_report": {
+      "role": "advocate_2",
+      "assigned_label": "NOT_ENOUGH_INFO",
+      "argument": "The documents do not provide sufficient information to determine whether renewable energy will never exceed 15-20% of global energy requirements without a practical, cost-competitive alternative to fossil fuels. DOC 2 mentions non-hydro renewables can supply up to 15-20% of grid capacity, but this is specifically about electricity grids, not global energy requirements. DOC 1 mentions cellulosic ethanol as a cost-effective alternative, but doesn't address the 15-20% threshold. DOC 3 discusses growth projections and technical potential but doesn't address the conditional relationship between alternatives and the 15-20% limit.",
+      "citations": [
+        {
+          "doc_id": "DOC 2",
+          "quote": "In practical terms non-hydro renewables are therefore able to supply up to some 15–20% of the capacity of an electricity grid",
+          "reason": "This quote mentions the 15-20% figure but specifically refers to electricity grid capacity, not global energy requirements, and doesn't address the conditional relationship with alternatives to fossil fuels."
+        },
+        {
+          "doc_id": "DOC 1",
+          "quote": "The production of cellulosic ethanol represents not only a step toward true energy diversity for the country, but a very cost-effective alternative to fossil fuels.",
+          "reason": "This mentions a cost-effective alternative to fossil fuels but doesn't address whether this would allow renewables to exceed 15-20% of global energy requirements."
+        },
+        {
+          "doc_id": "DOC 3",
+          "quote": "National renewable energy markets are projected to continue to grow strongly in the coming decade and beyond, and some 120 countries have various policy targets for longer-term shares of renewable energy",
+          "reason": "This discusses growth and targets but doesn't address the specific conditional claim about alternatives to fossil fuels and the 15-20% limit."
+        }
+      ],
+      "invalid_citations": [],
+      "no_evidence": false,
+      "no_evidence_reason": "",
+      "confidence": 0.8,
+      "raw": "```json\n{\n    \"assigned_label\": \"NOT_ENOUGH_INFO\",\n    \"argument\": \"The documents do not provide sufficient information to determine whether renewable energy will never exceed 15-20% of global energy requirements without a practical, cost-competitive alternative to fossil fuels. DOC 2 mentions non-hydro renewables can supply up to 15-20% of grid capacity, but this is specifically about electricity grids, not global energy requirements. DOC 1 mentions cellulosic ethanol as a cost-effective alternative, but doesn't address the 15-20% threshold. DOC 3 discusses growth projections and technical potential but doesn't address the conditional relationship between alternatives and the 15-20% limit.\",\n    \"citations\": [\n        {\n            \"doc_id\": \"DOC 2\",\n            \"quote\": \"In practical terms non-hydro renewables are therefore able to supply up to some 15–20% of the capacity of an electricity grid\",\n            \"reason\": \"This quote mentions the 15-20% figure but specifically refers to electricity grid capacity, not global energy requirements, and doesn't address the conditional relationship with alternatives to fossil fuels.\"\n        },\n        {\n            \"doc_id\": \"DOC 1\",\n            \"quote\": \"The production of cellulosic ethanol represents not only a step toward true energy diversity for the country, but a very cost-effective alternative to fossil fuels.\",\n            \"reason\": \"This mentions a cost-effective alternative to fossil fuels but doesn't address whether this would allow renewables to exceed 15-20% of global energy requirements.\"\n        },\n        {\n            \"doc_id\": \"DOC 3\",\n            \"quote\": \"National renewable energy markets are projected to continue to grow strongly in the coming decade and beyond, and some 120 countries have various policy targets for longer-term shares of renewable energy\",\n            \"reason\": \"This discusses growth and targets but doesn't address the specific conditional claim about alternatives to fossil fuels and the 15-20% limit.\"\n        }\n    ],\n    \"no_evidence\": false,\n    \"no_evidence_reason\": \"\",\n    \"confidence\": 0.8\n}\n```"
+    },
+    "judge_report": {
+      "final_label_raw": "NOT_ENOUGH_INFO",
+      "final_label_after_guard": "NOT_ENOUGH_INFO",
+      "winning_agent": "advocate_2",
+      "rationale": "The claim's CORE proposition is a conditional statement: without a practical, cost-competitive alternative to fossil fuels, renewable energy is unlikely to exceed 15-20% of global energy requirements. DOC 2 provides a 15-20% figure, but it is explicitly about 'the capacity of an electricity grid' and refers to 'non-hydro renewables,' not all renewable energy or global energy requirements. This is a scope misalignment. DOC 1 mentions a 'very cost-effective alternative to fossil fuels' (cellulosic ethanol), but does not address the 15-20% threshold or the conditional relationship. DOC 3 discusses growth, targets, and technical potential for renewables, but does not address the conditional premise linking the lack of an alternative to the 15-20% limit. No cited text entails or explicitly contradicts the CORE proposition as stated.",
+      "selected_citations": [
+        {
+          "doc_id": "DOC 2",
+          "quote": "In practical terms non-hydro renewables are therefore able to supply up to some 15–20% of the capacity of an electricity grid, though they cannot directly be applied as economic substitutes for most coal or nuclear power, however significant they become in particular areas with favourable conditions.",
+          "reason": "Shows the 15-20% figure is for electricity grid capacity, not global energy requirements, and is about non-hydro renewables, creating a scope misalignment with the claim."
+        },
+        {
+          "doc_id": "DOC 1",
+          "quote": "a very cost-effective alternative to fossil fuels.",
+          "reason": "Mentions an alternative but does not address the 15-20% limit or the conditional relationship in the claim."
+        }
+      ],
+      "invalid_selected_citations": [],
+      "ignored_reasons": [
+        "Uncited reasoning about global energy requirements vs. electricity grid capacity.",
+        "Citations from DOC 3 about biofuels, targets, and wind potential are not about the conditional claim's core relationship."
+      ],
+      "guard_reasons": [],
+      "confidence": 0.6,
+      "raw": "{\n  \"final_label\": \"NOT_ENOUGH_INFO\",\n  \"winning_agent\": \"advocate_2\",\n  \"rationale\": \"The claim's CORE proposition is a conditional statement: without a practical, cost-competitive alternative to fossil fuels, renewable energy is unlikely to exceed 15-20% of global energy requirements. DOC 2 provides a 15-20% figure, but it is explicitly about 'the capacity of an electricity grid' and refers to 'non-hydro renewables,' not all renewable energy or global energy requirements. This is a scope misalignment. DOC 1 mentions a 'very cost-effective alternative to fossil fuels' (cellulosic ethanol), but does not address the 15-20% threshold or the conditional relationship. DOC 3 discusses growth, targets, and technical potential for renewables, but does not address the conditional premise linking the lack of an alternative to the 15-20% limit. No cited text entails or explicitly contradicts the CORE proposition as stated.\",\n  \"selected_citations\": [\n    {\n      \"doc_id\": \"DOC 2\",\n      \"quote\": \"In practical terms non-hydro renewables are therefore able to supply up to some 15–20% of the capacity of an electricity grid, though they cannot directly be applied as economic substitutes for most coal or nuclear power, however significant they become in particular areas with favourable conditions.\",\n      \"reason\": \"Shows the 15-20% figure is for electricity grid capacity, not global energy requirements, and is about non-hydro renewables, creating a scope misalignment with the claim.\"\n    },\n    {\n      \"doc_id\": \"DOC 1\",\n      \"quote\": \"a very cost-effective alternative to fossil fuels.\",\n      \"reason\": \"Mentions an alternative but does not address the 15-20% limit or the conditional relationship in the claim.\"\n    }\n  ],\n  \"ignored_reasons\": [\n    \"Uncited reasoning about global energy requirements vs. electricity grid capacity.\",\n    \"Citations from DOC 3 about biofuels, targets, and wind potential are not about the conditional claim's core relationship.\"\n  ],\n  \"confidence\": 0.8\n}"
+    }
+  }
+}
